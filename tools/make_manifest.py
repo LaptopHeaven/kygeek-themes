@@ -38,8 +38,8 @@ def entry(path, app):
     full = ROOT / path
     assert full.is_file(), f"missing {path}"
     body = full.read_bytes()
-    return {"app": app, "path": path, "bytes": len(body),
-            "sha256": hashlib.sha256(body).hexdigest()}
+    return {"app": app, "path": path, "asset": Path(path).name,
+            "bytes": len(body), "sha256": hashlib.sha256(body).hexdigest()}
 
 
 def main():
