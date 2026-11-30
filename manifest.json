@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-30T16:53:04Z",
+  "generated": "2026-11-30T16:57:07Z",
   "apps": [
     "iterm2",
     "vscode",
@@ -14,11 +14,126 @@
       "id": "heritage",
       "name": "Heritage",
       "version": "0.1.0",
+      "tagline": "Warm neutrals. Muted accents. Timeless typography.",
+      "description": "An understated digital color system for websites, editorial products, and development environments.",
+      "chips": [
+        {
+          "name": "webster",
+          "hex": "#6A7F6E"
+        },
+        {
+          "name": "shakespeare",
+          "hex": "#C7B992"
+        },
+        {
+          "name": "nelson",
+          "hex": "#CFD6CF"
+        },
+        {
+          "name": "copper",
+          "hex": "#95725E"
+        },
+        {
+          "name": "cream",
+          "hex": "#EAE7D8"
+        },
+        {
+          "name": "townsend",
+          "hex": "#5F4544"
+        },
+        {
+          "name": "aster",
+          "hex": "#E5DAD6"
+        },
+        {
+          "name": "durango",
+          "hex": "#635D4F"
+        }
+      ],
       "variants": [
         {
           "id": "heritage-light",
           "label": "Heritage Light",
           "appearance": "light",
+          "tokens": {
+            "bg": "#EAE7D8",
+            "surface": "#E5DAD6",
+            "raised": "#FAF9F4",
+            "fg": "#292B26",
+            "muted": "#635D4F",
+            "primary": "#4D6152",
+            "on_primary": "#EAE7D8",
+            "accent": "#795442",
+            "border": "#C7B992",
+            "control": "#797565",
+            "focus": "#485C54"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#292B26"
+            },
+            {
+              "name": "Red",
+              "hex": "#874C49"
+            },
+            {
+              "name": "Green",
+              "hex": "#4D6152"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#645331"
+            },
+            {
+              "name": "Blue",
+              "hex": "#455B70"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#79506A"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#3F6261"
+            },
+            {
+              "name": "White",
+              "hex": "#B6B2A0"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#635D4F"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#913E37"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#386047"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#72571D"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#365774"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#84456B"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#2D6664"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#FAF9F4"
+            }
+          ],
           "files": [
             {
               "app": "iterm2",
@@ -68,6 +183,85 @@
           "id": "heritage-dark",
           "label": "Heritage Dark",
           "appearance": "dark",
+          "tokens": {
+            "bg": "#292B26",
+            "surface": "#34372F",
+            "raised": "#41453B",
+            "fg": "#EAE7D8",
+            "muted": "#A9B9AB",
+            "primary": "#A9B9AB",
+            "on_primary": "#292B26",
+            "accent": "#C69B83",
+            "border": "#635D4F",
+            "control": "#AAA392",
+            "focus": "#C7B992"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#34372F"
+            },
+            {
+              "name": "Red",
+              "hex": "#C98D86"
+            },
+            {
+              "name": "Green",
+              "hex": "#A9B9AB"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#C7B992"
+            },
+            {
+              "name": "Blue",
+              "hex": "#9DADB9"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#BFA1B5"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#B2C9C6"
+            },
+            {
+              "name": "White",
+              "hex": "#EAE7D8"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#AAA392"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#E5ABA3"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#C2D3BD"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#DED3B6"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#B9CAD8"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#E5C0CD"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#CFD6CF"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#FAF9F4"
+            }
+          ],
           "files": [
             {
               "app": "iterm2",
@@ -119,11 +313,142 @@
       "id": "gibson-95",
       "name": "Gibson '95",
       "version": "1.0.0",
+      "tagline": "Hack the Planet.",
+      "description": "A neon cyberpunk iTerm2 theme inspired by Hackers (1995). The future, as imagined in 1995.",
+      "chips": [
+        {
+          "name": "Gibson",
+          "hex": "#070B1A"
+        },
+        {
+          "name": "Cyberspace",
+          "hex": "#D7E9FA"
+        },
+        {
+          "name": "Zero Cool",
+          "hex": "#39E8FF"
+        },
+        {
+          "name": "Crash Override",
+          "hex": "#76FCA3"
+        },
+        {
+          "name": "Acid Burn",
+          "hex": "#F16BE8"
+        },
+        {
+          "name": "The Plague",
+          "hex": "#FF5278"
+        },
+        {
+          "name": "Cereal Killer",
+          "hex": "#FFE566"
+        },
+        {
+          "name": "Phantom Phreak",
+          "hex": "#689DFF"
+        },
+        {
+          "name": "Lord Nikon",
+          "hex": "#D4A0FF"
+        },
+        {
+          "name": "Hack the Planet",
+          "hex": "#B8FF66"
+        },
+        {
+          "name": "Ghost Signal",
+          "hex": "#7786A5"
+        },
+        {
+          "name": "Mainframe",
+          "hex": "#29385D"
+        }
+      ],
       "variants": [
         {
           "id": "gibson-95",
           "label": "Gibson '95",
           "appearance": "dark",
+          "tokens": {
+            "bg": "#070B1A",
+            "surface": "#131827",
+            "raised": "#1C2130",
+            "fg": "#D7E9FA",
+            "muted": "#7786A5",
+            "primary": "#689DFF",
+            "on_primary": "#070B1A",
+            "accent": "#39E8FF",
+            "border": "#7786A5",
+            "control": "#7786A5",
+            "focus": "#39E8FF"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#141B30"
+            },
+            {
+              "name": "Red",
+              "hex": "#FF5278"
+            },
+            {
+              "name": "Green",
+              "hex": "#76FCA3"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#FFE566"
+            },
+            {
+              "name": "Blue",
+              "hex": "#689DFF"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#F16BE8"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#39E8FF"
+            },
+            {
+              "name": "White",
+              "hex": "#CDDDF2"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#7786A5"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#FF8CA3"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#B8FF66"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#FFF3A1"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#9CB8FF"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#D4A0FF"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#A0F8FF"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#F2FAFF"
+            }
+          ],
           "files": [
             {
               "app": "iterm2",
@@ -175,11 +500,93 @@
       "id": "lexbrief",
       "name": "LexBrief",
       "version": "1.0.0",
+      "tagline": "",
+      "description": "",
+      "chips": [],
       "variants": [
         {
           "id": "lexbrief-light",
           "label": "LexBrief Light",
           "appearance": "light",
+          "tokens": {
+            "bg": "#F4F1EA",
+            "surface": "#FBF9F4",
+            "raised": "#FBF9F4",
+            "fg": "#1C1C1C",
+            "muted": "#5A564D",
+            "primary": "#2F6B3F",
+            "on_primary": "#FFFFFF",
+            "accent": "#B8691E",
+            "border": "#D9D3C4",
+            "control": "#857F6F",
+            "focus": "#1E3D2F"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#1C1C1C"
+            },
+            {
+              "name": "Red",
+              "hex": "#B0202B"
+            },
+            {
+              "name": "Green",
+              "hex": "#2F6B3F"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#9A5210"
+            },
+            {
+              "name": "Blue",
+              "hex": "#35606E"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#7A4A63"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#2E6A66"
+            },
+            {
+              "name": "White",
+              "hex": "#6F6A5F"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#5A564D"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#8C1520"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#1E3D2F"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#7A3F0A"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#22475A"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#5E3450"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#1F504D"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#857F6F"
+            }
+          ],
           "files": [
             {
               "app": "iterm2",
@@ -229,6 +636,85 @@
           "id": "lexbrief-dark",
           "label": "LexBrief Dark",
           "appearance": "dark",
+          "tokens": {
+            "bg": "#121A15",
+            "surface": "#1A2520",
+            "raised": "#1A2520",
+            "fg": "#ECE8DD",
+            "muted": "#A9A596",
+            "primary": "#7DB88A",
+            "on_primary": "#121A15",
+            "accent": "#E0A15A",
+            "border": "#2A3730",
+            "control": "#7A7666",
+            "focus": "#0C120F"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#2A3730"
+            },
+            {
+              "name": "Red",
+              "hex": "#E8737C"
+            },
+            {
+              "name": "Green",
+              "hex": "#7DB88A"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#E0A15A"
+            },
+            {
+              "name": "Blue",
+              "hex": "#7FB0BE"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#D2A0BE"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#8FC9C2"
+            },
+            {
+              "name": "White",
+              "hex": "#ECE8DD"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#9A9588"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#F49299"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#9BCBA6"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#F0BC7E"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#A3CDD9"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#E6BFD4"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#A9DCD5"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#FAF8F1"
+            }
+          ],
           "files": [
             {
               "app": "iterm2",
@@ -280,11 +766,134 @@
       "id": "deadpool",
       "name": "Deadpool",
       "version": "1.0.0",
+      "tagline": "Red suit. Cold light. No patience.",
+      "description": "A dark terminal theme built on the films' blue-charcoal grade, with one loud red and nothing polite in it.",
+      "chips": [
+        {
+          "name": "Suit Red",
+          "hex": "#B01722",
+          "role": "the accent that does the talking"
+        },
+        {
+          "name": "Suit Red, lit",
+          "hex": "#E2574F",
+          "role": "primary, ANSI red"
+        },
+        {
+          "name": "Eye Patch",
+          "hex": "#E8E6E1",
+          "role": "foreground, bold text"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#14171A",
+          "role": "background"
+        },
+        {
+          "name": "Steel",
+          "hex": "#8B93A0",
+          "role": "muted text, ANSI bright black"
+        },
+        {
+          "name": "Amber",
+          "hex": "#D9A25A",
+          "role": "focus, cursor, ANSI yellow"
+        },
+        {
+          "name": "Moss",
+          "hex": "#82A47F",
+          "role": "ANSI green"
+        },
+        {
+          "name": "Slate",
+          "hex": "#8FA6BE",
+          "role": "ANSI blue"
+        }
+      ],
       "variants": [
         {
           "id": "deadpool-dark",
           "label": "Deadpool Dark",
           "appearance": "dark",
+          "tokens": {
+            "bg": "#14171A",
+            "surface": "#1D2328",
+            "raised": "#262E34",
+            "fg": "#E8E6E1",
+            "muted": "#8B93A0",
+            "primary": "#E2574F",
+            "on_primary": "#14171A",
+            "accent": "#D9A25A",
+            "border": "#414951",
+            "control": "#8B93A0",
+            "focus": "#D9A25A"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#262E34"
+            },
+            {
+              "name": "Red",
+              "hex": "#E2574F"
+            },
+            {
+              "name": "Green",
+              "hex": "#82A47F"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#D9A25A"
+            },
+            {
+              "name": "Blue",
+              "hex": "#8FA6BE"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#B49AC2"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#86B3B3"
+            },
+            {
+              "name": "White",
+              "hex": "#E8E6E1"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#8B93A0"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#F58B84"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#A6C6A0"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#EFC98A"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#B4C7DA"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#D3BCDE"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#A9D2D0"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#FBFAF7"
+            }
+          ],
           "files": [
             {
               "app": "iterm2",
@@ -336,11 +945,154 @@
       "id": "wildcat",
       "name": "Wildcat",
       "version": "1.0.0",
+      "tagline": "UK blue, white, and a little gold.",
+      "description": "The University of Kentucky brand palette as a light and dark interface and terminal theme.",
+      "chips": [
+        {
+          "name": "UK Blue, PMS 286",
+          "hex": "#0033A0",
+          "role": "primary, the one that leads"
+        },
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "role": "primary, paper under everything"
+        },
+        {
+          "name": "Vibrant Blue",
+          "hex": "#1E8AFF",
+          "role": "secondary, highlights"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "#9BC6EA",
+          "role": "secondary, dark-mode primary"
+        },
+        {
+          "name": "Dark Navy",
+          "hex": "#0D3166",
+          "role": "secondary, body text in light mode"
+        },
+        {
+          "name": "Gold",
+          "hex": "#FFDD00",
+          "role": "secondary, the wildcat accent"
+        },
+        {
+          "name": "Peach",
+          "hex": "#FFA360",
+          "role": "secondary, warm counterpoint"
+        },
+        {
+          "name": "Teal",
+          "hex": "#4CBCC0",
+          "role": "secondary, cool counterpoint"
+        },
+        {
+          "name": "Cool Gray",
+          "hex": "#DCDDDF",
+          "role": "neutral, rules and borders"
+        },
+        {
+          "name": "Off-White",
+          "hex": "#F8F8F4",
+          "role": "neutral, light background"
+        },
+        {
+          "name": "Sand",
+          "hex": "#EEEBE0",
+          "role": "neutral, raised surfaces"
+        },
+        {
+          "name": "Tan",
+          "hex": "#E5E0CE",
+          "role": "neutral, quiet fills"
+        }
+      ],
       "variants": [
         {
           "id": "wildcat-light",
           "label": "Wildcat Light",
           "appearance": "light",
+          "tokens": {
+            "bg": "#F8F8F4",
+            "surface": "#EEEBE0",
+            "raised": "#FFFFFF",
+            "fg": "#0D3166",
+            "muted": "#5A6B85",
+            "primary": "#0033A0",
+            "on_primary": "#FFFFFF",
+            "accent": "#0F6E72",
+            "border": "#DCDDDF",
+            "control": "#767F8D",
+            "focus": "#0B63CE"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#0D3166"
+            },
+            {
+              "name": "Red",
+              "hex": "#B4232C"
+            },
+            {
+              "name": "Green",
+              "hex": "#1F6F45"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#8A6100"
+            },
+            {
+              "name": "Blue",
+              "hex": "#0033A0"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#7A3E86"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#0F6E72"
+            },
+            {
+              "name": "White",
+              "hex": "#6E7A8A"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#4A5C7A"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#D0302F"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#26734A"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#8A5E00"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#1E6AD0"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#A0529E"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#0C6F74"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#FFFFFF"
+            }
+          ],
           "files": [
             {
               "app": "iterm2",
@@ -390,6 +1142,85 @@
           "id": "wildcat-dark",
           "label": "Wildcat Dark",
           "appearance": "dark",
+          "tokens": {
+            "bg": "#081E3D",
+            "surface": "#0F2A4E",
+            "raised": "#143459",
+            "fg": "#F8F8F4",
+            "muted": "#9BC6EA",
+            "primary": "#9BC6EA",
+            "on_primary": "#081E3D",
+            "accent": "#FFDD00",
+            "border": "#1E4A7D",
+            "control": "#7E97B8",
+            "focus": "#FFDD00"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#143459"
+            },
+            {
+              "name": "Red",
+              "hex": "#F4796B"
+            },
+            {
+              "name": "Green",
+              "hex": "#5AC08A"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#FFDD00"
+            },
+            {
+              "name": "Blue",
+              "hex": "#9BC6EA"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#E4A6E0"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#4CBCC0"
+            },
+            {
+              "name": "White",
+              "hex": "#F8F8F4"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#7E97B8"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#FFA08F"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#8BE3AE"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#FFE66B"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#BFDFFF"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#F0C3EC"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#8FE3E6"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#FFFFFF"
+            }
+          ],
           "files": [
             {
               "app": "iterm2",
@@ -441,11 +1272,154 @@
       "id": "bloodhorse",
       "name": "BloodHorse",
       "version": "1.0.0",
+      "tagline": "Navy links, gold rules, one honest red.",
+      "description": "The BloodHorse stylesheets as a light and dark interface and terminal theme.",
+      "chips": [
+        {
+          "name": "Ink",
+          "hex": "#292B2C",
+          "role": "body text"
+        },
+        {
+          "name": "Rule Gray",
+          "hex": "#D9D5CE",
+          "role": "borders, dotted rules, selection"
+        },
+        {
+          "name": "Panel",
+          "hex": "#ECEBEA",
+          "role": "sidebars, blockquotes, hover rows"
+        },
+        {
+          "name": "Link Navy",
+          "hex": "#2F3E6E",
+          "role": "links, primary"
+        },
+        {
+          "name": "Slate Green",
+          "hex": "#2F4F4F",
+          "role": "table heads, section bars, focus"
+        },
+        {
+          "name": "Purple",
+          "hex": "#423658",
+          "role": "Triple Crown bars, ANSI magenta"
+        },
+        {
+          "name": "Gold",
+          "hex": "#A59163",
+          "role": "house accent, 3.07:1 - never text on white"
+        },
+        {
+          "name": "Deep Gold",
+          "hex": "#90762A",
+          "role": "citations, ANSI yellow"
+        },
+        {
+          "name": "Blood Red",
+          "hex": "#A01F1F",
+          "role": "alerts, ANSI red"
+        },
+        {
+          "name": "Highlight",
+          "hex": "#F3D786",
+          "role": "mark pen, badges"
+        },
+        {
+          "name": "Plus Slate",
+          "hex": "#1A232E",
+          "role": "dark background, from the Plus templates"
+        },
+        {
+          "name": "Plus Cream",
+          "hex": "#FFF3E0",
+          "role": "dark-mode text"
+        }
+      ],
       "variants": [
         {
           "id": "bloodhorse-light",
           "label": "BloodHorse Light",
           "appearance": "light",
+          "tokens": {
+            "bg": "#FFFFFF",
+            "surface": "#ECEBEA",
+            "raised": "#F8F6F2",
+            "fg": "#292B2C",
+            "muted": "#636C72",
+            "primary": "#2F3E6E",
+            "on_primary": "#FFFFFF",
+            "accent": "#8A6F24",
+            "border": "#D9D5CE",
+            "control": "#B6B2AA",
+            "focus": "#2F4F4F"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#292B2C"
+            },
+            {
+              "name": "Red",
+              "hex": "#A01F1F"
+            },
+            {
+              "name": "Green",
+              "hex": "#09482F"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#8A6F24"
+            },
+            {
+              "name": "Blue",
+              "hex": "#2F3E6E"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#423658"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#2F4F4F"
+            },
+            {
+              "name": "White",
+              "hex": "#636C72"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#555555"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#831F1F"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#0F5F3E"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#7F6520"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#26509A"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#5A3F72"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#26696B"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#FFFFFF"
+            }
+          ],
           "files": [
             {
               "app": "iterm2",
@@ -495,6 +1469,85 @@
           "id": "bloodhorse-dark",
           "label": "BloodHorse Dark",
           "appearance": "dark",
+          "tokens": {
+            "bg": "#1A232E",
+            "surface": "#212D3A",
+            "raised": "#2C3B4B",
+            "fg": "#FFF3E0",
+            "muted": "#B6B2AA",
+            "primary": "#D4BA6F",
+            "on_primary": "#1B1F2A",
+            "accent": "#B49BC8",
+            "border": "#3B4C61",
+            "control": "#8A94AC",
+            "focus": "#D4BA6F"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#2C3B4B"
+            },
+            {
+              "name": "Red",
+              "hex": "#D9756C"
+            },
+            {
+              "name": "Green",
+              "hex": "#7FB894"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#D4BA6F"
+            },
+            {
+              "name": "Blue",
+              "hex": "#A8BEDF"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#C0A7D6"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#84BFC0"
+            },
+            {
+              "name": "White",
+              "hex": "#FFF3E0"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#B6B2AA"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#ECA097"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#9FD0B0"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#E6D292"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#C4D4F0"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#D9C4EA"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#A2D6D7"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#FFFFFF"
+            }
+          ],
           "files": [
             {
               "app": "iterm2",

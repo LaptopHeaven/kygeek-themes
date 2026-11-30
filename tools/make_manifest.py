@@ -18,7 +18,7 @@ DIST = ROOT / "dist"
 PALETTES = ROOT / "palettes"
 
 sys.path.insert(0, str(ROOT / "tools"))
-from make_agent_presets import claude_slug  # noqa: E402
+from make_agent_presets import claude_slug, semantic  # noqa: E402
 from make_app_presets import FAMILIES  # noqa: E402
 
 CATALOG = json.loads((PALETTES / "catalog.json").read_text())
@@ -32,6 +32,38 @@ def iterm_name(family, variant_id, appearance):
         return Path(CATALOG_PRESETS[variant_id]["download"]).name
     tokens = json.loads((PALETTES / f"{family}.tokens.json").read_text())
     return tokens["terminal"][appearance]["file"]
+
+
+def family_meta(family, display):
+    """tagline/description come from the catalog; chips from the token file when it has them."""
+    row = FAMILY_ROWS.get(family, {})
+    tokens = {}
+    if (PALETTES / f"{family}.tokens.json").exists():
+        tokens = json.loads((PALETTES / f"{family}.tokens.json").read_text())
+    chips = tokens.get("chips")
+    if not chips and tokens.get("palette"):
+        chips = [{"name": k, "hex": v} for k, v in tokens["palette"].items()]
+    if not chips:
+        chips = [{"name": c["name"], "hex": c["hex"]}
+                 for c in row.get("signaturePalette", [])]
+    return {
+        "tagline": row.get("tagline", ""),
+        "description": row.get("description", ""),
+        "chips": chips,
+    }
+
+
+def variant_colors(family, appearance, palette):
+    s = semantic(family, appearance, palette)
+    return {
+        "tokens": {k: s[k] for k in ("bg", "surface", "raised", "fg", "muted", "primary",
+                                     "on_primary", "accent", "border", "control", "focus")},
+        "ansi": [{"name": n, "hex": c} for n, c in zip(
+            ["Black", "Red", "Green", "Yellow", "Blue", "Magenta", "Cyan", "White",
+             "Bright Black", "Bright Red", "Bright Green", "Bright Yellow",
+             "Bright Blue", "Bright Magenta", "Bright Cyan", "Bright White"],
+            palette["ansi"])],
+    }
 
 
 def entry(path, app):
@@ -48,8 +80,9 @@ def main():
         version = FAMILY_ROWS.get(family, {}).get("version", "")
         if not version:  # LexBrief lives only as a token file, not a catalog family
             version = json.loads((PALETTES / f"{family}.tokens.json").read_text()).get("version", "")
-        out = {"id": family, "name": display, "version": version, "variants": []}
-        for variant_id, label, appearance, _palette in variants:
+        out = {"id": family, "name": display, "version": version,
+               **family_meta(family, display), "variants": []}
+        for variant_id, label, appearance, palette in variants:
             files = [
                 entry(f"dist/iterm2/{iterm_name(family, variant_id, appearance)}", "iterm2"),
                 entry(f"dist/vscode/{family}.vsix", "vscode"),
@@ -59,7 +92,9 @@ def main():
                 entry(f"dist/opencode/kygeek-{family}.json", "opencode"),
             ]
             out["variants"].append({"id": variant_id, "label": label,
-                                    "appearance": appearance, "files": files})
+                                    "appearance": appearance,
+                                    **variant_colors(family, appearance, palette),
+                                    "files": files})
         families.append(out)
     manifest = {
         "schemaVersion": 1,
