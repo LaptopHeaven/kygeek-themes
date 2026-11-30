@@ -1,0 +1,133 @@
+{
+  "name": "Deadpool",
+  "version": "1.0.0",
+  "updated": "2026-11-27",
+  "status": "fan-made terminal theme",
+  "source": "Drawn from the cold grade of the Deadpool films: blue-charcoal shadows, steel and lavender highlights, and the one red that refuses to sit still. Not sampled from any studio artwork and not an official product.",
+  "palette": {
+    "suit": "#B01722",
+    "suit-lit": "#E2574F",
+    "eye": "#E8E6E1",
+    "charcoal": "#14171A",
+    "steel": "#8B93A0",
+    "amber": "#D9A25A",
+    "moss": "#82A47F",
+    "slate": "#8FA6BE"
+  },
+  "chips": [
+    { "name": "Suit Red", "hex": "#B01722", "role": "the accent that does the talking" },
+    { "name": "Suit Red, lit", "hex": "#E2574F", "role": "primary, ANSI red" },
+    { "name": "Eye Patch", "hex": "#E8E6E1", "role": "foreground, bold text" },
+    { "name": "Charcoal", "hex": "#14171A", "role": "background" },
+    { "name": "Steel", "hex": "#8B93A0", "role": "muted text, ANSI bright black" },
+    { "name": "Amber", "hex": "#D9A25A", "role": "focus, cursor, ANSI yellow" },
+    { "name": "Moss", "hex": "#82A47F", "role": "ANSI green" },
+    { "name": "Slate", "hex": "#8FA6BE", "role": "ANSI blue" }
+  ],
+  "tokens": {
+    "dark": {
+      "background": "#14171A",
+      "surface": "#1D2328",
+      "surface-raised": "#262E34",
+      "foreground": "#E8E6E1",
+      "muted": "#8B93A0",
+      "primary": "#E2574F",
+      "on-primary": "#14171A",
+      "primary-hover": "#F58B84",
+      "accent": "#D9A25A",
+      "selection": "#3A2A2C",
+      "on-selection": "#E8E6E1",
+      "border": "#414951",
+      "control-border": "#8B93A0",
+      "focus": "#D9A25A"
+    }
+  },
+  "terminal": {
+    "dark": {
+      "file": "Deadpool-Dark.itermcolors",
+      "label": "Deadpool Dark",
+      "background": "#14171A",
+      "foreground": "#E8E6E1",
+      "bold": "#FBFAF7",
+      "cursor": "#D9A25A",
+      "cursor_text": "#14171A",
+      "selection": "#3A2A2C",
+      "selected_text": "#E8E6E1",
+      "link": "#E2574F",
+      "badge": [
+        "#E2574F",
+        0.5
+      ],
+      "cursor_guide": [
+        "#414951",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#262E34",
+          "surface-raised"
+        ],
+        "1": [
+          "#E2574F",
+          "suit red, lit"
+        ],
+        "2": [
+          "#82A47F",
+          "moss"
+        ],
+        "3": [
+          "#D9A25A",
+          "amber"
+        ],
+        "4": [
+          "#8FA6BE",
+          "slate"
+        ],
+        "5": [
+          "#B49AC2",
+          "lavender"
+        ],
+        "6": [
+          "#86B3B3",
+          "cold teal"
+        ],
+        "7": [
+          "#E8E6E1",
+          "eye patch"
+        ],
+        "8": [
+          "#8B93A0",
+          "steel"
+        ],
+        "9": [
+          "#F58B84",
+          "bright suit red"
+        ],
+        "10": [
+          "#A6C6A0",
+          "bright moss"
+        ],
+        "11": [
+          "#EFC98A",
+          "bright amber"
+        ],
+        "12": [
+          "#B4C7DA",
+          "bright slate"
+        ],
+        "13": [
+          "#D3BCDE",
+          "bright lavender"
+        ],
+        "14": [
+          "#A9D2D0",
+          "bright teal"
+        ],
+        "15": [
+          "#FBFAF7",
+          "white"
+        ]
+      }
+    }
+  }
+}

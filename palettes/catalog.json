@@ -1,0 +1,904 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-11-26",
+  "families": [
+    {
+      "id": "heritage",
+      "name": "Heritage",
+      "version": "0.1.0",
+      "status": "draft",
+      "tagline": "Warm neutrals. Muted accents. Timeless typography.",
+      "description": "An understated digital color system for websites, editorial products, and development environments.",
+      "tokens": "data/heritage.tokens.json",
+      "guide": "reference/heritage.html",
+      "css": "downloads/heritage.css",
+      "presets": [
+        "heritage-dark",
+        "heritage-light"
+      ]
+    },
+    {
+      "id": "gibson-95",
+      "name": "Gibson '95",
+      "version": "1.0.0",
+      "status": "original fan-inspired terminal theme",
+      "tagline": "Hack the Planet.",
+      "description": "A neon cyberpunk iTerm2 theme inspired by Hackers (1995). The future, as imagined in 1995.",
+      "signaturePalette": [
+        {
+          "name": "Gibson",
+          "role": "Background Color",
+          "hex": "#070B1A"
+        },
+        {
+          "name": "Cyberspace",
+          "role": "Foreground Color",
+          "hex": "#D7E9FA"
+        },
+        {
+          "name": "Zero Cool",
+          "role": "Ansi 6 Color",
+          "hex": "#39E8FF"
+        },
+        {
+          "name": "Crash Override",
+          "role": "Ansi 2 Color",
+          "hex": "#76FCA3"
+        },
+        {
+          "name": "Acid Burn",
+          "role": "Ansi 5 Color",
+          "hex": "#F16BE8"
+        },
+        {
+          "name": "The Plague",
+          "role": "Ansi 1 Color",
+          "hex": "#FF5278"
+        },
+        {
+          "name": "Cereal Killer",
+          "role": "Ansi 3 Color",
+          "hex": "#FFE566"
+        },
+        {
+          "name": "Phantom Phreak",
+          "role": "Ansi 4 Color",
+          "hex": "#689DFF"
+        },
+        {
+          "name": "Lord Nikon",
+          "role": "Ansi 13 Color",
+          "hex": "#D4A0FF"
+        },
+        {
+          "name": "Hack the Planet",
+          "role": "Cursor Color",
+          "hex": "#B8FF66"
+        },
+        {
+          "name": "Ghost Signal",
+          "role": "Ansi 8 Color",
+          "hex": "#7786A5"
+        },
+        {
+          "name": "Mainframe",
+          "role": "Selection Color",
+          "hex": "#29385D"
+        }
+      ],
+      "presets": [
+        "gibson-95"
+      ]
+    },
+    {
+      "id": "deadpool",
+      "name": "Deadpool",
+      "version": "1.0.0",
+      "status": "fan-made terminal theme",
+      "tagline": "Red suit. Cold light. No patience.",
+      "description": "A dark terminal theme built on the films' blue-charcoal grade, with one loud red and nothing polite in it.",
+      "tokens": "data/deadpool.tokens.json"
+    },
+    {
+      "id": "wildcat",
+      "name": "Wildcat",
+      "version": "1.0.0",
+      "status": "institutional palette, unofficial",
+      "tagline": "UK blue, white, and a little gold.",
+      "description": "The University of Kentucky brand palette as a light and dark interface and terminal theme.",
+      "tokens": "data/wildcat.tokens.json"
+    },
+    {
+      "id": "bloodhorse",
+      "name": "BloodHorse",
+      "version": "1.0.0",
+      "status": "house palette",
+      "tagline": "Navy links, gold rules, one honest red.",
+      "description": "The BloodHorse stylesheets as a light and dark interface and terminal theme.",
+      "tokens": "data/bloodhorse.tokens.json"
+    }
+  ],
+  "presets": [
+    {
+      "id": "heritage-dark",
+      "name": "Heritage Dark",
+      "version": "0.1.0",
+      "family": "heritage",
+      "appearance": "dark",
+      "download": "downloads/Heritage-Dark.itermcolors",
+      "sha256": "ec623cdd88321bc5d301b5318dc68fd11e3cfa04808973d445e6a11695296bfc",
+      "colors": {
+        "Ansi 0 Color": {
+          "hex": "#34372F",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 1 Color": {
+          "hex": "#C98D86",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 10 Color": {
+          "hex": "#C2D3BD",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 11 Color": {
+          "hex": "#DED3B6",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 12 Color": {
+          "hex": "#B9CAD8",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 13 Color": {
+          "hex": "#E5C0CD",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 14 Color": {
+          "hex": "#CFD6CF",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 15 Color": {
+          "hex": "#FAF9F4",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 2 Color": {
+          "hex": "#A9B9AB",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 3 Color": {
+          "hex": "#C7B992",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 4 Color": {
+          "hex": "#9DADB9",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 5 Color": {
+          "hex": "#BFA1B5",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 6 Color": {
+          "hex": "#B2C9C6",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 7 Color": {
+          "hex": "#EAE7D8",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 8 Color": {
+          "hex": "#AAA392",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 9 Color": {
+          "hex": "#E5ABA3",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Background Color": {
+          "hex": "#292B26",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Badge Color": {
+          "hex": "#C69B83",
+          "alpha": 0.5,
+          "colorSpace": "sRGB"
+        },
+        "Bold Color": {
+          "hex": "#EAE7D8",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Cursor Color": {
+          "hex": "#C7B992",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Cursor Guide Color": {
+          "hex": "#41453B",
+          "alpha": 0.25,
+          "colorSpace": "sRGB"
+        },
+        "Cursor Text Color": {
+          "hex": "#292B26",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Foreground Color": {
+          "hex": "#EAE7D8",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Link Color": {
+          "hex": "#A9B9AB",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Selected Text Color": {
+          "hex": "#EAE7D8",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Selection Color": {
+          "hex": "#41453B",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        }
+      },
+      "ansi": [
+        {
+          "index": 0,
+          "name": "Black",
+          "hex": "#34372F",
+          "contrastOnBackground": 1.18
+        },
+        {
+          "index": 1,
+          "name": "Red",
+          "hex": "#C98D86",
+          "contrastOnBackground": 5.2
+        },
+        {
+          "index": 2,
+          "name": "Green",
+          "hex": "#A9B9AB",
+          "contrastOnBackground": 6.96
+        },
+        {
+          "index": 3,
+          "name": "Yellow",
+          "hex": "#C7B992",
+          "contrastOnBackground": 7.35
+        },
+        {
+          "index": 4,
+          "name": "Blue",
+          "hex": "#9DADB9",
+          "contrastOnBackground": 6.21
+        },
+        {
+          "index": 5,
+          "name": "Magenta",
+          "hex": "#BFA1B5",
+          "contrastOnBackground": 6.12
+        },
+        {
+          "index": 6,
+          "name": "Cyan",
+          "hex": "#B2C9C6",
+          "contrastOnBackground": 8.22
+        },
+        {
+          "index": 7,
+          "name": "White",
+          "hex": "#EAE7D8",
+          "contrastOnBackground": 11.53
+        },
+        {
+          "index": 8,
+          "name": "Bright Black",
+          "hex": "#AAA392",
+          "contrastOnBackground": 5.7
+        },
+        {
+          "index": 9,
+          "name": "Bright Red",
+          "hex": "#E5ABA3",
+          "contrastOnBackground": 7.28
+        },
+        {
+          "index": 10,
+          "name": "Bright Green",
+          "hex": "#C2D3BD",
+          "contrastOnBackground": 9.09
+        },
+        {
+          "index": 11,
+          "name": "Bright Yellow",
+          "hex": "#DED3B6",
+          "contrastOnBackground": 9.61
+        },
+        {
+          "index": 12,
+          "name": "Bright Blue",
+          "hex": "#B9CAD8",
+          "contrastOnBackground": 8.52
+        },
+        {
+          "index": 13,
+          "name": "Bright Magenta",
+          "hex": "#E5C0CD",
+          "contrastOnBackground": 8.69
+        },
+        {
+          "index": 14,
+          "name": "Bright Cyan",
+          "hex": "#CFD6CF",
+          "contrastOnBackground": 9.66
+        },
+        {
+          "index": 15,
+          "name": "Bright White",
+          "hex": "#FAF9F4",
+          "contrastOnBackground": 13.57
+        }
+      ],
+      "contrast": {
+        "foreground": 11.53,
+        "selection": 7.91,
+        "cursor": 7.35,
+        "minimumChromaticANSI": 5.2
+      },
+      "recommendedProfile": {
+        "font": "IBM Plex Mono",
+        "fontSizePt": 13,
+        "horizontalSpacingPercent": 100,
+        "verticalSpacingPercent": 115,
+        "cursor": "vertical bar",
+        "cursorBlink": false,
+        "transparencyPercent": 0,
+        "blur": false,
+        "brightColorsForBold": true
+      },
+      "validation": {
+        "plistParsed": true,
+        "actualITerm2ImportTested": false
+      }
+    },
+    {
+      "id": "heritage-light",
+      "name": "Heritage Light",
+      "version": "0.1.0",
+      "family": "heritage",
+      "appearance": "light",
+      "download": "downloads/Heritage-Light.itermcolors",
+      "sha256": "39ab0517a40e11547ff3cf51041243fb0f6412d61070943f547612861753bdf9",
+      "colors": {
+        "Ansi 0 Color": {
+          "hex": "#292B26",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 1 Color": {
+          "hex": "#874C49",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 10 Color": {
+          "hex": "#386047",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 11 Color": {
+          "hex": "#72571D",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 12 Color": {
+          "hex": "#365774",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 13 Color": {
+          "hex": "#84456B",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 14 Color": {
+          "hex": "#2D6664",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 15 Color": {
+          "hex": "#FAF9F4",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 2 Color": {
+          "hex": "#4D6152",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 3 Color": {
+          "hex": "#645331",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 4 Color": {
+          "hex": "#455B70",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 5 Color": {
+          "hex": "#79506A",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 6 Color": {
+          "hex": "#3F6261",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 7 Color": {
+          "hex": "#B6B2A0",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 8 Color": {
+          "hex": "#635D4F",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 9 Color": {
+          "hex": "#913E37",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Background Color": {
+          "hex": "#EAE7D8",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Badge Color": {
+          "hex": "#795442",
+          "alpha": 0.5,
+          "colorSpace": "sRGB"
+        },
+        "Bold Color": {
+          "hex": "#292B26",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Cursor Color": {
+          "hex": "#485C54",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Cursor Guide Color": {
+          "hex": "#CFD6CF",
+          "alpha": 0.25,
+          "colorSpace": "sRGB"
+        },
+        "Cursor Text Color": {
+          "hex": "#EAE7D8",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Foreground Color": {
+          "hex": "#292B26",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Link Color": {
+          "hex": "#4D6152",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Selected Text Color": {
+          "hex": "#292B26",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Selection Color": {
+          "hex": "#CFD6CF",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        }
+      },
+      "ansi": [
+        {
+          "index": 0,
+          "name": "Black",
+          "hex": "#292B26",
+          "contrastOnBackground": 11.53
+        },
+        {
+          "index": 1,
+          "name": "Red",
+          "hex": "#874C49",
+          "contrastOnBackground": 5.35
+        },
+        {
+          "index": 2,
+          "name": "Green",
+          "hex": "#4D6152",
+          "contrastOnBackground": 5.38
+        },
+        {
+          "index": 3,
+          "name": "Yellow",
+          "hex": "#645331",
+          "contrastOnBackground": 5.99
+        },
+        {
+          "index": 4,
+          "name": "Blue",
+          "hex": "#455B70",
+          "contrastOnBackground": 5.67
+        },
+        {
+          "index": 5,
+          "name": "Magenta",
+          "hex": "#79506A",
+          "contrastOnBackground": 5.34
+        },
+        {
+          "index": 6,
+          "name": "Cyan",
+          "hex": "#3F6261",
+          "contrastOnBackground": 5.4
+        },
+        {
+          "index": 7,
+          "name": "White",
+          "hex": "#B6B2A0",
+          "contrastOnBackground": 1.72
+        },
+        {
+          "index": 8,
+          "name": "Bright Black",
+          "hex": "#635D4F",
+          "contrastOnBackground": 5.27
+        },
+        {
+          "index": 9,
+          "name": "Bright Red",
+          "hex": "#913E37",
+          "contrastOnBackground": 5.74
+        },
+        {
+          "index": 10,
+          "name": "Bright Green",
+          "hex": "#386047",
+          "contrastOnBackground": 5.77
+        },
+        {
+          "index": 11,
+          "name": "Bright Yellow",
+          "hex": "#72571D",
+          "contrastOnBackground": 5.46
+        },
+        {
+          "index": 12,
+          "name": "Bright Blue",
+          "hex": "#365774",
+          "contrastOnBackground": 6.1
+        },
+        {
+          "index": 13,
+          "name": "Bright Magenta",
+          "hex": "#84456B",
+          "contrastOnBackground": 5.56
+        },
+        {
+          "index": 14,
+          "name": "Bright Cyan",
+          "hex": "#2D6664",
+          "contrastOnBackground": 5.29
+        },
+        {
+          "index": 15,
+          "name": "Bright White",
+          "hex": "#FAF9F4",
+          "contrastOnBackground": 1.18
+        }
+      ],
+      "contrast": {
+        "foreground": 11.53,
+        "selection": 9.66,
+        "cursor": 5.77,
+        "minimumChromaticANSI": 5.29
+      },
+      "recommendedProfile": {
+        "font": "IBM Plex Mono",
+        "fontSizePt": 13,
+        "horizontalSpacingPercent": 100,
+        "verticalSpacingPercent": 115,
+        "cursor": "vertical bar",
+        "cursorBlink": false,
+        "transparencyPercent": 0,
+        "blur": false,
+        "brightColorsForBold": true
+      },
+      "validation": {
+        "plistParsed": true,
+        "actualITerm2ImportTested": false
+      }
+    },
+    {
+      "id": "gibson-95",
+      "name": "Gibson '95",
+      "version": "1.0.0",
+      "family": "gibson-95",
+      "appearance": "dark",
+      "download": "downloads/Hackers-1995-Gibson.itermcolors",
+      "sha256": "0b6163ac47c8eb7263c2dc1041b28e2bc5bd9e228fde485469689b4bd58d94e0",
+      "colors": {
+        "Ansi 0 Color": {
+          "hex": "#141B30",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 1 Color": {
+          "hex": "#FF5278",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 10 Color": {
+          "hex": "#B8FF66",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 11 Color": {
+          "hex": "#FFF3A1",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 12 Color": {
+          "hex": "#9CB8FF",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 13 Color": {
+          "hex": "#D4A0FF",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 14 Color": {
+          "hex": "#A0F8FF",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 15 Color": {
+          "hex": "#F2FAFF",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 2 Color": {
+          "hex": "#76FCA3",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 3 Color": {
+          "hex": "#FFE566",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 4 Color": {
+          "hex": "#689DFF",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 5 Color": {
+          "hex": "#F16BE8",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 6 Color": {
+          "hex": "#39E8FF",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 7 Color": {
+          "hex": "#CDDDF2",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 8 Color": {
+          "hex": "#7786A5",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Ansi 9 Color": {
+          "hex": "#FF8CA3",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Background Color": {
+          "hex": "#070B1A",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Badge Color": {
+          "hex": "#F16BE8",
+          "alpha": 0.5,
+          "colorSpace": "sRGB"
+        },
+        "Bold Color": {
+          "hex": "#F2FAFF",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Cursor Color": {
+          "hex": "#B8FF66",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Cursor Guide Color": {
+          "hex": "#39E8FF",
+          "alpha": 0.16,
+          "colorSpace": "sRGB"
+        },
+        "Cursor Text Color": {
+          "hex": "#070B1A",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Foreground Color": {
+          "hex": "#D7E9FA",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Link Color": {
+          "hex": "#39E8FF",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Selected Text Color": {
+          "hex": "#F2FAFF",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        },
+        "Selection Color": {
+          "hex": "#29385D",
+          "alpha": 1.0,
+          "colorSpace": "sRGB"
+        }
+      },
+      "ansi": [
+        {
+          "index": 0,
+          "name": "Black",
+          "hex": "#141B30",
+          "contrastOnBackground": 1.15
+        },
+        {
+          "index": 1,
+          "name": "Red",
+          "hex": "#FF5278",
+          "contrastOnBackground": 6.28
+        },
+        {
+          "index": 2,
+          "name": "Green",
+          "hex": "#76FCA3",
+          "contrastOnBackground": 15.14
+        },
+        {
+          "index": 3,
+          "name": "Yellow",
+          "hex": "#FFE566",
+          "contrastOnBackground": 15.54
+        },
+        {
+          "index": 4,
+          "name": "Blue",
+          "hex": "#689DFF",
+          "contrastOnBackground": 7.33
+        },
+        {
+          "index": 5,
+          "name": "Magenta",
+          "hex": "#F16BE8",
+          "contrastOnBackground": 7.47
+        },
+        {
+          "index": 6,
+          "name": "Cyan",
+          "hex": "#39E8FF",
+          "contrastOnBackground": 13.21
+        },
+        {
+          "index": 7,
+          "name": "White",
+          "hex": "#CDDDF2",
+          "contrastOnBackground": 14.2
+        },
+        {
+          "index": 8,
+          "name": "Bright Black",
+          "hex": "#7786A5",
+          "contrastOnBackground": 5.35
+        },
+        {
+          "index": 9,
+          "name": "Bright Red",
+          "hex": "#FF8CA3",
+          "contrastOnBackground": 8.89
+        },
+        {
+          "index": 10,
+          "name": "Bright Green",
+          "hex": "#B8FF66",
+          "contrastOnBackground": 16.36
+        },
+        {
+          "index": 11,
+          "name": "Bright Yellow",
+          "hex": "#FFF3A1",
+          "contrastOnBackground": 17.34
+        },
+        {
+          "index": 12,
+          "name": "Bright Blue",
+          "hex": "#9CB8FF",
+          "contrastOnBackground": 10.0
+        },
+        {
+          "index": 13,
+          "name": "Bright Magenta",
+          "hex": "#D4A0FF",
+          "contrastOnBackground": 9.58
+        },
+        {
+          "index": 14,
+          "name": "Bright Cyan",
+          "hex": "#A0F8FF",
+          "contrastOnBackground": 16.2
+        },
+        {
+          "index": 15,
+          "name": "Bright White",
+          "hex": "#F2FAFF",
+          "contrastOnBackground": 18.56
+        }
+      ],
+      "contrast": {
+        "foreground": 15.79,
+        "selection": 10.94,
+        "cursor": 16.36,
+        "minimumChromaticANSI": 6.28
+      },
+      "recommendedProfile": {
+        "font": "IBM Plex Mono",
+        "fontSizePt": 14,
+        "horizontalSpacingPercent": 100,
+        "verticalSpacingPercent": 115,
+        "cursor": "block",
+        "cursorBlink": true,
+        "transparencyPercent": 0,
+        "blur": false,
+        "brightColorsForBold": true
+      },
+      "validation": {
+        "plistParsed": true,
+        "actualITerm2ImportTested": false
+      }
+    }
+  ],
+  "license": null
+}

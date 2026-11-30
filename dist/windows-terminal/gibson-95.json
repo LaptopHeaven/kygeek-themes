@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Gibson '95",
+      "background": "#070B1A",
+      "foreground": "#D7E9FA",
+      "cursorColor": "#B8FF66",
+      "selectionBackground": "#29385D",
+      "black": "#141B30",
+      "red": "#FF5278",
+      "green": "#76FCA3",
+      "yellow": "#FFE566",
+      "blue": "#689DFF",
+      "purple": "#F16BE8",
+      "cyan": "#39E8FF",
+      "white": "#CDDDF2",
+      "brightBlack": "#7786A5",
+      "brightRed": "#FF8CA3",
+      "brightGreen": "#B8FF66",
+      "brightYellow": "#FFF3A1",
+      "brightBlue": "#9CB8FF",
+      "brightPurple": "#D4A0FF",
+      "brightCyan": "#A0F8FF",
+      "brightWhite": "#F2FAFF"
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "name": "BloodHorse",
+  "version": "1.0.0",
+  "updated": "2026-11-27",
+  "status": "house palette",
+  "source": "Sampled from BloodHorse's published stylesheets (cdn.bloodhorse.com/assets/2017/css/default.css, BloodHorsePlus.css, HotProspect.css). Link navy, slate green table heads, the Triple Crown purple bars, the gold rules and the one warning red come from production CSS, and so does the dark pair: the Plus templates' #1A232E band with #FFF3E0 text. Extra ANSI shades are derived where the site has no equivalent.",
+  "palette": {
+    "ink": "#292B2C",
+    "rule": "#D9D5CE",
+    "panel": "#ECEBEA",
+    "navy": "#2F3E6E",
+    "slate": "#2F4F4F",
+    "purple": "#423658",
+    "gold": "#A59163",
+    "deepgold": "#90762A",
+    "red": "#A01F1F",
+    "highlight": "#F3D786",
+    "plusSlate": "#1A232E",
+    "plusCream": "#FFF3E0"
+  },
+  "chips": [
+    {
+      "name": "Ink",
+      "hex": "#292B2C",
+      "role": "body text"
+    },
+    {
+      "name": "Rule Gray",
+      "hex": "#D9D5CE",
+      "role": "borders, dotted rules, selection"
+    },
+    {
+      "name": "Panel",
+      "hex": "#ECEBEA",
+      "role": "sidebars, blockquotes, hover rows"
+    },
+    {
+      "name": "Link Navy",
+      "hex": "#2F3E6E",
+      "role": "links, primary"
+    },
+    {
+      "name": "Slate Green",
+      "hex": "#2F4F4F",
+      "role": "table heads, section bars, focus"
+    },
+    {
+      "name": "Purple",
+      "hex": "#423658",
+      "role": "Triple Crown bars, ANSI magenta"
+    },
+    {
+      "name": "Gold",
+      "hex": "#A59163",
+      "role": "house accent, 3.07:1 - never text on white"
+    },
+    {
+      "name": "Deep Gold",
+      "hex": "#90762A",
+      "role": "citations, ANSI yellow"
+    },
+    {
+      "name": "Blood Red",
+      "hex": "#A01F1F",
+      "role": "alerts, ANSI red"
+    },
+    {
+      "name": "Highlight",
+      "hex": "#F3D786",
+      "role": "mark pen, badges"
+    },
+    {
+      "name": "Plus Slate",
+      "hex": "#1A232E",
+      "role": "dark background, from the Plus templates"
+    },
+    {
+      "name": "Plus Cream",
+      "hex": "#FFF3E0",
+      "role": "dark-mode text"
+    }
+  ],
+  "tokens": {
+    "light": {
+      "background": "#FFFFFF",
+      "surface": "#ECEBEA",
+      "surface-raised": "#F8F6F2",
+      "foreground": "#292B2C",
+      "muted": "#636C72",
+      "primary": "#2F3E6E",
+      "on-primary": "#FFFFFF",
+      "primary-hover": "#292E3D",
+      "accent": "#8A6F24",
+      "selection": "#D9D5CE",
+      "on-selection": "#292B2C",
+      "border": "#D9D5CE",
+      "control-border": "#B6B2AA",
+      "focus": "#2F4F4F",
+      "success": "#09482F",
+      "warning": "#8A6F24",
+      "error": "#A01F1F",
+      "info": "#2F3E6E",
+      "syntax-keyword": "#2F3E6E",
+      "syntax-string": "#09482F",
+      "syntax-function": "#2F4F4F",
+      "syntax-variable": "#423658",
+      "syntax-number": "#8A6F24",
+      "syntax-constant": "#8A6F24",
+      "syntax-comment": "#636C72",
+      "syntax-operator": "#292B2C"
+    },
+    "dark": {
+      "background": "#1A232E",
+      "surface": "#212D3A",
+      "surface-raised": "#2C3B4B",
+      "foreground": "#FFF3E0",
+      "muted": "#B6B2AA",
+      "primary": "#D4BA6F",
+      "on-primary": "#1B1F2A",
+      "primary-hover": "#E6D292",
+      "accent": "#B49BC8",
+      "selection": "#33445A",
+      "on-selection": "#FFF3E0",
+      "border": "#3B4C61",
+      "control-border": "#8A94AC",
+      "focus": "#D4BA6F",
+      "success": "#7FB894",
+      "warning": "#D4BA6F",
+      "error": "#D9756C",
+      "info": "#A8BEDF",
+      "syntax-keyword": "#D4BA6F",
+      "syntax-string": "#7FB894",
+      "syntax-function": "#84BFC0",
+      "syntax-variable": "#C0A7D6",
+      "syntax-number": "#E6D292",
+      "syntax-constant": "#E6D292",
+      "syntax-comment": "#8A94AC",
+      "syntax-operator": "#FFF3E0"
+    }
+  },
+  "terminal": {
+    "light": {
+      "file": "BloodHorse-Light.itermcolors",
+      "label": "BloodHorse Light",
+      "background": "#FFFFFF",
+      "foreground": "#292B2C",
+      "bold": "#1A1A1A",
+      "cursor": "#2F3E6E",
+      "cursor_text": "#FFFFFF",
+      "selection": "#D9D5CE",
+      "selected_text": "#292B2C",
+      "link": "#2F3E6E",
+      "badge": [
+        "#A59163",
+        0.5
+      ],
+      "cursor_guide": [
+        "#B6B2AA",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#292B2C",
+          "ink"
+        ],
+        "1": [
+          "#A01F1F",
+          "blood red"
+        ],
+        "2": [
+          "#09482F",
+          "deep green"
+        ],
+        "3": [
+          "#8A6F24",
+          "deep gold"
+        ],
+        "4": [
+          "#2F3E6E",
+          "link navy"
+        ],
+        "5": [
+          "#423658",
+          "purple"
+        ],
+        "6": [
+          "#2F4F4F",
+          "slate green"
+        ],
+        "7": [
+          "#636C72",
+          "caption gray, faint by convention"
+        ],
+        "8": [
+          "#555555",
+          "metadata gray"
+        ],
+        "9": [
+          "#831F1F",
+          "deep red"
+        ],
+        "10": [
+          "#0F5F3E",
+          "bright green, derived"
+        ],
+        "11": [
+          "#7F6520",
+          "bright gold, derived"
+        ],
+        "12": [
+          "#26509A",
+          "bright blue, derived"
+        ],
+        "13": [
+          "#5A3F72",
+          "bright purple, derived"
+        ],
+        "14": [
+          "#26696B",
+          "bright teal, derived"
+        ],
+        "15": [
+          "#FFFFFF",
+          "white, faint by convention"
+        ]
+      }
+    },
+    "dark": {
+      "file": "BloodHorse-Dark.itermcolors",
+      "label": "BloodHorse Dark",
+      "background": "#1A232E",
+      "foreground": "#FFF3E0",
+      "bold": "#FFFFFF",
+      "cursor": "#D4BA6F",
+      "cursor_text": "#1A232E",
+      "selection": "#33445A",
+      "selected_text": "#FFF3E0",
+      "link": "#D4BA6F",
+      "badge": [
+        "#B49BC8",
+        0.5
+      ],
+      "cursor_guide": [
+        "#3B4459",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#2C3B4B",
+          "raised surface"
+        ],
+        "1": [
+          "#D9756C",
+          "red, lifted"
+        ],
+        "2": [
+          "#7FB894",
+          "green, lifted"
+        ],
+        "3": [
+          "#D4BA6F",
+          "gold, lifted"
+        ],
+        "4": [
+          "#A8BEDF",
+          "navy, lifted"
+        ],
+        "5": [
+          "#C0A7D6",
+          "purple, lifted"
+        ],
+        "6": [
+          "#84BFC0",
+          "slate green, lifted"
+        ],
+        "7": [
+          "#FFF3E0",
+          "plus cream"
+        ],
+        "8": [
+          "#B6B2AA",
+          "rule gray, lifted"
+        ],
+        "9": [
+          "#ECA097",
+          "bright red"
+        ],
+        "10": [
+          "#9FD0B0",
+          "bright green"
+        ],
+        "11": [
+          "#E6D292",
+          "bright gold"
+        ],
+        "12": [
+          "#C4D4F0",
+          "bright blue"
+        ],
+        "13": [
+          "#D9C4EA",
+          "bright purple"
+        ],
+        "14": [
+          "#A2D6D7",
+          "bright teal"
+        ],
+        "15": [
+          "#FFFFFF",
+          "white"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "name": "LexBrief",
+  "version": "1.0.0",
+  "updated": "2026-11-26",
+  "source": "Derived from the Lexington Brief house tokens (lexington-news/design/tokens.css and DESIGN.md). The six warm tokens are the site's own values; the blue, plum and teal terminal slots are derived, because ANSI needs three cool hues and the web palette is deliberately warm-only.",
+  "tokens": {
+    "light": {
+      "paper": "#F4F1EA",
+      "paper-raised": "#FBF9F4",
+      "ink": "#1C1C1C",
+      "muted": "#5A564D",
+      "brand": "#2F6B3F",
+      "brand-hover": "#1E3D2F",
+      "accent": "#B8691E",
+      "accent-text": "#9A5210",
+      "secondary": "#6B5344",
+      "alert": "#B0202B",
+      "line": "#D9D3C4",
+      "line-strong": "#857F6F",
+      "deep": "#1E3D2F",
+      "on-brand": "#FFFFFF"
+    },
+    "dark": {
+      "paper": "#121A15",
+      "paper-raised": "#1A2520",
+      "ink": "#ECE8DD",
+      "muted": "#A9A596",
+      "brand": "#7DB88A",
+      "brand-hover": "#9BCBA6",
+      "accent": "#E0A15A",
+      "accent-text": "#E0A15A",
+      "secondary": "#C4A48F",
+      "alert": "#E8737C",
+      "line": "#2A3730",
+      "line-strong": "#7A7666",
+      "deep": "#0C120F",
+      "on-brand": "#121A15"
+    }
+  },
+  "terminal": {
+    "light": {
+      "file": "LexBrief-Light.itermcolors",
+      "label": "LexBrief Light",
+      "background": "#F4F1EA",
+      "foreground": "#1C1C1C",
+      "bold": "#1C1C1C",
+      "cursor": "#2F6B3F",
+      "cursor_text": "#FFFFFF",
+      "selection": "#D9D3C4",
+      "selected_text": "#1C1C1C",
+      "link": "#2F6B3F",
+      "badge": [
+        "#B8691E",
+        0.5
+      ],
+      "cursor_guide": [
+        "#857F6F",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#1C1C1C",
+          "ink"
+        ],
+        "1": [
+          "#B0202B",
+          "alert"
+        ],
+        "2": [
+          "#2F6B3F",
+          "brand"
+        ],
+        "3": [
+          "#9A5210",
+          "accent-text"
+        ],
+        "4": [
+          "#35606E",
+          "derived blue"
+        ],
+        "5": [
+          "#7A4A63",
+          "derived plum"
+        ],
+        "6": [
+          "#2E6A66",
+          "derived teal"
+        ],
+        "7": [
+          "#6F6A5F",
+          "line-strong"
+        ],
+        "8": [
+          "#5A564D",
+          "muted"
+        ],
+        "9": [
+          "#8C1520",
+          "bright red"
+        ],
+        "10": [
+          "#1E3D2F",
+          "deep green"
+        ],
+        "11": [
+          "#7A3F0A",
+          "deep gold"
+        ],
+        "12": [
+          "#22475A",
+          "deep blue"
+        ],
+        "13": [
+          "#5E3450",
+          "deep plum"
+        ],
+        "14": [
+          "#1F504D",
+          "deep teal"
+        ],
+        "15": [
+          "#857F6F",
+          "line-strong, faint by convention"
+        ]
+      }
+    },
+    "dark": {
+      "file": "LexBrief-Dark.itermcolors",
+      "label": "LexBrief Dark",
+      "background": "#121A15",
+      "foreground": "#ECE8DD",
+      "bold": "#FAF8F1",
+      "cursor": "#7DB88A",
+      "cursor_text": "#121A15",
+      "selection": "#1E3D2F",
+      "selected_text": "#ECE8DD",
+      "link": "#7DB88A",
+      "badge": [
+        "#E0A15A",
+        0.5
+      ],
+      "cursor_guide": [
+        "#7DB88A",
+        0.2
+      ],
+      "ansi": {
+        "0": [
+          "#2A3730",
+          "line"
+        ],
+        "1": [
+          "#E8737C",
+          "alert"
+        ],
+        "2": [
+          "#7DB88A",
+          "brand"
+        ],
+        "3": [
+          "#E0A15A",
+          "accent"
+        ],
+        "4": [
+          "#7FB0BE",
+          "derived blue"
+        ],
+        "5": [
+          "#D2A0BE",
+          "derived plum"
+        ],
+        "6": [
+          "#8FC9C2",
+          "derived teal"
+        ],
+        "7": [
+          "#ECE8DD",
+          "ink"
+        ],
+        "8": [
+          "#9A9588",
+          "derived gray"
+        ],
+        "9": [
+          "#F49299",
+          "bright red"
+        ],
+        "10": [
+          "#9BCBA6",
+          "brand-hover"
+        ],
+        "11": [
+          "#F0BC7E",
+          "bright gold"
+        ],
+        "12": [
+          "#A3CDD9",
+          "bright blue"
+        ],
+        "13": [
+          "#E6BFD4",
+          "bright plum"
+        ],
+        "14": [
+          "#A9DCD5",
+          "bright teal"
+        ],
+        "15": [
+          "#FAF8F1",
+          "near white"
+        ]
+      }
+    }
+  }
+}

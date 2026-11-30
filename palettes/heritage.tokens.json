@@ -1,0 +1,132 @@
+{
+  "name": "Heritage",
+  "version": "0.1.0",
+  "status": "draft",
+  "source": "Core sRGB values sampled from supplied reference image; derived scales and roles are proposed digital colors.",
+  "palette": {
+    "webster": "#6A7F6E",
+    "shakespeare": "#C7B992",
+    "nelson": "#CFD6CF",
+    "copper": "#95725E",
+    "cream": "#EAE7D8",
+    "townsend": "#5F4544",
+    "aster": "#E5DAD6",
+    "durango": "#635D4F"
+  },
+  "scales": {
+    "webster": {
+      "900": "#37483C",
+      "700": "#536858",
+      "500": "#6A7F6E",
+      "300": "#A9B9AB",
+      "100": "#DFE7DF"
+    },
+    "shakespeare": {
+      "900": "#645331",
+      "700": "#8F7E55",
+      "500": "#C7B992",
+      "300": "#DED3B6",
+      "100": "#F1EBDD"
+    },
+    "nelson": {
+      "900": "#485C54",
+      "700": "#84978D",
+      "500": "#CFD6CF",
+      "300": "#E2E7E2",
+      "100": "#F2F5F2"
+    },
+    "copper": {
+      "900": "#583B2E",
+      "700": "#795442",
+      "500": "#95725E",
+      "300": "#C69B83",
+      "100": "#EAD6CA"
+    },
+    "cream": {
+      "900": "#797565",
+      "700": "#B6B2A0",
+      "500": "#EAE7D8",
+      "300": "#F2EFE5",
+      "100": "#FAF9F4"
+    },
+    "townsend": {
+      "900": "#352625",
+      "700": "#483332",
+      "500": "#5F4544",
+      "300": "#A38280",
+      "100": "#DCC5C3"
+    },
+    "aster": {
+      "900": "#695150",
+      "700": "#A48A87",
+      "500": "#E5DAD6",
+      "300": "#EFE6E3",
+      "100": "#F8F3F1"
+    },
+    "durango": {
+      "900": "#343127",
+      "700": "#484337",
+      "500": "#635D4F",
+      "300": "#AAA392",
+      "100": "#DEDACF"
+    }
+  },
+  "themes": {
+    "light": {
+      "background": "#EAE7D8",
+      "surface": "#E5DAD6",
+      "surface-raised": "#FAF9F4",
+      "foreground": "#292B26",
+      "muted": "#635D4F",
+      "primary": "#4D6152",
+      "on-primary": "#EAE7D8",
+      "primary-hover": "#37483C",
+      "accent": "#795442",
+      "selection": "#CFD6CF",
+      "on-selection": "#292B26",
+      "border": "#C7B992",
+      "control-border": "#797565",
+      "focus": "#485C54",
+      "success": "#4D6152",
+      "warning": "#645331",
+      "error": "#5F4544",
+      "info": "#485C54",
+      "syntax-keyword": "#795442",
+      "syntax-string": "#4D6152",
+      "syntax-function": "#4D6152",
+      "syntax-variable": "#485C54",
+      "syntax-number": "#5F4544",
+      "syntax-constant": "#5F4544",
+      "syntax-comment": "#635D4F",
+      "syntax-operator": "#292B26"
+    },
+    "dark": {
+      "background": "#292B26",
+      "surface": "#34372F",
+      "surface-raised": "#41453B",
+      "foreground": "#EAE7D8",
+      "muted": "#A9B9AB",
+      "primary": "#A9B9AB",
+      "on-primary": "#292B26",
+      "primary-hover": "#DFE7DF",
+      "accent": "#C69B83",
+      "selection": "#41453B",
+      "on-selection": "#EAE7D8",
+      "border": "#635D4F",
+      "control-border": "#AAA392",
+      "focus": "#C7B992",
+      "success": "#A9B9AB",
+      "warning": "#C7B992",
+      "error": "#DCC5C3",
+      "info": "#CFD6CF",
+      "syntax-keyword": "#C69B83",
+      "syntax-string": "#C7B992",
+      "syntax-function": "#A9B9AB",
+      "syntax-variable": "#CFD6CF",
+      "syntax-number": "#E5DAD6",
+      "syntax-constant": "#E5DAD6",
+      "syntax-comment": "#A9B9AB",
+      "syntax-operator": "#EAE7D8"
+    }
+  }
+}

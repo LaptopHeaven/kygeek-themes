@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "generated": "2026-11-30T16:52:25Z",
+  "apps": [
+    "iterm2",
+    "vscode",
+    "windows-terminal",
+    "ubuntu",
+    "claude",
+    "opencode"
+  ],
+  "families": [
+    {
+      "id": "heritage",
+      "name": "Heritage",
+      "version": "0.1.0",
+      "variants": [
+        {
+          "id": "heritage-light",
+          "label": "Heritage Light",
+          "appearance": "light",
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Heritage-Light.itermcolors",
+              "bytes": 8683,
+              "sha256": "39ab0517a40e11547ff3cf51041243fb0f6412d61070943f547612861753bdf9"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/heritage.vsix",
+              "bytes": 3224,
+              "sha256": "ce2e955841274225450b7b6ccd99994cda435069ec79af50a76ebd730e919394"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/heritage.json",
+              "bytes": 1297,
+              "sha256": "e588bb6312fa81c510e56235d19e1010db839f314c9f7dbb5f339081013900d3"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-heritage.sh",
+              "bytes": 2213,
+              "sha256": "f6e4ffefd1543804c517a61594a0e9bf5d6ffc85178a36416f13bc4f36c46555"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/heritage-light.json",
+              "bytes": 1705,
+              "sha256": "22280cc1bd8af7b9474e8dad276f1b2c9635259d48565a295e9645f4dd81000b"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-heritage.json",
+              "bytes": 5189,
+              "sha256": "1512f5e3cb1c5a2b9832440ec797a4549dce6496681f246922ebd8dc0a67f94e"
+            }
+          ]
+        },
+        {
+          "id": "heritage-dark",
+          "label": "Heritage Dark",
+          "appearance": "dark",
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Heritage-Dark.itermcolors",
+              "bytes": 8674,
+              "sha256": "ec623cdd88321bc5d301b5318dc68fd11e3cfa04808973d445e6a11695296bfc"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/heritage.vsix",
+              "bytes": 3224,
+              "sha256": "ce2e955841274225450b7b6ccd99994cda435069ec79af50a76ebd730e919394"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/heritage.json",
+              "bytes": 1297,
+              "sha256": "e588bb6312fa81c510e56235d19e1010db839f314c9f7dbb5f339081013900d3"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-heritage.sh",
+              "bytes": 2213,
+              "sha256": "f6e4ffefd1543804c517a61594a0e9bf5d6ffc85178a36416f13bc4f36c46555"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/heritage-dark.json",
+              "bytes": 1703,
+              "sha256": "8f360c8d7f28ddb6c7aa71e67f4e31ac156ea3c435f38eb1ad0f785a83003f5c"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-heritage.json",
+              "bytes": 5189,
+              "sha256": "1512f5e3cb1c5a2b9832440ec797a4549dce6496681f246922ebd8dc0a67f94e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gibson-95",
+      "name": "Gibson '95",
+      "version": "1.0.0",
+      "variants": [
+        {
+          "id": "gibson-95",
+          "label": "Gibson '95",
+          "appearance": "dark",
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Hackers-1995-Gibson.itermcolors",
+              "bytes": 8396,
+              "sha256": "0b6163ac47c8eb7263c2dc1041b28e2bc5bd9e228fde485469689b4bd58d94e0"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/gibson-95.vsix",
+              "bytes": 2233,
+              "sha256": "a8a366e36c33bf1d97944c3116004af2c1615f327c8272c520ca2b4e1db88d97"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/gibson-95.json",
+              "bytes": 656,
+              "sha256": "2578ce5d689a3d318d4c9b63420b8124a7d12bb4f9102f11475efaee1cb0ebfe"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-gibson-95.sh",
+              "bytes": 1689,
+              "sha256": "cb881ae0f3e3a4ea8b7ebc73c4fb7e03af26bdb09e3374d28319bf88f28eb9d2"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/gibson-95-dark.json",
+              "bytes": 1700,
+              "sha256": "08eb5b5699431feb267060bb95ca14b46603b78cbc1c4afecf2b784da0e7616f"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-gibson-95.json",
+              "bytes": 2617,
+              "sha256": "37594382c371579f795173806bfc3051321432a2d384e71aca9f9ae817cec00d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexbrief",
+      "name": "LexBrief",
+      "version": "1.0.0",
+      "variants": [
+        {
+          "id": "lexbrief-light",
+          "label": "LexBrief Light",
+          "appearance": "light",
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/LexBrief-Light.itermcolors",
+              "bytes": 8652,
+              "sha256": "0e86f4c38012f3538f33e485f115618cfe609c15a7563d937c3af85140df087c"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/lexbrief.vsix",
+              "bytes": 3219,
+              "sha256": "74ff03b804da76e1a7cbdde849eb3367892b5c61e791be6d4ac95f00ddeff158"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/lexbrief.json",
+              "bytes": 1297,
+              "sha256": "c5cfe1ae508b7b471875f1a1142d9a16e0c2698195b731b4781705dde588c9e9"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-lexbrief.sh",
+              "bytes": 2209,
+              "sha256": "96f276414a14cb0315bc54c9cf13915accd0997c950a0976441fb5a8c6df474a"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/lexbrief-light.json",
+              "bytes": 1705,
+              "sha256": "212c31aec52e23369f886a43abb1248c5c2432d6498ef39c74f96b27b831bc60"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-lexbrief.json",
+              "bytes": 5189,
+              "sha256": "78f2ca44378e0934cde0ef6eda3fc0925bbc4aeae979bbcc4a19a2541b04eced"
+            }
+          ]
+        },
+        {
+          "id": "lexbrief-dark",
+          "label": "LexBrief Dark",
+          "appearance": "dark",
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/LexBrief-Dark.itermcolors",
+              "bytes": 8670,
+              "sha256": "f9edd72fa8b6232439481204dc475eb317553736ba3c5a8c03a5240f8e0bea0f"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/lexbrief.vsix",
+              "bytes": 3219,
+              "sha256": "74ff03b804da76e1a7cbdde849eb3367892b5c61e791be6d4ac95f00ddeff158"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/lexbrief.json",
+              "bytes": 1297,
+              "sha256": "c5cfe1ae508b7b471875f1a1142d9a16e0c2698195b731b4781705dde588c9e9"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-lexbrief.sh",
+              "bytes": 2209,
+              "sha256": "96f276414a14cb0315bc54c9cf13915accd0997c950a0976441fb5a8c6df474a"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/lexbrief-dark.json",
+              "bytes": 1703,
+              "sha256": "e34cfffda8785b095acd99921712f9f0132c018c8598e2f1995d5f62f0e12643"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-lexbrief.json",
+              "bytes": 5189,
+              "sha256": "78f2ca44378e0934cde0ef6eda3fc0925bbc4aeae979bbcc4a19a2541b04eced"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deadpool",
+      "name": "Deadpool",
+      "version": "1.0.0",
+      "variants": [
+        {
+          "id": "deadpool-dark",
+          "label": "Deadpool Dark",
+          "appearance": "dark",
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Deadpool-Dark.itermcolors",
+              "bytes": 8681,
+              "sha256": "ae975d05ba6b9075af7f8a0ff700ee4c504a101d0a1e077403c747ef88b78b6a"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/deadpool.vsix",
+              "bytes": 2250,
+              "sha256": "80a62ca12c05c1ffa31180d153e41dfd146f55535726cf8219645f7251af0f70"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/deadpool.json",
+              "bytes": 659,
+              "sha256": "6730c0ea5c7fbbd9119863e6c06c618e144d841cef757855596496f4537bc701"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-deadpool.sh",
+              "bytes": 1692,
+              "sha256": "0e46687fa16f51c50d56bf8d6baa4ceeeb5079c92f311327f9a2931ab52ac6d5"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/deadpool-dark.json",
+              "bytes": 1703,
+              "sha256": "0d46fcac73a76b3daee49512340c6c30cb91d84dfa044481b9f1d80acdc198bb"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-deadpool.json",
+              "bytes": 2615,
+              "sha256": "7d5c92c3d4f9de427da72e41f2857b176b1f26ced841d8e52b92f4da1f4dae99"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wildcat",
+      "name": "Wildcat",
+      "version": "1.0.0",
+      "variants": [
+        {
+          "id": "wildcat-light",
+          "label": "Wildcat Light",
+          "appearance": "light",
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Wildcat-Light.itermcolors",
+              "bytes": 8447,
+              "sha256": "1fbb1a5e579e2d02f283cf65a52722fed199b3e982bc4201f7a95e1244834990"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/wildcat.vsix",
+              "bytes": 3185,
+              "sha256": "c739346c0234dd0c5acc3eee8967546c2feb8170495dbde2ef2a55d1440bf1a9"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/wildcat.json",
+              "bytes": 1295,
+              "sha256": "56eaaf2d932780d3c041ddb04d78f155b2b609fc4dee8fa298f3ecef7cbabc5d"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-wildcat.sh",
+              "bytes": 2203,
+              "sha256": "a851bff433ea6539d8dbf8288ce5dd0b5b5a5b5aef6f8cbde681c8719f133561"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/wildcat-light.json",
+              "bytes": 1704,
+              "sha256": "a0187e6e33c416bd31ff7746ed1744355d67cbd136a831a5245cc4d8780cb3a4"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-wildcat.json",
+              "bytes": 5185,
+              "sha256": "59e41860a4421f9450593ce2be25c5c715958c5cc2dbe51efeb6dc3015f512b2"
+            }
+          ]
+        },
+        {
+          "id": "wildcat-dark",
+          "label": "Wildcat Dark",
+          "appearance": "dark",
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Wildcat-Dark.itermcolors",
+              "bytes": 8457,
+              "sha256": "e7416105253235af55a24433d74bfb1a082e835120b77c85678104a1cae731bf"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/wildcat.vsix",
+              "bytes": 3185,
+              "sha256": "c739346c0234dd0c5acc3eee8967546c2feb8170495dbde2ef2a55d1440bf1a9"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/wildcat.json",
+              "bytes": 1295,
+              "sha256": "56eaaf2d932780d3c041ddb04d78f155b2b609fc4dee8fa298f3ecef7cbabc5d"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-wildcat.sh",
+              "bytes": 2203,
+              "sha256": "a851bff433ea6539d8dbf8288ce5dd0b5b5a5b5aef6f8cbde681c8719f133561"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/wildcat-dark.json",
+              "bytes": 1702,
+              "sha256": "f0a9d7bd9c613a6a789d01d9201a63e9fbf5ae6db7ac3e4b3fda7a0e0b1a028f"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-wildcat.json",
+              "bytes": 5185,
+              "sha256": "59e41860a4421f9450593ce2be25c5c715958c5cc2dbe51efeb6dc3015f512b2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bloodhorse",
+      "name": "BloodHorse",
+      "version": "1.0.0",
+      "variants": [
+        {
+          "id": "bloodhorse-light",
+          "label": "BloodHorse Light",
+          "appearance": "light",
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/BloodHorse-Light.itermcolors",
+              "bytes": 8569,
+              "sha256": "a37a665ba8ee5cb7f7e317faaf96d25917ef3e029271d7878a35d4677132188a"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/bloodhorse.vsix",
+              "bytes": 3179,
+              "sha256": "edaf73ad8d2e7a75f4923237dccbf3a80f0e2783fc12486a312a356435117927"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/bloodhorse.json",
+              "bytes": 1301,
+              "sha256": "9d49ef79c5080d094ee6813432906f86ddcae7c21233051660fd88781d56d028"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-bloodhorse.sh",
+              "bytes": 2227,
+              "sha256": "32a92dd4177d50e9c9c6aff5998034a7b114711e97774fc15bb02439225a6853"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/bloodhorse-light.json",
+              "bytes": 1707,
+              "sha256": "0768bb3cbe9bde0b8c5aa14a027e8c7fe38b620a74110545d87ffe638db04dc4"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-bloodhorse.json",
+              "bytes": 5193,
+              "sha256": "3ab20ef60a3d38e8e3e3732815766d88ffdc4d087488189d5b4b6a61371a3402"
+            }
+          ]
+        },
+        {
+          "id": "bloodhorse-dark",
+          "label": "BloodHorse Dark",
+          "appearance": "dark",
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/BloodHorse-Dark.itermcolors",
+              "bytes": 8533,
+              "sha256": "0e9b389a67681ef6597860159c1e38e04421bdcdac0aac955aed52a6c2df1b65"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/bloodhorse.vsix",
+              "bytes": 3179,
+              "sha256": "edaf73ad8d2e7a75f4923237dccbf3a80f0e2783fc12486a312a356435117927"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/bloodhorse.json",
+              "bytes": 1301,
+              "sha256": "9d49ef79c5080d094ee6813432906f86ddcae7c21233051660fd88781d56d028"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-bloodhorse.sh",
+              "bytes": 2227,
+              "sha256": "32a92dd4177d50e9c9c6aff5998034a7b114711e97774fc15bb02439225a6853"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/bloodhorse-dark.json",
+              "bytes": 1705,
+              "sha256": "33023d3bd9c6dbec59d4a115c24c998546947d12a23abde2f72cb2f7adf498bd"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-bloodhorse.json",
+              "bytes": 5193,
+              "sha256": "3ab20ef60a3d38e8e3e3732815766d88ffdc4d087488189d5b4b6a61371a3402"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Deadpool Dark",
+      "background": "#14171A",
+      "foreground": "#E8E6E1",
+      "cursorColor": "#D9A25A",
+      "selectionBackground": "#3A2A2C",
+      "black": "#262E34",
+      "red": "#E2574F",
+      "green": "#82A47F",
+      "yellow": "#D9A25A",
+      "blue": "#8FA6BE",
+      "purple": "#B49AC2",
+      "cyan": "#86B3B3",
+      "white": "#E8E6E1",
+      "brightBlack": "#8B93A0",
+      "brightRed": "#F58B84",
+      "brightGreen": "#A6C6A0",
+      "brightYellow": "#EFC98A",
+      "brightBlue": "#B4C7DA",
+      "brightPurple": "#D3BCDE",
+      "brightCyan": "#A9D2D0",
+      "brightWhite": "#FBFAF7"
+    }
+  ]
+}
