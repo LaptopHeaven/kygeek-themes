@@ -97,7 +97,9 @@ def main():
                                     "files": files})
         families.append(out)
     manifest = {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
+        # bump when dist/ changes: the site builds download URLs from this tag
+        "release": "v1.0.0",
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "apps": ["iterm2", "vscode", "windows-terminal", "ubuntu", "claude", "opencode"],
         "families": families,
