@@ -47,8 +47,8 @@ def family_meta(family, display):
         chips = [{"name": c["name"], "hex": c["hex"]}
                  for c in row.get("signaturePalette", [])]
     return {
-        "tagline": row.get("tagline", ""),
-        "description": row.get("description", ""),
+        "tagline": tokens.get("tagline") or row.get("tagline", ""),
+        "description": tokens.get("description") or row.get("description", ""),
         "chips": chips,
     }
 

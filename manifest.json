@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "release": "v1.0.0",
-  "generated": "2026-11-30T16:57:27Z",
+  "generated": "2026-11-30T16:59:46Z",
   "apps": [
     "iterm2",
     "vscode",
@@ -501,9 +501,50 @@
       "id": "lexbrief",
       "name": "LexBrief",
       "version": "1.0.0",
-      "tagline": "",
-      "description": "",
-      "chips": [],
+      "tagline": "Paper, ink, and one green button.",
+      "description": "The Lexington Brief house tokens: warm paper, dark ink, Kentucky green, gold, barn brown and a reserved brick red.",
+      "chips": [
+        {
+          "name": "Paper",
+          "hex": "#F4F1EA",
+          "role": "page"
+        },
+        {
+          "name": "Ink",
+          "hex": "#1C1C1C",
+          "role": "body text"
+        },
+        {
+          "name": "Muted",
+          "hex": "#5A564D",
+          "role": "captions"
+        },
+        {
+          "name": "Kentucky green",
+          "hex": "#2F6B3F",
+          "role": "the one action colour"
+        },
+        {
+          "name": "Accent",
+          "hex": "#B8691E",
+          "role": "rules and marks"
+        },
+        {
+          "name": "Barn brown",
+          "hex": "#6B5344",
+          "role": "secondary"
+        },
+        {
+          "name": "Brick",
+          "hex": "#B0202B",
+          "role": "alerts, never decoration"
+        },
+        {
+          "name": "Line",
+          "hex": "#D9D3C4",
+          "role": "borders"
+        }
+      ],
       "variants": [
         {
           "id": "lexbrief-light",
