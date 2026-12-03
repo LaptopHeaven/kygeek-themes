@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Aviary Light",
+      "background": "#FBF8EE",
+      "foreground": "#23291F",
+      "cursorColor": "#B3541F",
+      "selectionBackground": "#D8E0C1",
+      "black": "#F1EEE4",
+      "red": "#B34A2E",
+      "green": "#4F7A2A",
+      "yellow": "#7F7000",
+      "blue": "#2F6FA8",
+      "purple": "#537C1F",
+      "cyan": "#B3541F",
+      "white": "#23291F",
+      "brightBlack": "#6B6A4E",
+      "brightRed": "#9E4128",
+      "brightGreen": "#39581E",
+      "brightYellow": "#564C00",
+      "brightBlue": "#275D8D",
+      "brightPurple": "#426318",
+      "brightCyan": "#7A3915",
+      "brightWhite": "#0E100C"
+    }
+  ]
+}

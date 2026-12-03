@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Fairground Light",
+      "background": "#FDF8EE",
+      "foreground": "#1E2233",
+      "cursorColor": "#B4530F",
+      "selectionBackground": "#ECC8C3",
+      "black": "#F3EEE4",
+      "red": "#A8161F",
+      "green": "#497E24",
+      "yellow": "#7F7200",
+      "blue": "#3A4FA0",
+      "purple": "#B01D2C",
+      "cyan": "#B4530F",
+      "white": "#1E2233",
+      "brightBlack": "#5E5F6E",
+      "brightRed": "#A8161F",
+      "brightGreen": "#345A1A",
+      "brightYellow": "#564D00",
+      "brightBlue": "#3A4FA0",
+      "brightPurple": "#AC1C2B",
+      "brightCyan": "#7A380A",
+      "brightWhite": "#0C0E14"
+    }
+  ]
+}

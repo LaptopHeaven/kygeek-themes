@@ -1,0 +1,177 @@
+{
+  "name": "Aviary",
+  "version": "1.0.0",
+  "updated": "2026-12-02",
+  "status": "fashion color-trends palette, unofficial",
+  "source": "Built from a tropical swatch card: Aqua Splash, Macaw Green, Sulphur Spring, Amber Green, Rhapsody, Coral Reef, Mineral Yellow, Bronze Brown. Hexes sampled from the supplied card. Not affiliated with or endorsed by Pantone; swatch names are cited for reference only.",
+  "palette": {
+    "aqua": "#82CCCF",
+    "macaw": "#9CB33F",
+    "sulphur": "#D4D516",
+    "amber": "#9B7F3B",
+    "rhapsody": "#9F84A9",
+    "coral": "#F89F80",
+    "mineral": "#D29940",
+    "bronze": "#805C2B"
+  },
+  "chips": [
+    {
+      "name": "Aqua Splash",
+      "hex": "#82CCCF",
+      "role": "info, ANSI cyan"
+    },
+    {
+      "name": "Macaw Green",
+      "hex": "#9CB33F",
+      "role": "primary, ANSI green"
+    },
+    {
+      "name": "Sulphur Spring",
+      "hex": "#D4D516",
+      "role": "warning tint, ANSI yellow"
+    },
+    {
+      "name": "Amber Green",
+      "hex": "#9B7F3B",
+      "role": "secondary marks"
+    },
+    {
+      "name": "Rhapsody",
+      "hex": "#9F84A9",
+      "role": "ANSI magenta, variables"
+    },
+    {
+      "name": "Coral Reef",
+      "hex": "#F89F80",
+      "role": "selection and highlights"
+    },
+    {
+      "name": "Mineral Yellow",
+      "hex": "#D29940",
+      "role": "warning, ANSI yellow"
+    },
+    {
+      "name": "Bronze Brown",
+      "hex": "#805C2B",
+      "role": "borders, ANSI bright black"
+    }
+  ],
+  "tokens": {
+    "light": {
+      "background": "#FBF8EE",
+      "surface": "#F1EEE4",
+      "surface-raised": "#E4E2D9",
+      "foreground": "#23291F",
+      "muted": "#6B6A4E",
+      "primary": "#537C1F",
+      "on-primary": "#FFFFFF",
+      "primary-hover": "#446619",
+      "accent": "#B3541F",
+      "selection": "#D8E0C1",
+      "on-selection": "#23291F",
+      "border": "#D0CFC5",
+      "control-border": "#93958B",
+      "focus": "#B3541F",
+      "success": "#4F7A2A",
+      "warning": "#7F7000",
+      "error": "#B34A2E",
+      "info": "#2F6FA8",
+      "syntax-keyword": "#537C1F",
+      "syntax-string": "#4F7A2A",
+      "syntax-function": "#B3541F",
+      "syntax-variable": "#896C32",
+      "syntax-number": "#7F7000",
+      "syntax-constant": "#2F6FA8",
+      "syntax-comment": "#6B6A4E",
+      "syntax-operator": "#23291F"
+    }
+  },
+  "terminal": {
+    "light": {
+      "file": "Aviary-Light.itermcolors",
+      "label": "Aviary Light",
+      "background": "#FBF8EE",
+      "foreground": "#23291F",
+      "bold": "#171B14",
+      "cursor": "#B3541F",
+      "cursor_text": "#FBF8EE",
+      "selection": "#D8E0C1",
+      "selected_text": "#23291F",
+      "link": "#B3541F",
+      "badge": [
+        "#537C1F",
+        0.5
+      ],
+      "cursor_guide": [
+        "#D0CFC5",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#F1EEE4",
+          "ink"
+        ],
+        "1": [
+          "#B34A2E",
+          "coral reef, deep"
+        ],
+        "2": [
+          "#4F7A2A",
+          "macaw green"
+        ],
+        "3": [
+          "#7F7000",
+          "mineral yellow"
+        ],
+        "4": [
+          "#2F6FA8",
+          "baja blue"
+        ],
+        "5": [
+          "#537C1F",
+          "rhapsody"
+        ],
+        "6": [
+          "#B3541F",
+          "aqua splash"
+        ],
+        "7": [
+          "#23291F",
+          "paper"
+        ],
+        "8": [
+          "#6B6A4E",
+          "bronze brown"
+        ],
+        "9": [
+          "#9E4128",
+          "bright coral"
+        ],
+        "10": [
+          "#39581E",
+          "bright macaw"
+        ],
+        "11": [
+          "#564C00",
+          "bright sulphur"
+        ],
+        "12": [
+          "#275D8D",
+          "bright blue"
+        ],
+        "13": [
+          "#426318",
+          "bright rhapsody"
+        ],
+        "14": [
+          "#7A3915",
+          "bright aqua"
+        ],
+        "15": [
+          "#0E100C",
+          "white"
+        ]
+      }
+    }
+  }
+}

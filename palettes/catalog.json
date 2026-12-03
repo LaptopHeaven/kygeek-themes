@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "families": [
     {
       "id": "heritage",
@@ -125,6 +125,42 @@
       "tagline": "Navy links, gold rules, one honest red.",
       "description": "The BloodHorse stylesheets as a light and dark interface and terminal theme.",
       "tokens": "data/bloodhorse.tokens.json"
+    },
+    {
+      "id": "anodized",
+      "name": "Anodized",
+      "version": "1.0.0",
+      "status": "fashion color-trends palette, unofficial",
+      "tagline": "Metallic shimmers on a graphite ground.",
+      "description": "Turquoise, cobalt and gold flake lifted off a swatch card of metallic shimmers, on a graphite ground that lets them catch the light.",
+      "tokens": "data/anodized.tokens.json"
+    },
+    {
+      "id": "tinderbox",
+      "name": "Tinderbox",
+      "version": "1.0.0",
+      "status": "fashion color-trends palette, unofficial",
+      "tagline": "Tiger's eye, spice route, one cool breath.",
+      "description": "A warm earth dark theme: tiger's eye and sudan brown as the ground, spice route for the primary, Tibet red for error, and aqua splash where the air comes in.",
+      "tokens": "data/tinderbox.tokens.json"
+    },
+    {
+      "id": "aviary",
+      "name": "Aviary",
+      "version": "1.0.0",
+      "status": "fashion color-trends palette, unofficial",
+      "tagline": "Macaw green, coral reef and sulphur spring.",
+      "description": "A paper-light theme from a tropical swatch card: macaw green primary, coral highlight, sulphur and mineral yellow for warning.",
+      "tokens": "data/aviary.tokens.json"
+    },
+    {
+      "id": "fairground",
+      "name": "Fairground",
+      "version": "1.0.0",
+      "status": "fashion color-trends palette, unofficial",
+      "tagline": "Summer sun, racing red, a night-blue edge.",
+      "description": "A light theme built from the loudest swatch card in the set: racing red primary, vibrant orange accent, summer sun for highlights, baja blue and sparkling grape for depth.",
+      "tokens": "data/fairground.tokens.json"
     }
   ],
   "presets": [

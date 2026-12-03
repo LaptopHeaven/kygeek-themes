@@ -27,6 +27,10 @@ deadpool = json.loads((DATA / "deadpool.tokens.json").read_text())
 wildcat = json.loads((DATA / "wildcat.tokens.json").read_text())
 bloodhorse = json.loads((DATA / "bloodhorse.tokens.json").read_text())
 troposphere = json.loads((DATA / "troposphere.tokens.json").read_text())
+anodized = json.loads((DATA / "anodized.tokens.json").read_text())
+tinderbox = json.loads((DATA / "tinderbox.tokens.json").read_text())
+aviary = json.loads((DATA / "aviary.tokens.json").read_text())
+fairground = json.loads((DATA / "fairground.tokens.json").read_text())
 presets = {p["id"]: p for p in catalog["presets"]}
 
 ANSI_NAMES = ["Black", "Red", "Green", "Yellow", "Blue", "Magenta", "Cyan", "White",
@@ -83,6 +87,18 @@ FAMILIES = [
     ("troposphere", "Troposphere",
      "Navy ground, aqua light, one loud pink: a 2027 fashion palette as a dark theme.",
      [("troposphere-dark", "Troposphere Dark", "dark", from_tokens(troposphere))]),
+    ("anodized", "Anodized",
+     "Metallic shimmers on a graphite ground: turquoise, cobalt, gold flake.",
+     [("anodized-dark", "Anodized Dark", "dark", from_tokens(anodized))]),
+    ("tinderbox", "Tinderbox",
+     "Tiger's eye, spice route and Tibetan red, with one cool breath of aqua.",
+     [("tinderbox-dark", "Tinderbox Dark", "dark", from_tokens(tinderbox))]),
+    ("aviary", "Aviary",
+     "Macaw green, coral reef and sulphur spring on paper.",
+     [("aviary-light", "Aviary Light", "light", from_tokens(aviary, "light"))]),
+    ("fairground", "Fairground",
+     "Summer sun, racing red and a night-blue edge.",
+     [("fairground-light", "Fairground Light", "light", from_tokens(fairground, "light"))]),
 ]
 
 # --- VS Code ----------------------------------------------------------------

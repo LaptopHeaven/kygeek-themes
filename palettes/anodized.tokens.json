@@ -1,0 +1,177 @@
+{
+  "name": "Anodized",
+  "version": "1.0.0",
+  "updated": "2026-12-02",
+  "status": "fashion color-trends palette, unofficial",
+  "source": "Built from a metallic-shimmers swatch card: Feather Gray, Aqua Splash, Polished Turquoise, Diode Blue, Gold Flake, Celtic Glow, Amphibious, Willow. Hexes sampled from the supplied card. Not affiliated with or endorsed by Pantone; swatch names are cited for reference only.",
+  "palette": {
+    "feather": "#B7AC9D",
+    "aqua": "#82CCCF",
+    "turquoise": "#5098B1",
+    "diode": "#506DB7",
+    "gold": "#BA9111",
+    "celtic": "#6BAC8C",
+    "amphibious": "#73988B",
+    "willow": "#9A8A50"
+  },
+  "chips": [
+    {
+      "name": "Feather Gray",
+      "hex": "#B7AC9D",
+      "role": "foreground, warm neutral"
+    },
+    {
+      "name": "Aqua Splash",
+      "hex": "#82CCCF",
+      "role": "accent, cursor, focus"
+    },
+    {
+      "name": "Polished Turquoise",
+      "hex": "#5098B1",
+      "role": "info, ANSI cyan"
+    },
+    {
+      "name": "Diode Blue",
+      "hex": "#506DB7",
+      "role": "primary"
+    },
+    {
+      "name": "Gold Flake",
+      "hex": "#BA9111",
+      "role": "warning, ANSI yellow"
+    },
+    {
+      "name": "Celtic Glow",
+      "hex": "#6BAC8C",
+      "role": "success, ANSI green"
+    },
+    {
+      "name": "Amphibious",
+      "hex": "#73988B",
+      "role": "muted text, ANSI bright black"
+    },
+    {
+      "name": "Willow",
+      "hex": "#9A8A50",
+      "role": "borders and secondary marks"
+    }
+  ],
+  "tokens": {
+    "dark": {
+      "background": "#14171C",
+      "surface": "#202327",
+      "surface-raised": "#2C2E33",
+      "foreground": "#D9D3C7",
+      "muted": "#73988B",
+      "primary": "#8898DA",
+      "on-primary": "#000000",
+      "primary-hover": "#9DABE1",
+      "accent": "#82CCCF",
+      "selection": "#2E3346",
+      "on-selection": "#D9D3C7",
+      "border": "#3B3D3E",
+      "control-border": "#73716E",
+      "focus": "#82CCCF",
+      "success": "#6BAC8C",
+      "warning": "#BA9111",
+      "error": "#C86269",
+      "info": "#5098B1",
+      "syntax-keyword": "#8898DA",
+      "syntax-string": "#6BAC8C",
+      "syntax-function": "#82CCCF",
+      "syntax-variable": "#B7AC9D",
+      "syntax-number": "#BA9111",
+      "syntax-constant": "#5098B1",
+      "syntax-comment": "#73988B",
+      "syntax-operator": "#D9D3C7"
+    }
+  },
+  "terminal": {
+    "dark": {
+      "file": "Anodized-Dark.itermcolors",
+      "label": "Anodized Dark",
+      "background": "#14171C",
+      "foreground": "#D9D3C7",
+      "bold": "#E6E2DB",
+      "cursor": "#82CCCF",
+      "cursor_text": "#14171C",
+      "selection": "#2E3346",
+      "selected_text": "#D9D3C7",
+      "link": "#82CCCF",
+      "badge": [
+        "#8898DA",
+        0.5
+      ],
+      "cursor_guide": [
+        "#3B3D3E",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#202327",
+          "surface"
+        ],
+        "1": [
+          "#C86269",
+          "brick"
+        ],
+        "2": [
+          "#6BAC8C",
+          "celtic glow"
+        ],
+        "3": [
+          "#BA9111",
+          "gold flake"
+        ],
+        "4": [
+          "#5098B1",
+          "diode blue"
+        ],
+        "5": [
+          "#8898DA",
+          "polished violet"
+        ],
+        "6": [
+          "#82CCCF",
+          "aqua splash"
+        ],
+        "7": [
+          "#D9D3C7",
+          "feather gray"
+        ],
+        "8": [
+          "#73988B",
+          "amphibious"
+        ],
+        "9": [
+          "#D28085",
+          "bright brick"
+        ],
+        "10": [
+          "#7AB498",
+          "bright celtic"
+        ],
+        "11": [
+          "#CBAB4A",
+          "bright gold"
+        ],
+        "12": [
+          "#68A6BC",
+          "bright diode"
+        ],
+        "13": [
+          "#8A9ADB",
+          "bright violet"
+        ],
+        "14": [
+          "#82CCCF",
+          "bright aqua"
+        ],
+        "15": [
+          "#F0EDE9",
+          "white"
+        ]
+      }
+    }
+  }
+}

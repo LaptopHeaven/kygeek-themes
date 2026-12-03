@@ -11,7 +11,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TOKENS = ["lexbrief", "deadpool", "wildcat", "bloodhorse", "troposphere"]
+TOKENS = ["lexbrief", "deadpool", "wildcat", "bloodhorse", "troposphere",
+          "anodized", "tinderbox", "aviary", "fairground"]
 
 
 def run(*args):

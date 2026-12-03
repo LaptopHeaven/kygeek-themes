@@ -1,0 +1,177 @@
+{
+  "name": "Tinderbox",
+  "version": "1.0.0",
+  "updated": "2026-12-02",
+  "status": "fashion color-trends palette, unofficial",
+  "source": "Built from an earth swatch card: Tiger's Eye, Sudan Brown, Spice Route, Tibetan Red, Temple Gray, Aqua Splash, Sea of Belize, Palm. Hexes sampled from the supplied card. Not affiliated with or endorsed by Pantone; swatch names are cited for reference only.",
+  "palette": {
+    "tigers-eye": "#977B60",
+    "sudan": "#AB6B28",
+    "spice": "#BA5A3F",
+    "tibetan": "#772938",
+    "temple": "#C7C2BF",
+    "aqua": "#82CCCF",
+    "belize": "#296B97",
+    "palm": "#AFAE5F"
+  },
+  "chips": [
+    {
+      "name": "Tiger's Eye",
+      "hex": "#977B60",
+      "role": "the ground this theme is built on"
+    },
+    {
+      "name": "Sudan Brown",
+      "hex": "#AB6B28",
+      "role": "warning, ANSI yellow"
+    },
+    {
+      "name": "Spice Route",
+      "hex": "#BA5A3F",
+      "role": "primary, ANSI red"
+    },
+    {
+      "name": "Tibetan Red",
+      "hex": "#772938",
+      "role": "error, deep accent"
+    },
+    {
+      "name": "Temple Gray",
+      "hex": "#C7C2BF",
+      "role": "foreground"
+    },
+    {
+      "name": "Aqua Splash",
+      "hex": "#82CCCF",
+      "role": "accent, cursor, focus"
+    },
+    {
+      "name": "Sea of Belize",
+      "hex": "#296B97",
+      "role": "info, ANSI blue"
+    },
+    {
+      "name": "Palm",
+      "hex": "#AFAE5F",
+      "role": "success, ANSI green"
+    }
+  ],
+  "tokens": {
+    "dark": {
+      "background": "#1A1310",
+      "surface": "#251F1C",
+      "surface-raised": "#312B28",
+      "foreground": "#E8DCCB",
+      "muted": "#A5978C",
+      "primary": "#D2703F",
+      "on-primary": "#000000",
+      "primary-hover": "#DA8A62",
+      "accent": "#82CCCF",
+      "selection": "#42271A",
+      "on-selection": "#E8DCCB",
+      "border": "#433B35",
+      "control-border": "#7D736A",
+      "focus": "#82CCCF",
+      "success": "#A9BE6A",
+      "warning": "#C9973F",
+      "error": "#C9616B",
+      "info": "#63A0C9",
+      "syntax-keyword": "#D2703F",
+      "syntax-string": "#A9BE6A",
+      "syntax-function": "#82CCCF",
+      "syntax-variable": "#C7C2BF",
+      "syntax-number": "#C9973F",
+      "syntax-constant": "#63A0C9",
+      "syntax-comment": "#A5978C",
+      "syntax-operator": "#E8DCCB"
+    }
+  },
+  "terminal": {
+    "dark": {
+      "file": "Tinderbox-Dark.itermcolors",
+      "label": "Tinderbox Dark",
+      "background": "#1A1310",
+      "foreground": "#E8DCCB",
+      "bold": "#F0E8DD",
+      "cursor": "#82CCCF",
+      "cursor_text": "#1A1310",
+      "selection": "#42271A",
+      "selected_text": "#E8DCCB",
+      "link": "#82CCCF",
+      "badge": [
+        "#D2703F",
+        0.5
+      ],
+      "cursor_guide": [
+        "#433B35",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#251F1C",
+          "surface"
+        ],
+        "1": [
+          "#C9616B",
+          "spice route"
+        ],
+        "2": [
+          "#A9BE6A",
+          "palm"
+        ],
+        "3": [
+          "#C9973F",
+          "sudan brown"
+        ],
+        "4": [
+          "#63A0C9",
+          "sea of belize"
+        ],
+        "5": [
+          "#D2703F",
+          "tibetan red"
+        ],
+        "6": [
+          "#82CCCF",
+          "aqua splash"
+        ],
+        "7": [
+          "#E8DCCB",
+          "temple gray"
+        ],
+        "8": [
+          "#A5978C",
+          "muted"
+        ],
+        "9": [
+          "#D37D86",
+          "bright spice"
+        ],
+        "10": [
+          "#A9BE6A",
+          "bright palm"
+        ],
+        "11": [
+          "#D1A65A",
+          "bright sudan"
+        ],
+        "12": [
+          "#66A2CA",
+          "bright belize"
+        ],
+        "13": [
+          "#D9875E",
+          "bright tibetan"
+        ],
+        "14": [
+          "#82CCCF",
+          "bright aqua"
+        ],
+        "15": [
+          "#F6F1EA",
+          "white"
+        ]
+      }
+    }
+  }
+}

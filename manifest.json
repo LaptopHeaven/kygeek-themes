@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "release": "v1.0.0",
-  "generated": "2026-12-03T02:19:01Z",
+  "generated": "2026-12-03T02:29:03Z",
   "apps": [
     "iterm2",
     "vscode",
@@ -1811,6 +1811,722 @@
               "asset": "kygeek-troposphere.json",
               "bytes": 2623,
               "sha256": "083ea899a2adcc8e3fdf726352d70f98c31a2cbfd8f54bfc53fd21ec8f67a095"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anodized",
+      "name": "Anodized",
+      "version": "1.0.0",
+      "tagline": "Metallic shimmers on a graphite ground.",
+      "description": "Turquoise, cobalt and gold flake lifted off a swatch card of metallic shimmers, on a graphite ground that lets them catch the light.",
+      "chips": [
+        {
+          "name": "Feather Gray",
+          "hex": "#B7AC9D",
+          "role": "foreground, warm neutral"
+        },
+        {
+          "name": "Aqua Splash",
+          "hex": "#82CCCF",
+          "role": "accent, cursor, focus"
+        },
+        {
+          "name": "Polished Turquoise",
+          "hex": "#5098B1",
+          "role": "info, ANSI cyan"
+        },
+        {
+          "name": "Diode Blue",
+          "hex": "#506DB7",
+          "role": "primary"
+        },
+        {
+          "name": "Gold Flake",
+          "hex": "#BA9111",
+          "role": "warning, ANSI yellow"
+        },
+        {
+          "name": "Celtic Glow",
+          "hex": "#6BAC8C",
+          "role": "success, ANSI green"
+        },
+        {
+          "name": "Amphibious",
+          "hex": "#73988B",
+          "role": "muted text, ANSI bright black"
+        },
+        {
+          "name": "Willow",
+          "hex": "#9A8A50",
+          "role": "borders and secondary marks"
+        }
+      ],
+      "variants": [
+        {
+          "id": "anodized-dark",
+          "label": "Anodized Dark",
+          "appearance": "dark",
+          "tokens": {
+            "bg": "#14171C",
+            "surface": "#202226",
+            "raised": "#282A2D",
+            "fg": "#D9D3C7",
+            "muted": "#73988B",
+            "primary": "#5098B1",
+            "on_primary": "#14171C",
+            "accent": "#82CCCF",
+            "border": "#73988B",
+            "control": "#73988B",
+            "focus": "#82CCCF"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#202327"
+            },
+            {
+              "name": "Red",
+              "hex": "#C86269"
+            },
+            {
+              "name": "Green",
+              "hex": "#6BAC8C"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#BA9111"
+            },
+            {
+              "name": "Blue",
+              "hex": "#5098B1"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#8898DA"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#82CCCF"
+            },
+            {
+              "name": "White",
+              "hex": "#D9D3C7"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#73988B"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#D28085"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#7AB498"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#CBAB4A"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#68A6BC"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#8A9ADB"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#82CCCF"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#F0EDE9"
+            }
+          ],
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Anodized-Dark.itermcolors",
+              "asset": "Anodized-Dark.itermcolors",
+              "bytes": 8603,
+              "sha256": "4a371aaf9f6f475ff98dbf51678bc57686055d6dc656faa5c24aa665baa378b0"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/anodized.vsix",
+              "asset": "anodized.vsix",
+              "bytes": 2254,
+              "sha256": "3bc3bf35dd4d931aa29ffe14e8b885d949ca88788624ffbbafc8736ce7d805c2"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/anodized.json",
+              "asset": "anodized.json",
+              "bytes": 659,
+              "sha256": "74ed0991c36e940dcb7d759823428c70f8459cb84f521935404ae0b998b9f4a1"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-anodized.sh",
+              "asset": "install-anodized.sh",
+              "bytes": 1692,
+              "sha256": "e949f8cf82defc8bab36821e0e77972ea45c533c9208c1b67c1dc0e812407e9b"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/anodized-dark.json",
+              "asset": "anodized-dark.json",
+              "bytes": 1703,
+              "sha256": "fd06870c810fe67a22cd09082b8666f88e75be46993a86e2489cf0986634d748"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-anodized.json",
+              "asset": "kygeek-anodized.json",
+              "bytes": 2617,
+              "sha256": "902b25a0b1f3ea6755018236304a960ccab29a4712687c1ba011cf893cd6ac73"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tinderbox",
+      "name": "Tinderbox",
+      "version": "1.0.0",
+      "tagline": "Tiger's eye, spice route, one cool breath.",
+      "description": "A warm earth dark theme: tiger's eye and sudan brown as the ground, spice route for the primary, Tibet red for error, and aqua splash where the air comes in.",
+      "chips": [
+        {
+          "name": "Tiger's Eye",
+          "hex": "#977B60",
+          "role": "the ground this theme is built on"
+        },
+        {
+          "name": "Sudan Brown",
+          "hex": "#AB6B28",
+          "role": "warning, ANSI yellow"
+        },
+        {
+          "name": "Spice Route",
+          "hex": "#BA5A3F",
+          "role": "primary, ANSI red"
+        },
+        {
+          "name": "Tibetan Red",
+          "hex": "#772938",
+          "role": "error, deep accent"
+        },
+        {
+          "name": "Temple Gray",
+          "hex": "#C7C2BF",
+          "role": "foreground"
+        },
+        {
+          "name": "Aqua Splash",
+          "hex": "#82CCCF",
+          "role": "accent, cursor, focus"
+        },
+        {
+          "name": "Sea of Belize",
+          "hex": "#296B97",
+          "role": "info, ANSI blue"
+        },
+        {
+          "name": "Palm",
+          "hex": "#AFAE5F",
+          "role": "success, ANSI green"
+        }
+      ],
+      "variants": [
+        {
+          "id": "tinderbox-dark",
+          "label": "Tinderbox Dark",
+          "appearance": "dark",
+          "tokens": {
+            "bg": "#1A1310",
+            "surface": "#261F1B",
+            "raised": "#2F2723",
+            "fg": "#E8DCCB",
+            "muted": "#A5978C",
+            "primary": "#63A0C9",
+            "on_primary": "#1A1310",
+            "accent": "#82CCCF",
+            "border": "#A5978C",
+            "control": "#A5978C",
+            "focus": "#82CCCF"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#251F1C"
+            },
+            {
+              "name": "Red",
+              "hex": "#C9616B"
+            },
+            {
+              "name": "Green",
+              "hex": "#A9BE6A"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#C9973F"
+            },
+            {
+              "name": "Blue",
+              "hex": "#63A0C9"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#D2703F"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#82CCCF"
+            },
+            {
+              "name": "White",
+              "hex": "#E8DCCB"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#A5978C"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#D37D86"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#A9BE6A"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#D1A65A"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#66A2CA"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#D9875E"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#82CCCF"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#F6F1EA"
+            }
+          ],
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Tinderbox-Dark.itermcolors",
+              "asset": "Tinderbox-Dark.itermcolors",
+              "bytes": 8606,
+              "sha256": "b657232827ab1b5fee4b43c058777e126e3e3353b4f221af0ef5d320d7da1a61"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/tinderbox.vsix",
+              "asset": "tinderbox.vsix",
+              "bytes": 2244,
+              "sha256": "9c4132d14677c7b519871ca12bae5477f8c03636c0693f87a461cb4f9ad00582"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/tinderbox.json",
+              "asset": "tinderbox.json",
+              "bytes": 660,
+              "sha256": "b794ef0f9d81b25294bf38050548caee2882218d34a8d2779732a682ca6fb6fb"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-tinderbox.sh",
+              "asset": "install-tinderbox.sh",
+              "bytes": 1695,
+              "sha256": "86aaac0b8e5724cbb190800fcca9944b022a5b706a4542921a47482ad7fed5ae"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/tinderbox-dark.json",
+              "asset": "tinderbox-dark.json",
+              "bytes": 1704,
+              "sha256": "94a40c4cc028657736512284c8445b01394040200f66baa4ea8c115e8840f4b8"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-tinderbox.json",
+              "asset": "kygeek-tinderbox.json",
+              "bytes": 2621,
+              "sha256": "b17ac5cddf4c065228f665f829c6681daddcb4c22be714c003a442445e763328"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aviary",
+      "name": "Aviary",
+      "version": "1.0.0",
+      "tagline": "Macaw green, coral reef and sulphur spring.",
+      "description": "A paper-light theme from a tropical swatch card: macaw green primary, coral highlight, sulphur and mineral yellow for warning.",
+      "chips": [
+        {
+          "name": "Aqua Splash",
+          "hex": "#82CCCF",
+          "role": "info, ANSI cyan"
+        },
+        {
+          "name": "Macaw Green",
+          "hex": "#9CB33F",
+          "role": "primary, ANSI green"
+        },
+        {
+          "name": "Sulphur Spring",
+          "hex": "#D4D516",
+          "role": "warning tint, ANSI yellow"
+        },
+        {
+          "name": "Amber Green",
+          "hex": "#9B7F3B",
+          "role": "secondary marks"
+        },
+        {
+          "name": "Rhapsody",
+          "hex": "#9F84A9",
+          "role": "ANSI magenta, variables"
+        },
+        {
+          "name": "Coral Reef",
+          "hex": "#F89F80",
+          "role": "selection and highlights"
+        },
+        {
+          "name": "Mineral Yellow",
+          "hex": "#D29940",
+          "role": "warning, ANSI yellow"
+        },
+        {
+          "name": "Bronze Brown",
+          "hex": "#805C2B",
+          "role": "borders, ANSI bright black"
+        }
+      ],
+      "variants": [
+        {
+          "id": "aviary-light",
+          "label": "Aviary Light",
+          "appearance": "light",
+          "tokens": {
+            "bg": "#FBF8EE",
+            "surface": "#EEECE2",
+            "raised": "#E5E3D9",
+            "fg": "#23291F",
+            "muted": "#6B6A4E",
+            "primary": "#2F6FA8",
+            "on_primary": "#FBF8EE",
+            "accent": "#B3541F",
+            "border": "#6B6A4E",
+            "control": "#6B6A4E",
+            "focus": "#B3541F"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#F1EEE4"
+            },
+            {
+              "name": "Red",
+              "hex": "#B34A2E"
+            },
+            {
+              "name": "Green",
+              "hex": "#4F7A2A"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#7F7000"
+            },
+            {
+              "name": "Blue",
+              "hex": "#2F6FA8"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#537C1F"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#B3541F"
+            },
+            {
+              "name": "White",
+              "hex": "#23291F"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#6B6A4E"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#9E4128"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#39581E"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#564C00"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#275D8D"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#426318"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#7A3915"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#0E100C"
+            }
+          ],
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Aviary-Light.itermcolors",
+              "asset": "Aviary-Light.itermcolors",
+              "bytes": 8675,
+              "sha256": "5a29cd846afd713ade9617f6f1daff1dacdea248e6d1ee03910c46ab0182f900"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/aviary.vsix",
+              "asset": "aviary.vsix",
+              "bytes": 2218,
+              "sha256": "c2459ce1097626b21b98cb799baeca86e6b2d28c7eafddd4d0998813b58f74e8"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/aviary.json",
+              "asset": "aviary.json",
+              "bytes": 658,
+              "sha256": "ce14df26c033e74390dc7f6fecfb4f391135e82dd9d0d17b39e61834143b42e6"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-aviary.sh",
+              "asset": "install-aviary.sh",
+              "bytes": 1656,
+              "sha256": "50d7a0e473f1d746bf4958559dc081b8cf3ebfc7f2d4d1201d1d2478cb4c26bb"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/aviary-light.json",
+              "asset": "aviary-light.json",
+              "bytes": 1703,
+              "sha256": "2e369c04e316a1e492d7681a44725ca502105d85fd9ea96f4ea7b7a8127fb120"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-aviary.json",
+              "asset": "kygeek-aviary.json",
+              "bytes": 2620,
+              "sha256": "255208ab505686589a2d45c958330f3e7095c11e9aca47bd4b5e0bf416b85648"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fairground",
+      "name": "Fairground",
+      "version": "1.0.0",
+      "tagline": "Summer sun, racing red, a night-blue edge.",
+      "description": "A light theme built from the loudest swatch card in the set: racing red primary, vibrant orange accent, summer sun for highlights, baja blue and sparkling grape for depth.",
+      "chips": [
+        {
+          "name": "Summer Sun",
+          "hex": "#ECE135",
+          "role": "highlight, ANSI bright yellow"
+        },
+        {
+          "name": "Vibrant Orange",
+          "hex": "#FD721E",
+          "role": "accent, ANSI yellow"
+        },
+        {
+          "name": "Fruit Dove",
+          "hex": "#CD5A78",
+          "role": "ANSI magenta"
+        },
+        {
+          "name": "Racing Red",
+          "hex": "#BB132A",
+          "role": "primary, ANSI red"
+        },
+        {
+          "name": "Jasmine Green",
+          "hex": "#7EC742",
+          "role": "success, ANSI green"
+        },
+        {
+          "name": "Aqua Splash",
+          "hex": "#82CCCF",
+          "role": "ANSI cyan"
+        },
+        {
+          "name": "Baja Blue",
+          "hex": "#5F6AAF",
+          "role": "info, ANSI blue"
+        },
+        {
+          "name": "Sparkling Grape",
+          "hex": "#793276",
+          "role": "variables, deep accent"
+        }
+      ],
+      "variants": [
+        {
+          "id": "fairground-light",
+          "label": "Fairground Light",
+          "appearance": "light",
+          "tokens": {
+            "bg": "#FDF8EE",
+            "surface": "#F0EBE3",
+            "raised": "#E7E3DB",
+            "fg": "#1E2233",
+            "muted": "#5E5F6E",
+            "primary": "#3A4FA0",
+            "on_primary": "#FDF8EE",
+            "accent": "#B4530F",
+            "border": "#5E5F6E",
+            "control": "#5E5F6E",
+            "focus": "#B4530F"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#F3EEE4"
+            },
+            {
+              "name": "Red",
+              "hex": "#A8161F"
+            },
+            {
+              "name": "Green",
+              "hex": "#497E24"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#7F7200"
+            },
+            {
+              "name": "Blue",
+              "hex": "#3A4FA0"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#B01D2C"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#B4530F"
+            },
+            {
+              "name": "White",
+              "hex": "#1E2233"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#5E5F6E"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#A8161F"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#345A1A"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#564D00"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#3A4FA0"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#AC1C2B"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#7A380A"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#0C0E14"
+            }
+          ],
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Fairground-Light.itermcolors",
+              "asset": "Fairground-Light.itermcolors",
+              "bytes": 8634,
+              "sha256": "3ba9c3205f2252ab7415257083b3c15bf5aecb4a8ccc2a9b72a28f5f4a0a635b"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/fairground.vsix",
+              "asset": "fairground.vsix",
+              "bytes": 2220,
+              "sha256": "fd0a0ca912e3544e46bb1f3fc48acd4be1e0bad33befc0f12e23a836baf57014"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/fairground.json",
+              "asset": "fairground.json",
+              "bytes": 662,
+              "sha256": "dc4c3744106cf793f8c432fd21608e23036bd806cd9c3c645cd90e6796a2efde"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-fairground.sh",
+              "asset": "install-fairground.sh",
+              "bytes": 1675,
+              "sha256": "e6194528e0b7c764e78c853423201efa600045c3838b97616a43c7dbe3216e8a"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/fairground-light.json",
+              "asset": "fairground-light.json",
+              "bytes": 1707,
+              "sha256": "b25dfb2f756c8abd6304f80e00ad6c3c9be2940196a5cefd2ffab4fae7b1f400"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-fairground.json",
+              "asset": "kygeek-fairground.json",
+              "bytes": 2616,
+              "sha256": "15cdf2774008ed6d430c585cd9f2fddacff1506dd7a00d6a08916490e4e73abb"
             }
           ]
         }

@@ -1,0 +1,177 @@
+{
+  "name": "Fairground",
+  "version": "1.0.0",
+  "updated": "2026-12-02",
+  "status": "fashion color-trends palette, unofficial",
+  "source": "Built from a summer swatch card: Summer Sun, Vibrant Orange, Fruit Dove, Racing Red, Jasmine Green, Aqua Splash, Baja Blue, Sparkling Grape. Hexes sampled from the supplied card. Not affiliated with or endorsed by Pantone; swatch names are cited for reference only.",
+  "palette": {
+    "sun": "#ECE135",
+    "orange": "#FD721E",
+    "dove": "#CD5A78",
+    "racing": "#BB132A",
+    "jasmine": "#7EC742",
+    "aqua": "#82CCCF",
+    "baja": "#5F6AAF",
+    "grape": "#793276"
+  },
+  "chips": [
+    {
+      "name": "Summer Sun",
+      "hex": "#ECE135",
+      "role": "highlight, ANSI bright yellow"
+    },
+    {
+      "name": "Vibrant Orange",
+      "hex": "#FD721E",
+      "role": "accent, ANSI yellow"
+    },
+    {
+      "name": "Fruit Dove",
+      "hex": "#CD5A78",
+      "role": "ANSI magenta"
+    },
+    {
+      "name": "Racing Red",
+      "hex": "#BB132A",
+      "role": "primary, ANSI red"
+    },
+    {
+      "name": "Jasmine Green",
+      "hex": "#7EC742",
+      "role": "success, ANSI green"
+    },
+    {
+      "name": "Aqua Splash",
+      "hex": "#82CCCF",
+      "role": "ANSI cyan"
+    },
+    {
+      "name": "Baja Blue",
+      "hex": "#5F6AAF",
+      "role": "info, ANSI blue"
+    },
+    {
+      "name": "Sparkling Grape",
+      "hex": "#793276",
+      "role": "variables, deep accent"
+    }
+  ],
+  "tokens": {
+    "light": {
+      "background": "#FDF8EE",
+      "surface": "#F3EEE4",
+      "surface-raised": "#E6E2D9",
+      "foreground": "#1E2233",
+      "muted": "#5E5F6E",
+      "primary": "#B01D2C",
+      "on-primary": "#FFFFFF",
+      "primary-hover": "#901824",
+      "accent": "#B4530F",
+      "selection": "#ECC8C3",
+      "on-selection": "#1E2233",
+      "border": "#D0CDC9",
+      "control-border": "#929194",
+      "focus": "#B4530F",
+      "success": "#497E24",
+      "warning": "#7F7200",
+      "error": "#A8161F",
+      "info": "#3A4FA0",
+      "syntax-keyword": "#B01D2C",
+      "syntax-string": "#497E24",
+      "syntax-function": "#B4530F",
+      "syntax-variable": "#6B2C6A",
+      "syntax-number": "#7F7200",
+      "syntax-constant": "#3A4FA0",
+      "syntax-comment": "#5E5F6E",
+      "syntax-operator": "#1E2233"
+    }
+  },
+  "terminal": {
+    "light": {
+      "file": "Fairground-Light.itermcolors",
+      "label": "Fairground Light",
+      "background": "#FDF8EE",
+      "foreground": "#1E2233",
+      "bold": "#141621",
+      "cursor": "#B4530F",
+      "cursor_text": "#FDF8EE",
+      "selection": "#ECC8C3",
+      "selected_text": "#1E2233",
+      "link": "#B4530F",
+      "badge": [
+        "#B01D2C",
+        0.5
+      ],
+      "cursor_guide": [
+        "#D0CDC9",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#F3EEE4",
+          "ink"
+        ],
+        "1": [
+          "#A8161F",
+          "racing red"
+        ],
+        "2": [
+          "#497E24",
+          "jasmine green"
+        ],
+        "3": [
+          "#7F7200",
+          "vibrant orange"
+        ],
+        "4": [
+          "#3A4FA0",
+          "baja blue"
+        ],
+        "5": [
+          "#B01D2C",
+          "fruit dove"
+        ],
+        "6": [
+          "#B4530F",
+          "aqua splash"
+        ],
+        "7": [
+          "#1E2233",
+          "paper"
+        ],
+        "8": [
+          "#5E5F6E",
+          "muted"
+        ],
+        "9": [
+          "#A8161F",
+          "bright racing"
+        ],
+        "10": [
+          "#345A1A",
+          "bright jasmine"
+        ],
+        "11": [
+          "#564D00",
+          "summer sun"
+        ],
+        "12": [
+          "#3A4FA0",
+          "bright baja"
+        ],
+        "13": [
+          "#AC1C2B",
+          "sparkling grape"
+        ],
+        "14": [
+          "#7A380A",
+          "bright aqua"
+        ],
+        "15": [
+          "#0C0E14",
+          "white"
+        ]
+      }
+    }
+  }
+}
