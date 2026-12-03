@@ -1,5 +1,122 @@
 {
   "$schema": "https://opencode.ai/theme.json",
+  "light": {
+    "text": {
+      "base": "#221E2E",
+      "muted": "#67626F",
+      "faint": "#817E8A",
+      "selection": "#F5F3FA",
+      "action": {
+        "primary": {
+          "base": "#294C7B",
+          "$hovered": "#274068",
+          "$disabled": "#67626F"
+        },
+        "secondary": {
+          "base": "#1C7882",
+          "$hovered": "#1E626D"
+        },
+        "destructive": {
+          "base": "#B01341",
+          "$hovered": "#8C163C"
+        }
+      },
+      "formfield": {
+        "base": "#221E2E",
+        "placeholder": "#67626F"
+      }
+    },
+    "background": {
+      "base": "#F5F3FA",
+      "selection": "#DDCEDF",
+      "raised": {
+        "base": "#E8E6EE",
+        "high": "#E0DEE6",
+        "max": "#D5D2DB"
+      },
+      "action": {
+        "primary": {
+          "base": "#294C7B",
+          "$hovered": "#274068"
+        },
+        "destructive": {
+          "base": "#B01341"
+        }
+      },
+      "formfield": {
+        "base": "#E8E6EE"
+      }
+    },
+    "border": {
+      "base": "#67626F",
+      "active": "#1C7882",
+      "subtle": "#A09CA7"
+    },
+    "scrollbar": {
+      "base": "#67626F"
+    },
+    "diff": {
+      "text": {
+        "added": "#3C7861",
+        "removed": "#B01341",
+        "context": "#67626F"
+      },
+      "background": {
+        "added": "#D4DDDE",
+        "removed": "#E9CBD9",
+        "context": "#E8E6EE"
+      },
+      "highlight": {
+        "added": "#AFC4C0",
+        "removed": "#DB9EB4"
+      },
+      "lineNumber": {
+        "text": "#67626F",
+        "background": {
+          "added": "#E2E7EB",
+          "removed": "#EEDDE8"
+        }
+      },
+      "hunkHeader": "#1C7882"
+    },
+    "syntax": {
+      "comment": "#67626F",
+      "keyword": "#8A4A7E",
+      "function": "#3C7861",
+      "variable": "#1C7882",
+      "string": "#8A5B70",
+      "number": "#61404E",
+      "type": "#294C7B",
+      "operator": "#294C7B",
+      "punctuation": "#67626F"
+    },
+    "markdown": {
+      "text": "#221E2E",
+      "heading": "#294C7B",
+      "link": "#294C7B",
+      "linkText": "#1C7882",
+      "code": "#1C7882",
+      "blockQuote": "#67626F",
+      "emphasis": "#1C7882",
+      "strong": "#294C7B",
+      "horizontalRule": "#67626F",
+      "listItem": "#294C7B",
+      "listEnumeration": "#1C7882",
+      "image": "#1C7882",
+      "imageText": "#221E2E",
+      "codeBlock": "#E6E4EC"
+    },
+    "hue": {
+      "accent": "$hue.magenta",
+      "interactive": "$hue.magenta",
+      "neutral": "$hue.gray"
+    },
+    "categorical": [
+      "accent",
+      "green",
+      "purple"
+    ]
+  },
   "dark": {
     "text": {
       "base": "#DEDCEB",
@@ -17,8 +134,8 @@
           "$hovered": "#9ED2D8"
         },
         "destructive": {
-          "base": "#FF286A",
-          "$hovered": "#F7558A"
+          "base": "#FF2C6D",
+          "$hovered": "#F7588C"
         }
       },
       "formfield": {
@@ -28,7 +145,7 @@
     },
     "background": {
       "base": "#171E2E",
-      "selection": "#33294A",
+      "selection": "#3E2F4C",
       "raised": {
         "base": "#232939",
         "high": "#2B3141",
@@ -40,7 +157,7 @@
           "$hovered": "#76A2DE"
         },
         "destructive": {
-          "base": "#FF286A"
+          "base": "#FF2C6D"
         }
       },
       "formfield": {
@@ -58,17 +175,17 @@
     "diff": {
       "text": {
         "added": "#8ACBB6",
-        "removed": "#FF286A",
+        "removed": "#FF2C6D",
         "context": "#7C89A1"
       },
       "background": {
         "added": "#2C3D46",
-        "removed": "#412039",
+        "removed": "#412139",
         "context": "#232939"
       },
       "highlight": {
         "added": "#436062",
-        "removed": "#6F2245"
+        "removed": "#6F2346"
       },
       "lineNumber": {
         "text": "#7C89A1",
@@ -85,7 +202,7 @@
       "function": "#8ACBB6",
       "variable": "#88CED2",
       "string": "#D28FAF",
-      "number": "#E7B6CB",
+      "number": "#DBA5BF",
       "type": "#548ED9",
       "operator": "#548ED9",
       "punctuation": "#7C89A1"

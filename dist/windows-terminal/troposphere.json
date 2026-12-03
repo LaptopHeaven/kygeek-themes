@@ -1,13 +1,36 @@
 {
   "schemes": [
     {
+      "name": "Troposphere Light",
+      "background": "#F5F3FA",
+      "foreground": "#221E2E",
+      "cursorColor": "#1C7882",
+      "selectionBackground": "#DDCEDF",
+      "black": "#EBE9F0",
+      "red": "#B01341",
+      "green": "#3C7861",
+      "yellow": "#8A5B70",
+      "blue": "#294C7B",
+      "purple": "#8A4A7E",
+      "cyan": "#1C7882",
+      "white": "#221E2E",
+      "brightBlack": "#67626F",
+      "brightRed": "#B01341",
+      "brightGreen": "#2B5545",
+      "brightYellow": "#61404E",
+      "brightBlue": "#294C7B",
+      "brightPurple": "#7C4371",
+      "brightCyan": "#135158",
+      "brightWhite": "#0E0C12"
+    },
+    {
       "name": "Troposphere Dark",
       "background": "#171E2E",
       "foreground": "#DEDCEB",
       "cursorColor": "#88CED2",
-      "selectionBackground": "#33294A",
-      "black": "#1F2939",
-      "red": "#FF286A",
+      "selectionBackground": "#3E2F4C",
+      "black": "#232938",
+      "red": "#FF2C6D",
       "green": "#8ACBB6",
       "yellow": "#D28FAF",
       "blue": "#548ED9",
@@ -15,13 +38,13 @@
       "cyan": "#88CED2",
       "white": "#DEDCEB",
       "brightBlack": "#7C89A1",
-      "brightRed": "#FF6A96",
-      "brightGreen": "#9BD8C4",
-      "brightYellow": "#E7B6CB",
-      "brightBlue": "#82A8DE",
-      "brightPurple": "#D98AC9",
-      "brightCyan": "#A9E2E5",
-      "brightWhite": "#F4F2FA"
+      "brightRed": "#FF6897",
+      "brightGreen": "#8ACBB6",
+      "brightYellow": "#DBA5BF",
+      "brightBlue": "#76A5E1",
+      "brightPurple": "#D38CC5",
+      "brightCyan": "#88CED2",
+      "brightWhite": "#F2F1F7"
     }
   ]
 }

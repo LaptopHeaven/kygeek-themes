@@ -15,73 +15,219 @@
     "moonscape": "#736068"
   },
   "chips": [
-    { "name": "Cosmic Sky", "hex": "#AAABC4", "role": "foreground, lavender grey" },
-    { "name": "Troposphere", "hex": "#77849B", "role": "muted text, ANSI bright black" },
-    { "name": "Galaxy Blue", "hex": "#294C7B", "role": "the ground this theme is built on" },
-    { "name": "Striking Purple", "hex": "#954E88", "role": "primary, ANSI magenta" },
-    { "name": "Aqua Splash", "hex": "#88CED2", "role": "accent, cursor, focus ring" },
-    { "name": "Virtual Pink", "hex": "#C6184D", "role": "error, ANSI red" },
-    { "name": "Moonlite Mauve", "hex": "#D28FAF", "role": "warning, ANSI yellow" },
-    { "name": "Moonscape", "hex": "#736068", "role": "borders and rules" }
+    {
+      "name": "Cosmic Sky",
+      "hex": "#AAABC4",
+      "role": "foreground, lavender grey"
+    },
+    {
+      "name": "Troposphere",
+      "hex": "#77849B",
+      "role": "muted text, ANSI bright black"
+    },
+    {
+      "name": "Galaxy Blue",
+      "hex": "#294C7B",
+      "role": "the ground this theme is built on"
+    },
+    {
+      "name": "Striking Purple",
+      "hex": "#954E88",
+      "role": "primary, ANSI magenta"
+    },
+    {
+      "name": "Aqua Splash",
+      "hex": "#88CED2",
+      "role": "accent, cursor, focus ring"
+    },
+    {
+      "name": "Virtual Pink",
+      "hex": "#C6184D",
+      "role": "error, ANSI red"
+    },
+    {
+      "name": "Moonlite Mauve",
+      "hex": "#D28FAF",
+      "role": "warning, ANSI yellow"
+    },
+    {
+      "name": "Moonscape",
+      "hex": "#736068",
+      "role": "borders and rules"
+    }
   ],
   "tokens": {
+    "light": {
+      "background": "#F5F3FA",
+      "surface": "#EBE9F0",
+      "surface-raised": "#DFDDE4",
+      "foreground": "#221E2E",
+      "muted": "#67626F",
+      "primary": "#8A4A7E",
+      "on-primary": "#FFFFFF",
+      "primary-hover": "#713D67",
+      "accent": "#1C7882",
+      "selection": "#DDCEDF",
+      "on-selection": "#221E2E",
+      "border": "#CBC8D1",
+      "control-border": "#908D98",
+      "focus": "#1C7882",
+      "success": "#3C7861",
+      "warning": "#8A5B70",
+      "error": "#B01341",
+      "info": "#294C7B",
+      "syntax-keyword": "#8A4A7E",
+      "syntax-string": "#3C7861",
+      "syntax-function": "#1C7882",
+      "syntax-variable": "#7A3C6C",
+      "syntax-number": "#8A5B70",
+      "syntax-constant": "#294C7B",
+      "syntax-comment": "#67626F",
+      "syntax-operator": "#221E2E"
+    },
     "dark": {
       "background": "#171E2E",
-      "surface": "#1F2939",
-      "surface-raised": "#283447",
+      "surface": "#232938",
+      "surface-raised": "#2E3443",
       "foreground": "#DEDCEB",
       "muted": "#7C89A1",
       "primary": "#C66CB5",
-      "on-primary": "#1B1421",
-      "primary-hover": "#D98AC9",
+      "on-primary": "#000000",
+      "primary-hover": "#D086C2",
       "accent": "#88CED2",
-      "selection": "#33294A",
-      "on-selection": "#EDEAF5",
-      "border": "#354157",
-      "control-border": "#6C7A93",
+      "selection": "#3E2F4C",
+      "on-selection": "#DEDCEB",
+      "border": "#3F4454",
+      "control-border": "#777989",
       "focus": "#88CED2",
       "success": "#8ACBB6",
       "warning": "#D28FAF",
-      "error": "#FF286A",
+      "error": "#FF2C6D",
       "info": "#548ED9",
       "syntax-keyword": "#C66CB5",
       "syntax-string": "#8ACBB6",
-      "syntax-function": "#A9E2E5",
+      "syntax-function": "#88CED2",
       "syntax-variable": "#E7B6CB",
       "syntax-number": "#D28FAF",
-      "syntax-constant": "#82A8DE",
+      "syntax-constant": "#548ED9",
       "syntax-comment": "#7C89A1",
       "syntax-operator": "#DEDCEB"
     }
   },
   "terminal": {
+    "light": {
+      "file": "Troposphere-Light.itermcolors",
+      "label": "Troposphere Light",
+      "background": "#F5F3FA",
+      "foreground": "#221E2E",
+      "bold": "#16141E",
+      "cursor": "#1C7882",
+      "cursor_text": "#F5F3FA",
+      "selection": "#DDCEDF",
+      "selected_text": "#221E2E",
+      "link": "#1C7882",
+      "badge": [
+        "#8A4A7E",
+        0.5
+      ],
+      "cursor_guide": [
+        "#CBC8D1",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#EBE9F0",
+          "surface"
+        ],
+        "1": [
+          "#B01341",
+          "virtual pink"
+        ],
+        "2": [
+          "#3C7861",
+          "sea glass"
+        ],
+        "3": [
+          "#8A5B70",
+          "moonlite mauve"
+        ],
+        "4": [
+          "#294C7B",
+          "galaxy blue"
+        ],
+        "5": [
+          "#8A4A7E",
+          "striking purple"
+        ],
+        "6": [
+          "#1C7882",
+          "aqua splash"
+        ],
+        "7": [
+          "#221E2E",
+          "cosmic sky"
+        ],
+        "8": [
+          "#67626F",
+          "troposphere"
+        ],
+        "9": [
+          "#B01341",
+          "bright pink"
+        ],
+        "10": [
+          "#2B5545",
+          "bright sea glass"
+        ],
+        "11": [
+          "#61404E",
+          "bright mauve"
+        ],
+        "12": [
+          "#294C7B",
+          "bright galaxy"
+        ],
+        "13": [
+          "#7C4371",
+          "bright purple"
+        ],
+        "14": [
+          "#135158",
+          "bright aqua"
+        ],
+        "15": [
+          "#0E0C12",
+          "white"
+        ]
+      }
+    },
     "dark": {
       "file": "Troposphere-Dark.itermcolors",
       "label": "Troposphere Dark",
       "background": "#171E2E",
       "foreground": "#DEDCEB",
-      "bold": "#F4F2FA",
+      "bold": "#EAE8F2",
       "cursor": "#88CED2",
       "cursor_text": "#171E2E",
-      "selection": "#33294A",
-      "selected_text": "#EDEAF5",
+      "selection": "#3E2F4C",
+      "selected_text": "#DEDCEB",
       "link": "#88CED2",
       "badge": [
         "#C66CB5",
         0.5
       ],
       "cursor_guide": [
-        "#354157",
+        "#3F4454",
         0.25
       ],
       "ansi": {
         "0": [
-          "#1F2939",
+          "#232938",
           "surface"
         ],
         "1": [
-          "#FF286A",
-          "virtual pink, lit"
+          "#FF2C6D",
+          "virtual pink"
         ],
         "2": [
           "#8ACBB6",
@@ -93,11 +239,11 @@
         ],
         "4": [
           "#548ED9",
-          "galaxy blue, lit"
+          "galaxy blue"
         ],
         "5": [
           "#C66CB5",
-          "striking purple, lit"
+          "striking purple"
         ],
         "6": [
           "#88CED2",
@@ -105,38 +251,38 @@
         ],
         "7": [
           "#DEDCEB",
-          "cosmic sky, lit"
+          "cosmic sky"
         ],
         "8": [
           "#7C89A1",
           "troposphere"
         ],
         "9": [
-          "#FF6A96",
+          "#FF6897",
           "bright pink"
         ],
         "10": [
-          "#9BD8C4",
+          "#8ACBB6",
           "bright sea glass"
         ],
         "11": [
-          "#E7B6CB",
+          "#DBA5BF",
           "bright mauve"
         ],
         "12": [
-          "#82A8DE",
+          "#76A5E1",
           "bright galaxy"
         ],
         "13": [
-          "#D98AC9",
+          "#D38CC5",
           "bright purple"
         ],
         "14": [
-          "#A9E2E5",
+          "#88CED2",
           "bright aqua"
         ],
         "15": [
-          "#F4F2FA",
+          "#F2F1F7",
           "white"
         ]
       }

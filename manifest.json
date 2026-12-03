@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "release": "v1.0.0",
-  "generated": "2026-12-03T02:29:03Z",
+  "generated": "2026-12-03T02:34:53Z",
   "apps": [
     "iterm2",
     "vscode",
@@ -1687,6 +1687,134 @@
       ],
       "variants": [
         {
+          "id": "troposphere-light",
+          "label": "Troposphere Light",
+          "appearance": "light",
+          "tokens": {
+            "bg": "#F5F3FA",
+            "surface": "#E8E6EE",
+            "raised": "#E0DEE6",
+            "fg": "#221E2E",
+            "muted": "#67626F",
+            "primary": "#294C7B",
+            "on_primary": "#F5F3FA",
+            "accent": "#1C7882",
+            "border": "#67626F",
+            "control": "#67626F",
+            "focus": "#1C7882"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#EBE9F0"
+            },
+            {
+              "name": "Red",
+              "hex": "#B01341"
+            },
+            {
+              "name": "Green",
+              "hex": "#3C7861"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#8A5B70"
+            },
+            {
+              "name": "Blue",
+              "hex": "#294C7B"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#8A4A7E"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#1C7882"
+            },
+            {
+              "name": "White",
+              "hex": "#221E2E"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#67626F"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#B01341"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#2B5545"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#61404E"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#294C7B"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#7C4371"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#135158"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#0E0C12"
+            }
+          ],
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Troposphere-Light.itermcolors",
+              "asset": "Troposphere-Light.itermcolors",
+              "bytes": 8699,
+              "sha256": "c16ff37d8612dafb4bfc1f440675a1e13ec90168ca137c48d459a7f42deb03a2"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/troposphere.vsix",
+              "asset": "troposphere.vsix",
+              "bytes": 3217,
+              "sha256": "c51e277a40052e0710fbcdf807234e99c658b8973cf2b0ba22a1bf4cc16a4aab"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/troposphere.json",
+              "asset": "troposphere.json",
+              "bytes": 1303,
+              "sha256": "86ede55c617b9747cec584ea70183f123f4e003a2a54fa9f058fef4f98a4da51"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-troposphere.sh",
+              "asset": "install-troposphere.sh",
+              "bytes": 2237,
+              "sha256": "f4c079a072a94c407e88da290a5430c140e3551aab4eeb5b596381fc16283f0b"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/troposphere-light.json",
+              "asset": "troposphere-light.json",
+              "bytes": 1708,
+              "sha256": "e203a4f2c96d136af211413157ed67b744984a94674c20e9ba33f7f3ef6151aa"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-troposphere.json",
+              "asset": "kygeek-troposphere.json",
+              "bytes": 5197,
+              "sha256": "0ef26e9712fef9472a349b0b1dcb2aceeadfc7c3d519ef85a863578d5e881a13"
+            }
+          ]
+        },
+        {
           "id": "troposphere-dark",
           "label": "Troposphere Dark",
           "appearance": "dark",
@@ -1706,11 +1834,11 @@
           "ansi": [
             {
               "name": "Black",
-              "hex": "#1F2939"
+              "hex": "#232938"
             },
             {
               "name": "Red",
-              "hex": "#FF286A"
+              "hex": "#FF2C6D"
             },
             {
               "name": "Green",
@@ -1742,31 +1870,31 @@
             },
             {
               "name": "Bright Red",
-              "hex": "#FF6A96"
+              "hex": "#FF6897"
             },
             {
               "name": "Bright Green",
-              "hex": "#9BD8C4"
+              "hex": "#8ACBB6"
             },
             {
               "name": "Bright Yellow",
-              "hex": "#E7B6CB"
+              "hex": "#DBA5BF"
             },
             {
               "name": "Bright Blue",
-              "hex": "#82A8DE"
+              "hex": "#76A5E1"
             },
             {
               "name": "Bright Magenta",
-              "hex": "#D98AC9"
+              "hex": "#D38CC5"
             },
             {
               "name": "Bright Cyan",
-              "hex": "#A9E2E5"
+              "hex": "#88CED2"
             },
             {
               "name": "Bright White",
-              "hex": "#F4F2FA"
+              "hex": "#F2F1F7"
             }
           ],
           "files": [
@@ -1774,43 +1902,43 @@
               "app": "iterm2",
               "path": "dist/iterm2/Troposphere-Dark.itermcolors",
               "asset": "Troposphere-Dark.itermcolors",
-              "bytes": 8628,
-              "sha256": "116e6b45871a62eaca3272b63057ffe7389c8b322103cce6f5d5e3f741191b2a"
+              "bytes": 8646,
+              "sha256": "37b6347e478f30225870f2e6924169c7574dadd035363e5e1ec242cc1f526ab0"
             },
             {
               "app": "vscode",
               "path": "dist/vscode/troposphere.vsix",
               "asset": "troposphere.vsix",
-              "bytes": 2276,
-              "sha256": "02eeead636dff3b1a7f30d2f00db0ed09793542dbaf294d3ced110f76583bce7"
+              "bytes": 3217,
+              "sha256": "c51e277a40052e0710fbcdf807234e99c658b8973cf2b0ba22a1bf4cc16a4aab"
             },
             {
               "app": "windows-terminal",
               "path": "dist/windows-terminal/troposphere.json",
               "asset": "troposphere.json",
-              "bytes": 662,
-              "sha256": "93b96ab5d76d6ffe6d5c11b2a281c0ab603a7fe97ae40571abed612be182870d"
+              "bytes": 1303,
+              "sha256": "86ede55c617b9747cec584ea70183f123f4e003a2a54fa9f058fef4f98a4da51"
             },
             {
               "app": "ubuntu",
               "path": "dist/ubuntu/install-troposphere.sh",
               "asset": "install-troposphere.sh",
-              "bytes": 1709,
-              "sha256": "23587caa362ed3f9531cfd5860c9aadd5693d0913e180b85a55c61f72e385490"
+              "bytes": 2237,
+              "sha256": "f4c079a072a94c407e88da290a5430c140e3551aab4eeb5b596381fc16283f0b"
             },
             {
               "app": "claude",
               "path": "dist/claude/troposphere-dark.json",
               "asset": "troposphere-dark.json",
               "bytes": 1706,
-              "sha256": "b2bbc21b5cecba04efe85bab249a6e5d0bfe4812380054cd8677b9fb3d28e069"
+              "sha256": "4af9a29d3fa83b1862145831a43f672b3dddd41dfd66adc7e1ae2542efff7bbd"
             },
             {
               "app": "opencode",
               "path": "dist/opencode/kygeek-troposphere.json",
               "asset": "kygeek-troposphere.json",
-              "bytes": 2623,
-              "sha256": "083ea899a2adcc8e3fdf726352d70f98c31a2cbfd8f54bfc53fd21ec8f67a095"
+              "bytes": 5197,
+              "sha256": "0ef26e9712fef9472a349b0b1dcb2aceeadfc7c3d519ef85a863578d5e881a13"
             }
           ]
         }
@@ -1865,6 +1993,134 @@
         }
       ],
       "variants": [
+        {
+          "id": "anodized-light",
+          "label": "Anodized Light",
+          "appearance": "light",
+          "tokens": {
+            "bg": "#F4F1EA",
+            "surface": "#E7E4DE",
+            "raised": "#DEDCD6",
+            "fg": "#1B2026",
+            "muted": "#6B6862",
+            "primary": "#2E6C8C",
+            "on_primary": "#F4F1EA",
+            "accent": "#1A7680",
+            "border": "#6B6862",
+            "control": "#6B6862",
+            "focus": "#1A7680"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#EAE7E1"
+            },
+            {
+              "name": "Red",
+              "hex": "#A0403C"
+            },
+            {
+              "name": "Green",
+              "hex": "#3D785C"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#876809"
+            },
+            {
+              "name": "Blue",
+              "hex": "#2E6C8C"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#33499A"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#1A7680"
+            },
+            {
+              "name": "White",
+              "hex": "#1B2026"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#6B6862"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#9A3D3A"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#2B5542"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#5B4606"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#275B76"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#33499A"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#125057"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#0B0D0F"
+            }
+          ],
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Anodized-Light.itermcolors",
+              "asset": "Anodized-Light.itermcolors",
+              "bytes": 8647,
+              "sha256": "2532a8cfc68d276eabeb3c978cdeb6c33c8f1260d411b50443ed8224f06b6b32"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/anodized.vsix",
+              "asset": "anodized.vsix",
+              "bytes": 3220,
+              "sha256": "1474df22567317064dbede1faf7e85434887fc8d1b3518ed140c314539174f12"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/anodized.json",
+              "asset": "anodized.json",
+              "bytes": 1297,
+              "sha256": "c6e0ad7528e2c0896baf620ec4fade7839b2f94e5d7ff9375991279699fa7f7e"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-anodized.sh",
+              "asset": "install-anodized.sh",
+              "bytes": 2208,
+              "sha256": "de028a2aece40a18df43344e4150b9afa6fcd9f79bb9c4d15b4970381ff80514"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/anodized-light.json",
+              "asset": "anodized-light.json",
+              "bytes": 1705,
+              "sha256": "f40f14c410c306cba18438faabc4fa7d416c694bdf4355b6ddef357ba3fe114b"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-anodized.json",
+              "asset": "kygeek-anodized.json",
+              "bytes": 5185,
+              "sha256": "d34dfac8475dd4c71fd2cc73260892e61243818e5d075e14a11d8ab1ed6d6ff3"
+            }
+          ]
+        },
         {
           "id": "anodized-dark",
           "label": "Anodized Dark",
@@ -1960,22 +2216,22 @@
               "app": "vscode",
               "path": "dist/vscode/anodized.vsix",
               "asset": "anodized.vsix",
-              "bytes": 2254,
-              "sha256": "3bc3bf35dd4d931aa29ffe14e8b885d949ca88788624ffbbafc8736ce7d805c2"
+              "bytes": 3220,
+              "sha256": "1474df22567317064dbede1faf7e85434887fc8d1b3518ed140c314539174f12"
             },
             {
               "app": "windows-terminal",
               "path": "dist/windows-terminal/anodized.json",
               "asset": "anodized.json",
-              "bytes": 659,
-              "sha256": "74ed0991c36e940dcb7d759823428c70f8459cb84f521935404ae0b998b9f4a1"
+              "bytes": 1297,
+              "sha256": "c6e0ad7528e2c0896baf620ec4fade7839b2f94e5d7ff9375991279699fa7f7e"
             },
             {
               "app": "ubuntu",
               "path": "dist/ubuntu/install-anodized.sh",
               "asset": "install-anodized.sh",
-              "bytes": 1692,
-              "sha256": "e949f8cf82defc8bab36821e0e77972ea45c533c9208c1b67c1dc0e812407e9b"
+              "bytes": 2208,
+              "sha256": "de028a2aece40a18df43344e4150b9afa6fcd9f79bb9c4d15b4970381ff80514"
             },
             {
               "app": "claude",
@@ -1988,8 +2244,8 @@
               "app": "opencode",
               "path": "dist/opencode/kygeek-anodized.json",
               "asset": "kygeek-anodized.json",
-              "bytes": 2617,
-              "sha256": "902b25a0b1f3ea6755018236304a960ccab29a4712687c1ba011cf893cd6ac73"
+              "bytes": 5185,
+              "sha256": "d34dfac8475dd4c71fd2cc73260892e61243818e5d075e14a11d8ab1ed6d6ff3"
             }
           ]
         }
@@ -2044,6 +2300,134 @@
         }
       ],
       "variants": [
+        {
+          "id": "tinderbox-light",
+          "label": "Tinderbox Light",
+          "appearance": "light",
+          "tokens": {
+            "bg": "#FBF3E9",
+            "surface": "#EEE6DC",
+            "raised": "#E6DED4",
+            "fg": "#2A1C14",
+            "muted": "#6E5F54",
+            "primary": "#23618A",
+            "on_primary": "#FBF3E9",
+            "accent": "#1D7580",
+            "border": "#6E5F54",
+            "control": "#6E5F54",
+            "focus": "#1D7580"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#F1E9E0"
+            },
+            {
+              "name": "Red",
+              "hex": "#8E2A34"
+            },
+            {
+              "name": "Green",
+              "hex": "#5C7031"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#8A5A15"
+            },
+            {
+              "name": "Blue",
+              "hex": "#23618A"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#A34A2C"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#1D7580"
+            },
+            {
+              "name": "White",
+              "hex": "#2A1C14"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#6E5F54"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#8E2A34"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#445324"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#664310"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#215B82"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#8C4026"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#14525A"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#110B08"
+            }
+          ],
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Tinderbox-Light.itermcolors",
+              "asset": "Tinderbox-Light.itermcolors",
+              "bytes": 8687,
+              "sha256": "16a4ddb73689090a8c3773a515848b400c837c38997b93ae7e712c6350ec88ce"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/tinderbox.vsix",
+              "asset": "tinderbox.vsix",
+              "bytes": 3217,
+              "sha256": "23c36b346f64f9f31da408304e1c6e8ec02fcdeb754397c9c59ed241b12971e3"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/tinderbox.json",
+              "asset": "tinderbox.json",
+              "bytes": 1299,
+              "sha256": "5878d91b1d73eb26886c071b89340e49717a06da552b95fd092c3cf00fa8163c"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-tinderbox.sh",
+              "asset": "install-tinderbox.sh",
+              "bytes": 2213,
+              "sha256": "686328790fef59f21691dd6b42925b8d24ef760a181de5ba11b6c0c555078c3c"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/tinderbox-light.json",
+              "asset": "tinderbox-light.json",
+              "bytes": 1706,
+              "sha256": "a9bebaca50d130a6eea1fd3c44543d4f070f8091a648c2872225cf29e95b9876"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-tinderbox.json",
+              "asset": "kygeek-tinderbox.json",
+              "bytes": 5193,
+              "sha256": "5020034188f0a44d60cab4d3e1db5f631d043bdd90863cfdc9e7baa09125f002"
+            }
+          ]
+        },
         {
           "id": "tinderbox-dark",
           "label": "Tinderbox Dark",
@@ -2139,22 +2523,22 @@
               "app": "vscode",
               "path": "dist/vscode/tinderbox.vsix",
               "asset": "tinderbox.vsix",
-              "bytes": 2244,
-              "sha256": "9c4132d14677c7b519871ca12bae5477f8c03636c0693f87a461cb4f9ad00582"
+              "bytes": 3217,
+              "sha256": "23c36b346f64f9f31da408304e1c6e8ec02fcdeb754397c9c59ed241b12971e3"
             },
             {
               "app": "windows-terminal",
               "path": "dist/windows-terminal/tinderbox.json",
               "asset": "tinderbox.json",
-              "bytes": 660,
-              "sha256": "b794ef0f9d81b25294bf38050548caee2882218d34a8d2779732a682ca6fb6fb"
+              "bytes": 1299,
+              "sha256": "5878d91b1d73eb26886c071b89340e49717a06da552b95fd092c3cf00fa8163c"
             },
             {
               "app": "ubuntu",
               "path": "dist/ubuntu/install-tinderbox.sh",
               "asset": "install-tinderbox.sh",
-              "bytes": 1695,
-              "sha256": "86aaac0b8e5724cbb190800fcca9944b022a5b706a4542921a47482ad7fed5ae"
+              "bytes": 2213,
+              "sha256": "686328790fef59f21691dd6b42925b8d24ef760a181de5ba11b6c0c555078c3c"
             },
             {
               "app": "claude",
@@ -2167,8 +2551,8 @@
               "app": "opencode",
               "path": "dist/opencode/kygeek-tinderbox.json",
               "asset": "kygeek-tinderbox.json",
-              "bytes": 2621,
-              "sha256": "b17ac5cddf4c065228f665f829c6681daddcb4c22be714c003a442445e763328"
+              "bytes": 5193,
+              "sha256": "5020034188f0a44d60cab4d3e1db5f631d043bdd90863cfdc9e7baa09125f002"
             }
           ]
         }
@@ -2318,22 +2702,22 @@
               "app": "vscode",
               "path": "dist/vscode/aviary.vsix",
               "asset": "aviary.vsix",
-              "bytes": 2218,
-              "sha256": "c2459ce1097626b21b98cb799baeca86e6b2d28c7eafddd4d0998813b58f74e8"
+              "bytes": 3154,
+              "sha256": "4f4870e9d1e6727565d51a5c85a6bad43ba16d23434ee1c993cc66b28f78d885"
             },
             {
               "app": "windows-terminal",
               "path": "dist/windows-terminal/aviary.json",
               "asset": "aviary.json",
-              "bytes": 658,
-              "sha256": "ce14df26c033e74390dc7f6fecfb4f391135e82dd9d0d17b39e61834143b42e6"
+              "bytes": 1293,
+              "sha256": "d40b23e21b7329f24559cf8cf75567ad2376afa29aff6ce04bd92d1be598f9fa"
             },
             {
               "app": "ubuntu",
               "path": "dist/ubuntu/install-aviary.sh",
               "asset": "install-aviary.sh",
-              "bytes": 1656,
-              "sha256": "50d7a0e473f1d746bf4958559dc081b8cf3ebfc7f2d4d1201d1d2478cb4c26bb"
+              "bytes": 2190,
+              "sha256": "d743928c8a2af2e0f3674a3727fe2bcb3a7809c7e6f09e7827d8477c03bff4fe"
             },
             {
               "app": "claude",
@@ -2346,8 +2730,136 @@
               "app": "opencode",
               "path": "dist/opencode/kygeek-aviary.json",
               "asset": "kygeek-aviary.json",
-              "bytes": 2620,
-              "sha256": "255208ab505686589a2d45c958330f3e7095c11e9aca47bd4b5e0bf416b85648"
+              "bytes": 5189,
+              "sha256": "d9f03c73399b8acf57efa2df0d24282fddd6ffd969f7dda6cb7d9b34cad494d1"
+            }
+          ]
+        },
+        {
+          "id": "aviary-dark",
+          "label": "Aviary Dark",
+          "appearance": "dark",
+          "tokens": {
+            "bg": "#14180F",
+            "surface": "#21241B",
+            "raised": "#292C22",
+            "fg": "#E7E3CF",
+            "muted": "#8E8F76",
+            "primary": "#7FCED2",
+            "on_primary": "#14180F",
+            "accent": "#F0A184",
+            "border": "#8E8F76",
+            "control": "#8E8F76",
+            "focus": "#F0A184"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#20241B"
+            },
+            {
+              "name": "Red",
+              "hex": "#F08A6B"
+            },
+            {
+              "name": "Green",
+              "hex": "#9CCB5F"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#D8C93C"
+            },
+            {
+              "name": "Blue",
+              "hex": "#7FCED2"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#B7CF6B"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#F0A184"
+            },
+            {
+              "name": "White",
+              "hex": "#E7E3CF"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#8E8F76"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#F08A6B"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#9CCB5F"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#D8C93C"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#7FCED2"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#B7CF6B"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#F0A184"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#F5F4EC"
+            }
+          ],
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Aviary-Dark.itermcolors",
+              "asset": "Aviary-Dark.itermcolors",
+              "bytes": 8677,
+              "sha256": "4acdadb531a6bab85e412207243a0bf917658f0d3256c2d9b2cd927e7729c507"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/aviary.vsix",
+              "asset": "aviary.vsix",
+              "bytes": 3154,
+              "sha256": "4f4870e9d1e6727565d51a5c85a6bad43ba16d23434ee1c993cc66b28f78d885"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/aviary.json",
+              "asset": "aviary.json",
+              "bytes": 1293,
+              "sha256": "d40b23e21b7329f24559cf8cf75567ad2376afa29aff6ce04bd92d1be598f9fa"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-aviary.sh",
+              "asset": "install-aviary.sh",
+              "bytes": 2190,
+              "sha256": "d743928c8a2af2e0f3674a3727fe2bcb3a7809c7e6f09e7827d8477c03bff4fe"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/aviary-dark.json",
+              "asset": "aviary-dark.json",
+              "bytes": 1701,
+              "sha256": "441e504a01cf94db6e5aba2bed4511fdd5a367ba29fa97a910802ae6a2cea977"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-aviary.json",
+              "asset": "kygeek-aviary.json",
+              "bytes": 5189,
+              "sha256": "d9f03c73399b8acf57efa2df0d24282fddd6ffd969f7dda6cb7d9b34cad494d1"
             }
           ]
         }
@@ -2497,22 +3009,22 @@
               "app": "vscode",
               "path": "dist/vscode/fairground.vsix",
               "asset": "fairground.vsix",
-              "bytes": 2220,
-              "sha256": "fd0a0ca912e3544e46bb1f3fc48acd4be1e0bad33befc0f12e23a836baf57014"
+              "bytes": 3173,
+              "sha256": "30583d37fa0194afbd4b80a4814aff3c4ae1bc1be9e8fafae47ef3377ea86868"
             },
             {
               "app": "windows-terminal",
               "path": "dist/windows-terminal/fairground.json",
               "asset": "fairground.json",
-              "bytes": 662,
-              "sha256": "dc4c3744106cf793f8c432fd21608e23036bd806cd9c3c645cd90e6796a2efde"
+              "bytes": 1301,
+              "sha256": "294a97933f5d5ad0e7e77214ba8ecd24cb10c7194e74275adc8b94a05cb347a5"
             },
             {
               "app": "ubuntu",
               "path": "dist/ubuntu/install-fairground.sh",
               "asset": "install-fairground.sh",
-              "bytes": 1675,
-              "sha256": "e6194528e0b7c764e78c853423201efa600045c3838b97616a43c7dbe3216e8a"
+              "bytes": 2216,
+              "sha256": "0370fcf63c32013fc88469e4ae088900b18fdc82c6804c9231610a7e8311b71a"
             },
             {
               "app": "claude",
@@ -2525,8 +3037,136 @@
               "app": "opencode",
               "path": "dist/opencode/kygeek-fairground.json",
               "asset": "kygeek-fairground.json",
-              "bytes": 2616,
-              "sha256": "15cdf2774008ed6d430c585cd9f2fddacff1506dd7a00d6a08916490e4e73abb"
+              "bytes": 5181,
+              "sha256": "1a442667b0a85e20c10f8b762c76cbedb5d14267544f692261607dc68ecf5fd6"
+            }
+          ]
+        },
+        {
+          "id": "fairground-dark",
+          "label": "Fairground Dark",
+          "appearance": "dark",
+          "tokens": {
+            "bg": "#14121C",
+            "surface": "#211F27",
+            "raised": "#2A282F",
+            "fg": "#F2EADA",
+            "muted": "#9B94A4",
+            "primary": "#8A93D8",
+            "on_primary": "#14121C",
+            "accent": "#FF9143",
+            "border": "#9B94A4",
+            "control": "#9B94A4",
+            "focus": "#FF9143"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#201E27"
+            },
+            {
+              "name": "Red",
+              "hex": "#FF6A7A"
+            },
+            {
+              "name": "Green",
+              "hex": "#8FD35A"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#E8D94A"
+            },
+            {
+              "name": "Blue",
+              "hex": "#8A93D8"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#F04B60"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#FF9143"
+            },
+            {
+              "name": "White",
+              "hex": "#F2EADA"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#9B94A4"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#FF6A7A"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#8FD35A"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#E8D94A"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#8C95D9"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#F36F80"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#FF9143"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#FAF7F0"
+            }
+          ],
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Fairground-Dark.itermcolors",
+              "asset": "Fairground-Dark.itermcolors",
+              "bytes": 8601,
+              "sha256": "73fca768d3564a894ca476c84ff9def5ffd79e7fa5146299cb20fc8675778528"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/fairground.vsix",
+              "asset": "fairground.vsix",
+              "bytes": 3173,
+              "sha256": "30583d37fa0194afbd4b80a4814aff3c4ae1bc1be9e8fafae47ef3377ea86868"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/fairground.json",
+              "asset": "fairground.json",
+              "bytes": 1301,
+              "sha256": "294a97933f5d5ad0e7e77214ba8ecd24cb10c7194e74275adc8b94a05cb347a5"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-fairground.sh",
+              "asset": "install-fairground.sh",
+              "bytes": 2216,
+              "sha256": "0370fcf63c32013fc88469e4ae088900b18fdc82c6804c9231610a7e8311b71a"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/fairground-dark.json",
+              "asset": "fairground-dark.json",
+              "bytes": 1705,
+              "sha256": "46b6c08d74ee0dc664ad39d78983c33564dc86de5fecd3650d18e0151112b203"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-fairground.json",
+              "asset": "kygeek-fairground.json",
+              "bytes": 5181,
+              "sha256": "1a442667b0a85e20c10f8b762c76cbedb5d14267544f692261607dc68ecf5fd6"
             }
           ]
         }

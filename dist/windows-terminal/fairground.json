@@ -22,6 +22,29 @@
       "brightPurple": "#AC1C2B",
       "brightCyan": "#7A380A",
       "brightWhite": "#0C0E14"
+    },
+    {
+      "name": "Fairground Dark",
+      "background": "#14121C",
+      "foreground": "#F2EADA",
+      "cursorColor": "#FF9143",
+      "selectionBackground": "#441F2B",
+      "black": "#201E27",
+      "red": "#FF6A7A",
+      "green": "#8FD35A",
+      "yellow": "#E8D94A",
+      "blue": "#8A93D8",
+      "purple": "#F04B60",
+      "cyan": "#FF9143",
+      "white": "#F2EADA",
+      "brightBlack": "#9B94A4",
+      "brightRed": "#FF6A7A",
+      "brightGreen": "#8FD35A",
+      "brightYellow": "#E8D94A",
+      "brightBlue": "#8C95D9",
+      "brightPurple": "#F36F80",
+      "brightCyan": "#FF9143",
+      "brightWhite": "#FAF7F0"
     }
   ]
 }

@@ -57,6 +57,34 @@
     }
   ],
   "tokens": {
+    "light": {
+      "background": "#FBF3E9",
+      "surface": "#F1E9E0",
+      "surface-raised": "#E4DDD4",
+      "foreground": "#2A1C14",
+      "muted": "#6E5F54",
+      "primary": "#A34A2C",
+      "on-primary": "#FFFFFF",
+      "primary-hover": "#863D24",
+      "accent": "#1D7580",
+      "selection": "#E8CEBF",
+      "on-selection": "#2A1C14",
+      "border": "#D1C8BE",
+      "control-border": "#978C83",
+      "focus": "#1D7580",
+      "success": "#5C7031",
+      "warning": "#8A5A15",
+      "error": "#8E2A34",
+      "info": "#23618A",
+      "syntax-keyword": "#A34A2C",
+      "syntax-string": "#5C7031",
+      "syntax-function": "#1D7580",
+      "syntax-variable": "#6B5D53",
+      "syntax-number": "#8A5A15",
+      "syntax-constant": "#23618A",
+      "syntax-comment": "#6E5F54",
+      "syntax-operator": "#2A1C14"
+    },
     "dark": {
       "background": "#1A1310",
       "surface": "#251F1C",
@@ -87,6 +115,92 @@
     }
   },
   "terminal": {
+    "light": {
+      "file": "Tinderbox-Light.itermcolors",
+      "label": "Tinderbox Light",
+      "background": "#FBF3E9",
+      "foreground": "#2A1C14",
+      "bold": "#1B120D",
+      "cursor": "#1D7580",
+      "cursor_text": "#FBF3E9",
+      "selection": "#E8CEBF",
+      "selected_text": "#2A1C14",
+      "link": "#1D7580",
+      "badge": [
+        "#A34A2C",
+        0.5
+      ],
+      "cursor_guide": [
+        "#D1C8BE",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#F1E9E0",
+          "surface"
+        ],
+        "1": [
+          "#8E2A34",
+          "spice route"
+        ],
+        "2": [
+          "#5C7031",
+          "palm"
+        ],
+        "3": [
+          "#8A5A15",
+          "sudan brown"
+        ],
+        "4": [
+          "#23618A",
+          "sea of belize"
+        ],
+        "5": [
+          "#A34A2C",
+          "tibetan red"
+        ],
+        "6": [
+          "#1D7580",
+          "aqua splash"
+        ],
+        "7": [
+          "#2A1C14",
+          "temple gray"
+        ],
+        "8": [
+          "#6E5F54",
+          "muted"
+        ],
+        "9": [
+          "#8E2A34",
+          "bright spice"
+        ],
+        "10": [
+          "#445324",
+          "bright palm"
+        ],
+        "11": [
+          "#664310",
+          "bright sudan"
+        ],
+        "12": [
+          "#215B82",
+          "bright belize"
+        ],
+        "13": [
+          "#8C4026",
+          "bright tibetan"
+        ],
+        "14": [
+          "#14525A",
+          "bright aqua"
+        ],
+        "15": [
+          "#110B08",
+          "white"
+        ]
+      }
+    },
     "dark": {
       "file": "Tinderbox-Dark.itermcolors",
       "label": "Tinderbox Dark",

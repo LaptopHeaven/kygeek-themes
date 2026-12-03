@@ -1,0 +1,23 @@
+background = #14121C
+foreground = #F2EADA
+cursor-color = #FF9143
+cursor-text = #14121C
+selection-background = #441F2B
+selection-foreground = #F2EADA
+
+palette = 0=#201E27
+palette = 1=#FF6A7A
+palette = 2=#8FD35A
+palette = 3=#E8D94A
+palette = 4=#8A93D8
+palette = 5=#F04B60
+palette = 6=#FF9143
+palette = 7=#F2EADA
+palette = 8=#9B94A4
+palette = 9=#FF6A7A
+palette = 10=#8FD35A
+palette = 11=#E8D94A
+palette = 12=#8C95D9
+palette = 13=#F36F80
+palette = 14=#FF9143
+palette = 15=#FAF7F0

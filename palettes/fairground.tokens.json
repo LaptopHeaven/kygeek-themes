@@ -84,6 +84,34 @@
       "syntax-constant": "#3A4FA0",
       "syntax-comment": "#5E5F6E",
       "syntax-operator": "#1E2233"
+    },
+    "dark": {
+      "background": "#14121C",
+      "surface": "#201E27",
+      "surface-raised": "#2C2A33",
+      "foreground": "#F2EADA",
+      "muted": "#9B94A4",
+      "primary": "#F04B60",
+      "on-primary": "#000000",
+      "primary-hover": "#F36B7D",
+      "accent": "#FF9143",
+      "selection": "#441F2B",
+      "on-selection": "#F2EADA",
+      "border": "#403D42",
+      "control-border": "#7F7A77",
+      "focus": "#FF9143",
+      "success": "#8FD35A",
+      "warning": "#E8D94A",
+      "error": "#FF6A7A",
+      "info": "#8A93D8",
+      "syntax-keyword": "#F04B60",
+      "syntax-string": "#8FD35A",
+      "syntax-function": "#FF9143",
+      "syntax-variable": "#C58FC0",
+      "syntax-number": "#E8D94A",
+      "syntax-constant": "#8A93D8",
+      "syntax-comment": "#9B94A4",
+      "syntax-operator": "#F2EADA"
     }
   },
   "terminal": {
@@ -137,7 +165,7 @@
         ],
         "7": [
           "#1E2233",
-          "paper"
+          "sunlight"
         ],
         "8": [
           "#5E5F6E",
@@ -169,6 +197,92 @@
         ],
         "15": [
           "#0C0E14",
+          "white"
+        ]
+      }
+    },
+    "dark": {
+      "file": "Fairground-Dark.itermcolors",
+      "label": "Fairground Dark",
+      "background": "#14121C",
+      "foreground": "#F2EADA",
+      "bold": "#F7F1E7",
+      "cursor": "#FF9143",
+      "cursor_text": "#14121C",
+      "selection": "#441F2B",
+      "selected_text": "#F2EADA",
+      "link": "#FF9143",
+      "badge": [
+        "#F04B60",
+        0.5
+      ],
+      "cursor_guide": [
+        "#403D42",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#201E27",
+          "ink"
+        ],
+        "1": [
+          "#FF6A7A",
+          "racing red"
+        ],
+        "2": [
+          "#8FD35A",
+          "jasmine green"
+        ],
+        "3": [
+          "#E8D94A",
+          "vibrant orange"
+        ],
+        "4": [
+          "#8A93D8",
+          "baja blue"
+        ],
+        "5": [
+          "#F04B60",
+          "fruit dove"
+        ],
+        "6": [
+          "#FF9143",
+          "aqua splash"
+        ],
+        "7": [
+          "#F2EADA",
+          "sunlight"
+        ],
+        "8": [
+          "#9B94A4",
+          "muted"
+        ],
+        "9": [
+          "#FF6A7A",
+          "bright racing"
+        ],
+        "10": [
+          "#8FD35A",
+          "bright jasmine"
+        ],
+        "11": [
+          "#E8D94A",
+          "summer sun"
+        ],
+        "12": [
+          "#8C95D9",
+          "bright baja"
+        ],
+        "13": [
+          "#F36F80",
+          "sparkling grape"
+        ],
+        "14": [
+          "#FF9143",
+          "bright aqua"
+        ],
+        "15": [
+          "#FAF7F0",
           "white"
         ]
       }

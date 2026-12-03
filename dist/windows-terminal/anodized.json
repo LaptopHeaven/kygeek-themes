@@ -1,6 +1,29 @@
 {
   "schemes": [
     {
+      "name": "Anodized Light",
+      "background": "#F4F1EA",
+      "foreground": "#1B2026",
+      "cursorColor": "#1A7680",
+      "selectionBackground": "#CACCD8",
+      "black": "#EAE7E1",
+      "red": "#A0403C",
+      "green": "#3D785C",
+      "yellow": "#876809",
+      "blue": "#2E6C8C",
+      "purple": "#33499A",
+      "cyan": "#1A7680",
+      "white": "#1B2026",
+      "brightBlack": "#6B6862",
+      "brightRed": "#9A3D3A",
+      "brightGreen": "#2B5542",
+      "brightYellow": "#5B4606",
+      "brightBlue": "#275B76",
+      "brightPurple": "#33499A",
+      "brightCyan": "#125057",
+      "brightWhite": "#0B0D0F"
+    },
+    {
       "name": "Anodized Dark",
       "background": "#14171C",
       "foreground": "#D9D3C7",

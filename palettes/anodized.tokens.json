@@ -57,6 +57,34 @@
     }
   ],
   "tokens": {
+    "light": {
+      "background": "#F4F1EA",
+      "surface": "#EAE7E1",
+      "surface-raised": "#DEDBD5",
+      "foreground": "#1B2026",
+      "muted": "#6B6862",
+      "primary": "#33499A",
+      "on-primary": "#FFFFFF",
+      "primary-hover": "#2A3C7E",
+      "accent": "#1A7680",
+      "selection": "#CACCD8",
+      "on-selection": "#1B2026",
+      "border": "#C9C7C3",
+      "control-border": "#8C8D8C",
+      "focus": "#1A7680",
+      "success": "#3D785C",
+      "warning": "#876809",
+      "error": "#A0403C",
+      "info": "#2E6C8C",
+      "syntax-keyword": "#33499A",
+      "syntax-string": "#3D785C",
+      "syntax-function": "#1A7680",
+      "syntax-variable": "#5C5B55",
+      "syntax-number": "#876809",
+      "syntax-constant": "#2E6C8C",
+      "syntax-comment": "#6B6862",
+      "syntax-operator": "#1B2026"
+    },
     "dark": {
       "background": "#14171C",
       "surface": "#202327",
@@ -87,6 +115,92 @@
     }
   },
   "terminal": {
+    "light": {
+      "file": "Anodized-Light.itermcolors",
+      "label": "Anodized Light",
+      "background": "#F4F1EA",
+      "foreground": "#1B2026",
+      "bold": "#121519",
+      "cursor": "#1A7680",
+      "cursor_text": "#F4F1EA",
+      "selection": "#CACCD8",
+      "selected_text": "#1B2026",
+      "link": "#1A7680",
+      "badge": [
+        "#33499A",
+        0.5
+      ],
+      "cursor_guide": [
+        "#C9C7C3",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#EAE7E1",
+          "surface"
+        ],
+        "1": [
+          "#A0403C",
+          "brick"
+        ],
+        "2": [
+          "#3D785C",
+          "celtic glow"
+        ],
+        "3": [
+          "#876809",
+          "gold flake"
+        ],
+        "4": [
+          "#2E6C8C",
+          "diode blue"
+        ],
+        "5": [
+          "#33499A",
+          "polished violet"
+        ],
+        "6": [
+          "#1A7680",
+          "aqua splash"
+        ],
+        "7": [
+          "#1B2026",
+          "feather gray"
+        ],
+        "8": [
+          "#6B6862",
+          "amphibious"
+        ],
+        "9": [
+          "#9A3D3A",
+          "bright brick"
+        ],
+        "10": [
+          "#2B5542",
+          "bright celtic"
+        ],
+        "11": [
+          "#5B4606",
+          "bright gold"
+        ],
+        "12": [
+          "#275B76",
+          "bright diode"
+        ],
+        "13": [
+          "#33499A",
+          "bright violet"
+        ],
+        "14": [
+          "#125057",
+          "bright aqua"
+        ],
+        "15": [
+          "#0B0D0F",
+          "white"
+        ]
+      }
+    },
     "dark": {
       "file": "Anodized-Dark.itermcolors",
       "label": "Anodized Dark",

@@ -1,6 +1,29 @@
 {
   "schemes": [
     {
+      "name": "Tinderbox Light",
+      "background": "#FBF3E9",
+      "foreground": "#2A1C14",
+      "cursorColor": "#1D7580",
+      "selectionBackground": "#E8CEBF",
+      "black": "#F1E9E0",
+      "red": "#8E2A34",
+      "green": "#5C7031",
+      "yellow": "#8A5A15",
+      "blue": "#23618A",
+      "purple": "#A34A2C",
+      "cyan": "#1D7580",
+      "white": "#2A1C14",
+      "brightBlack": "#6E5F54",
+      "brightRed": "#8E2A34",
+      "brightGreen": "#445324",
+      "brightYellow": "#664310",
+      "brightBlue": "#215B82",
+      "brightPurple": "#8C4026",
+      "brightCyan": "#14525A",
+      "brightWhite": "#110B08"
+    },
+    {
       "name": "Tinderbox Dark",
       "background": "#1A1310",
       "foreground": "#E8DCCB",

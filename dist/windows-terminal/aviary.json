@@ -22,6 +22,29 @@
       "brightPurple": "#426318",
       "brightCyan": "#7A3915",
       "brightWhite": "#0E100C"
+    },
+    {
+      "name": "Aviary Dark",
+      "background": "#14180F",
+      "foreground": "#E7E3CF",
+      "cursorColor": "#F0A184",
+      "selectionBackground": "#384023",
+      "black": "#20241B",
+      "red": "#F08A6B",
+      "green": "#9CCB5F",
+      "yellow": "#D8C93C",
+      "blue": "#7FCED2",
+      "purple": "#B7CF6B",
+      "cyan": "#F0A184",
+      "white": "#E7E3CF",
+      "brightBlack": "#8E8F76",
+      "brightRed": "#F08A6B",
+      "brightGreen": "#9CCB5F",
+      "brightYellow": "#D8C93C",
+      "brightBlue": "#7FCED2",
+      "brightPurple": "#B7CF6B",
+      "brightCyan": "#F0A184",
+      "brightWhite": "#F5F4EC"
     }
   ]
 }

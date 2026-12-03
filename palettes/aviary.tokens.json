@@ -84,6 +84,34 @@
       "syntax-constant": "#2F6FA8",
       "syntax-comment": "#6B6A4E",
       "syntax-operator": "#23291F"
+    },
+    "dark": {
+      "background": "#14180F",
+      "surface": "#20241B",
+      "surface-raised": "#2C2F27",
+      "foreground": "#E7E3CF",
+      "muted": "#8E8F76",
+      "primary": "#B7CF6B",
+      "on-primary": "#000000",
+      "primary-hover": "#C4D886",
+      "accent": "#F0A184",
+      "selection": "#384023",
+      "on-selection": "#E7E3CF",
+      "border": "#3E4135",
+      "control-border": "#79796B",
+      "focus": "#F0A184",
+      "success": "#9CCB5F",
+      "warning": "#D8C93C",
+      "error": "#F08A6B",
+      "info": "#7FCED2",
+      "syntax-keyword": "#B7CF6B",
+      "syntax-string": "#9CCB5F",
+      "syntax-function": "#F0A184",
+      "syntax-variable": "#C6C2A6",
+      "syntax-number": "#D8C93C",
+      "syntax-constant": "#7FCED2",
+      "syntax-comment": "#8E8F76",
+      "syntax-operator": "#E7E3CF"
     }
   },
   "terminal": {
@@ -113,7 +141,7 @@
         ],
         "1": [
           "#B34A2E",
-          "coral reef, deep"
+          "coral reef"
         ],
         "2": [
           "#4F7A2A",
@@ -169,6 +197,92 @@
         ],
         "15": [
           "#0E100C",
+          "white"
+        ]
+      }
+    },
+    "dark": {
+      "file": "Aviary-Dark.itermcolors",
+      "label": "Aviary Dark",
+      "background": "#14180F",
+      "foreground": "#E7E3CF",
+      "bold": "#EFEDE0",
+      "cursor": "#F0A184",
+      "cursor_text": "#14180F",
+      "selection": "#384023",
+      "selected_text": "#E7E3CF",
+      "link": "#F0A184",
+      "badge": [
+        "#B7CF6B",
+        0.5
+      ],
+      "cursor_guide": [
+        "#3E4135",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#20241B",
+          "ink"
+        ],
+        "1": [
+          "#F08A6B",
+          "coral reef"
+        ],
+        "2": [
+          "#9CCB5F",
+          "macaw green"
+        ],
+        "3": [
+          "#D8C93C",
+          "mineral yellow"
+        ],
+        "4": [
+          "#7FCED2",
+          "baja blue"
+        ],
+        "5": [
+          "#B7CF6B",
+          "rhapsody"
+        ],
+        "6": [
+          "#F0A184",
+          "aqua splash"
+        ],
+        "7": [
+          "#E7E3CF",
+          "paper"
+        ],
+        "8": [
+          "#8E8F76",
+          "bronze brown"
+        ],
+        "9": [
+          "#F08A6B",
+          "bright coral"
+        ],
+        "10": [
+          "#9CCB5F",
+          "bright macaw"
+        ],
+        "11": [
+          "#D8C93C",
+          "bright sulphur"
+        ],
+        "12": [
+          "#7FCED2",
+          "bright blue"
+        ],
+        "13": [
+          "#B7CF6B",
+          "bright rhapsody"
+        ],
+        "14": [
+          "#F0A184",
+          "bright aqua"
+        ],
+        "15": [
+          "#F5F4EC",
           "white"
         ]
       }
