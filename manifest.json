@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "release": "v1.0.0",
-  "generated": "2026-11-30T16:59:46Z",
+  "generated": "2026-12-03T02:19:01Z",
   "apps": [
     "iterm2",
     "vscode",
@@ -1632,6 +1632,185 @@
               "asset": "kygeek-bloodhorse.json",
               "bytes": 5193,
               "sha256": "3ab20ef60a3d38e8e3e3732815766d88ffdc4d087488189d5b4b6a61371a3402"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troposphere",
+      "name": "Troposphere",
+      "version": "1.0.0",
+      "tagline": "Navy ground, aqua light, one loud pink.",
+      "description": "Galaxy-blue dark theme from a 2027 fashion color palette: cosmic-sky text, aqua structure, virtual pink where the accent needs to be heard.",
+      "chips": [
+        {
+          "name": "Cosmic Sky",
+          "hex": "#AAABC4",
+          "role": "foreground, lavender grey"
+        },
+        {
+          "name": "Troposphere",
+          "hex": "#77849B",
+          "role": "muted text, ANSI bright black"
+        },
+        {
+          "name": "Galaxy Blue",
+          "hex": "#294C7B",
+          "role": "the ground this theme is built on"
+        },
+        {
+          "name": "Striking Purple",
+          "hex": "#954E88",
+          "role": "primary, ANSI magenta"
+        },
+        {
+          "name": "Aqua Splash",
+          "hex": "#88CED2",
+          "role": "accent, cursor, focus ring"
+        },
+        {
+          "name": "Virtual Pink",
+          "hex": "#C6184D",
+          "role": "error, ANSI red"
+        },
+        {
+          "name": "Moonlite Mauve",
+          "hex": "#D28FAF",
+          "role": "warning, ANSI yellow"
+        },
+        {
+          "name": "Moonscape",
+          "hex": "#736068",
+          "role": "borders and rules"
+        }
+      ],
+      "variants": [
+        {
+          "id": "troposphere-dark",
+          "label": "Troposphere Dark",
+          "appearance": "dark",
+          "tokens": {
+            "bg": "#171E2E",
+            "surface": "#232939",
+            "raised": "#2B3141",
+            "fg": "#DEDCEB",
+            "muted": "#7C89A1",
+            "primary": "#548ED9",
+            "on_primary": "#171E2E",
+            "accent": "#88CED2",
+            "border": "#7C89A1",
+            "control": "#7C89A1",
+            "focus": "#88CED2"
+          },
+          "ansi": [
+            {
+              "name": "Black",
+              "hex": "#1F2939"
+            },
+            {
+              "name": "Red",
+              "hex": "#FF286A"
+            },
+            {
+              "name": "Green",
+              "hex": "#8ACBB6"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#D28FAF"
+            },
+            {
+              "name": "Blue",
+              "hex": "#548ED9"
+            },
+            {
+              "name": "Magenta",
+              "hex": "#C66CB5"
+            },
+            {
+              "name": "Cyan",
+              "hex": "#88CED2"
+            },
+            {
+              "name": "White",
+              "hex": "#DEDCEB"
+            },
+            {
+              "name": "Bright Black",
+              "hex": "#7C89A1"
+            },
+            {
+              "name": "Bright Red",
+              "hex": "#FF6A96"
+            },
+            {
+              "name": "Bright Green",
+              "hex": "#9BD8C4"
+            },
+            {
+              "name": "Bright Yellow",
+              "hex": "#E7B6CB"
+            },
+            {
+              "name": "Bright Blue",
+              "hex": "#82A8DE"
+            },
+            {
+              "name": "Bright Magenta",
+              "hex": "#D98AC9"
+            },
+            {
+              "name": "Bright Cyan",
+              "hex": "#A9E2E5"
+            },
+            {
+              "name": "Bright White",
+              "hex": "#F4F2FA"
+            }
+          ],
+          "files": [
+            {
+              "app": "iterm2",
+              "path": "dist/iterm2/Troposphere-Dark.itermcolors",
+              "asset": "Troposphere-Dark.itermcolors",
+              "bytes": 8628,
+              "sha256": "116e6b45871a62eaca3272b63057ffe7389c8b322103cce6f5d5e3f741191b2a"
+            },
+            {
+              "app": "vscode",
+              "path": "dist/vscode/troposphere.vsix",
+              "asset": "troposphere.vsix",
+              "bytes": 2276,
+              "sha256": "02eeead636dff3b1a7f30d2f00db0ed09793542dbaf294d3ced110f76583bce7"
+            },
+            {
+              "app": "windows-terminal",
+              "path": "dist/windows-terminal/troposphere.json",
+              "asset": "troposphere.json",
+              "bytes": 662,
+              "sha256": "93b96ab5d76d6ffe6d5c11b2a281c0ab603a7fe97ae40571abed612be182870d"
+            },
+            {
+              "app": "ubuntu",
+              "path": "dist/ubuntu/install-troposphere.sh",
+              "asset": "install-troposphere.sh",
+              "bytes": 1709,
+              "sha256": "23587caa362ed3f9531cfd5860c9aadd5693d0913e180b85a55c61f72e385490"
+            },
+            {
+              "app": "claude",
+              "path": "dist/claude/troposphere-dark.json",
+              "asset": "troposphere-dark.json",
+              "bytes": 1706,
+              "sha256": "b2bbc21b5cecba04efe85bab249a6e5d0bfe4812380054cd8677b9fb3d28e069"
+            },
+            {
+              "app": "opencode",
+              "path": "dist/opencode/kygeek-troposphere.json",
+              "asset": "kygeek-troposphere.json",
+              "bytes": 2623,
+              "sha256": "083ea899a2adcc8e3fdf726352d70f98c31a2cbfd8f54bfc53fd21ec8f67a095"
             }
           ]
         }

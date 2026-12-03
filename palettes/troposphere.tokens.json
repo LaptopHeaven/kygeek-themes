@@ -1,0 +1,145 @@
+{
+  "name": "Troposphere",
+  "version": "1.0.0",
+  "updated": "2026-12-02",
+  "status": "fashion color-trends palette, unofficial",
+  "source": "Built from the eight swatches of a 2027 fashion color-trends palette: Cosmic Sky, Troposphere, Galaxy Blue, Striking Purple, Aqua Splash, Virtual Pink, Moonlite Mauve, Moonscape. Hexes sampled from the supplied swatch card. Not affiliated with or endorsed by Pantone; swatch names are cited for reference only.",
+  "palette": {
+    "cosmic-sky": "#AAABC4",
+    "troposphere": "#77849B",
+    "galaxy": "#294C7B",
+    "striking": "#954E88",
+    "aqua": "#88CED2",
+    "virtual": "#C6184D",
+    "moonlite": "#D28FAF",
+    "moonscape": "#736068"
+  },
+  "chips": [
+    { "name": "Cosmic Sky", "hex": "#AAABC4", "role": "foreground, lavender grey" },
+    { "name": "Troposphere", "hex": "#77849B", "role": "muted text, ANSI bright black" },
+    { "name": "Galaxy Blue", "hex": "#294C7B", "role": "the ground this theme is built on" },
+    { "name": "Striking Purple", "hex": "#954E88", "role": "primary, ANSI magenta" },
+    { "name": "Aqua Splash", "hex": "#88CED2", "role": "accent, cursor, focus ring" },
+    { "name": "Virtual Pink", "hex": "#C6184D", "role": "error, ANSI red" },
+    { "name": "Moonlite Mauve", "hex": "#D28FAF", "role": "warning, ANSI yellow" },
+    { "name": "Moonscape", "hex": "#736068", "role": "borders and rules" }
+  ],
+  "tokens": {
+    "dark": {
+      "background": "#171E2E",
+      "surface": "#1F2939",
+      "surface-raised": "#283447",
+      "foreground": "#DEDCEB",
+      "muted": "#7C89A1",
+      "primary": "#C66CB5",
+      "on-primary": "#1B1421",
+      "primary-hover": "#D98AC9",
+      "accent": "#88CED2",
+      "selection": "#33294A",
+      "on-selection": "#EDEAF5",
+      "border": "#354157",
+      "control-border": "#6C7A93",
+      "focus": "#88CED2",
+      "success": "#8ACBB6",
+      "warning": "#D28FAF",
+      "error": "#FF286A",
+      "info": "#548ED9",
+      "syntax-keyword": "#C66CB5",
+      "syntax-string": "#8ACBB6",
+      "syntax-function": "#A9E2E5",
+      "syntax-variable": "#E7B6CB",
+      "syntax-number": "#D28FAF",
+      "syntax-constant": "#82A8DE",
+      "syntax-comment": "#7C89A1",
+      "syntax-operator": "#DEDCEB"
+    }
+  },
+  "terminal": {
+    "dark": {
+      "file": "Troposphere-Dark.itermcolors",
+      "label": "Troposphere Dark",
+      "background": "#171E2E",
+      "foreground": "#DEDCEB",
+      "bold": "#F4F2FA",
+      "cursor": "#88CED2",
+      "cursor_text": "#171E2E",
+      "selection": "#33294A",
+      "selected_text": "#EDEAF5",
+      "link": "#88CED2",
+      "badge": [
+        "#C66CB5",
+        0.5
+      ],
+      "cursor_guide": [
+        "#354157",
+        0.25
+      ],
+      "ansi": {
+        "0": [
+          "#1F2939",
+          "surface"
+        ],
+        "1": [
+          "#FF286A",
+          "virtual pink, lit"
+        ],
+        "2": [
+          "#8ACBB6",
+          "sea glass"
+        ],
+        "3": [
+          "#D28FAF",
+          "moonlite mauve"
+        ],
+        "4": [
+          "#548ED9",
+          "galaxy blue, lit"
+        ],
+        "5": [
+          "#C66CB5",
+          "striking purple, lit"
+        ],
+        "6": [
+          "#88CED2",
+          "aqua splash"
+        ],
+        "7": [
+          "#DEDCEB",
+          "cosmic sky, lit"
+        ],
+        "8": [
+          "#7C89A1",
+          "troposphere"
+        ],
+        "9": [
+          "#FF6A96",
+          "bright pink"
+        ],
+        "10": [
+          "#9BD8C4",
+          "bright sea glass"
+        ],
+        "11": [
+          "#E7B6CB",
+          "bright mauve"
+        ],
+        "12": [
+          "#82A8DE",
+          "bright galaxy"
+        ],
+        "13": [
+          "#D98AC9",
+          "bright purple"
+        ],
+        "14": [
+          "#A9E2E5",
+          "bright aqua"
+        ],
+        "15": [
+          "#F4F2FA",
+          "white"
+        ]
+      }
+    }
+  }
+}

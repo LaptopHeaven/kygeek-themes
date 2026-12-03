@@ -109,6 +109,15 @@
       "tokens": "data/wildcat.tokens.json"
     },
     {
+      "id": "troposphere",
+      "name": "Troposphere",
+      "version": "1.0.0",
+      "status": "fashion color-trends palette, unofficial",
+      "tagline": "Navy ground, aqua light, one loud pink.",
+      "description": "Galaxy-blue dark theme from a 2027 fashion color palette: cosmic-sky text, aqua structure, virtual pink where the accent needs to be heard.",
+      "tokens": "data/troposphere.tokens.json"
+    },
+    {
       "id": "bloodhorse",
       "name": "BloodHorse",
       "version": "1.0.0",

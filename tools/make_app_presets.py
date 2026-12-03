@@ -26,6 +26,7 @@ lexbrief = json.loads((DATA / "lexbrief.tokens.json").read_text())
 deadpool = json.loads((DATA / "deadpool.tokens.json").read_text())
 wildcat = json.loads((DATA / "wildcat.tokens.json").read_text())
 bloodhorse = json.loads((DATA / "bloodhorse.tokens.json").read_text())
+troposphere = json.loads((DATA / "troposphere.tokens.json").read_text())
 presets = {p["id"]: p for p in catalog["presets"]}
 
 ANSI_NAMES = ["Black", "Red", "Green", "Yellow", "Blue", "Magenta", "Cyan", "White",
@@ -79,6 +80,9 @@ FAMILIES = [
      "The BloodHorse stylesheets as a light and dark theme.",
      [("bloodhorse-light", "BloodHorse Light", "light", from_tokens(bloodhorse, "light")),
       ("bloodhorse-dark", "BloodHorse Dark", "dark", from_tokens(bloodhorse, "dark"))]),
+    ("troposphere", "Troposphere",
+     "Navy ground, aqua light, one loud pink: a 2027 fashion palette as a dark theme.",
+     [("troposphere-dark", "Troposphere Dark", "dark", from_tokens(troposphere))]),
 ]
 
 # --- VS Code ----------------------------------------------------------------

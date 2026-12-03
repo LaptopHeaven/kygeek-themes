@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TOKENS = ["lexbrief", "deadpool", "wildcat", "bloodhorse"]
+TOKENS = ["lexbrief", "deadpool", "wildcat", "bloodhorse", "troposphere"]
 
 
 def run(*args):
@@ -24,6 +24,7 @@ def main():
     for name in TOKENS:
         run("tools/make_iterm_theme.py", f"palettes/{name}.tokens.json")
     run("tools/make_app_presets.py")
+    run("tools/make_ghostty_theme.py")
     run("tools/make_agent_presets.py")
     run("tools/make_manifest.py")
 

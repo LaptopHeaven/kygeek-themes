@@ -32,7 +32,8 @@ TOKENS = {
 
 # OpenCode needs a base hue for its alias map; closest of the eight it understands.
 HUE = {"heritage": "green", "gibson-95": "cyan", "lexbrief": "green",
-       "deadpool": "red", "wildcat": "blue", "bloodhorse": "purple"}
+       "deadpool": "red", "wildcat": "blue", "bloodhorse": "purple",
+       "troposphere": "magenta"}
 
 
 def claude_slug(variant_id, appearance):

@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Troposphere Dark",
+      "background": "#171E2E",
+      "foreground": "#DEDCEB",
+      "cursorColor": "#88CED2",
+      "selectionBackground": "#33294A",
+      "black": "#1F2939",
+      "red": "#FF286A",
+      "green": "#8ACBB6",
+      "yellow": "#D28FAF",
+      "blue": "#548ED9",
+      "purple": "#C66CB5",
+      "cyan": "#88CED2",
+      "white": "#DEDCEB",
+      "brightBlack": "#7C89A1",
+      "brightRed": "#FF6A96",
+      "brightGreen": "#9BD8C4",
+      "brightYellow": "#E7B6CB",
+      "brightBlue": "#82A8DE",
+      "brightPurple": "#D98AC9",
+      "brightCyan": "#A9E2E5",
+      "brightWhite": "#F4F2FA"
+    }
+  ]
+}
