@@ -111,13 +111,13 @@
 		<key>Alpha Component</key>
 		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.19215686274509805</real>
+		<real>0.18823529411764706</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.4392156862745098</real>
+		<real>0.43137254901960786</real>
 		<key>Red Component</key>
-		<real>0.3607843137254902</real>
+		<real>0.35294117647058826</real>
 	</dict>
 	<key>Ansi 3 Color</key>
 	<dict>
@@ -163,13 +163,13 @@
 		<key>Alpha Component</key>
 		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.5019607843137255</real>
+		<real>0.49019607843137253</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.4588235294117647</real>
+		<real>0.45098039215686275</real>
 		<key>Red Component</key>
-		<real>0.11372549019607843</real>
+		<real>0.10980392156862745</real>
 	</dict>
 	<key>Ansi 7 Color</key>
 	<dict>
@@ -254,13 +254,13 @@
 		<key>Alpha Component</key>
 		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.5019607843137255</real>
+		<real>0.49019607843137253</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.4588235294117647</real>
+		<real>0.45098039215686275</real>
 		<key>Red Component</key>
-		<real>0.11372549019607843</real>
+		<real>0.10980392156862745</real>
 	</dict>
 	<key>Cursor Guide Color</key>
 	<dict>
@@ -306,13 +306,13 @@
 		<key>Alpha Component</key>
 		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.5019607843137255</real>
+		<real>0.49019607843137253</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.4588235294117647</real>
+		<real>0.45098039215686275</real>
 		<key>Red Component</key>
-		<real>0.11372549019607843</real>
+		<real>0.10980392156862745</real>
 	</dict>
 	<key>Selected Text Color</key>
 	<dict>

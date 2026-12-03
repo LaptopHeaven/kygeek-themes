@@ -66,19 +66,19 @@
       "primary": "#A34A2C",
       "on-primary": "#FFFFFF",
       "primary-hover": "#863D24",
-      "accent": "#1D7580",
+      "accent": "#1C737D",
       "selection": "#E8CEBF",
       "on-selection": "#2A1C14",
       "border": "#D1C8BE",
       "control-border": "#978C83",
-      "focus": "#1D7580",
-      "success": "#5C7031",
+      "focus": "#1C737D",
+      "success": "#5A6E30",
       "warning": "#8A5A15",
       "error": "#8E2A34",
       "info": "#23618A",
       "syntax-keyword": "#A34A2C",
-      "syntax-string": "#5C7031",
-      "syntax-function": "#1D7580",
+      "syntax-string": "#5A6E30",
+      "syntax-function": "#1C737D",
       "syntax-variable": "#6B5D53",
       "syntax-number": "#8A5A15",
       "syntax-constant": "#23618A",
@@ -102,7 +102,7 @@
       "focus": "#82CCCF",
       "success": "#A9BE6A",
       "warning": "#C9973F",
-      "error": "#C9616B",
+      "error": "#CD6B75",
       "info": "#63A0C9",
       "syntax-keyword": "#D2703F",
       "syntax-string": "#A9BE6A",
@@ -121,11 +121,11 @@
       "background": "#FBF3E9",
       "foreground": "#2A1C14",
       "bold": "#1B120D",
-      "cursor": "#1D7580",
+      "cursor": "#1C737D",
       "cursor_text": "#FBF3E9",
       "selection": "#E8CEBF",
       "selected_text": "#2A1C14",
-      "link": "#1D7580",
+      "link": "#1C737D",
       "badge": [
         "#A34A2C",
         0.5
@@ -144,7 +144,7 @@
           "spice route"
         ],
         "2": [
-          "#5C7031",
+          "#5A6E30",
           "palm"
         ],
         "3": [
@@ -160,7 +160,7 @@
           "tibetan red"
         ],
         "6": [
-          "#1D7580",
+          "#1C737D",
           "aqua splash"
         ],
         "7": [
@@ -226,7 +226,7 @@
           "surface"
         ],
         "1": [
-          "#C9616B",
+          "#CD6B75",
           "spice route"
         ],
         "2": [

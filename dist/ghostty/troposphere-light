@@ -1,17 +1,17 @@
 background = #F5F3FA
 foreground = #221E2E
-cursor-color = #1C7882
+cursor-color = #1B707A
 cursor-text = #F5F3FA
 selection-background = #DDCEDF
 selection-foreground = #221E2E
 
 palette = 0=#EBE9F0
 palette = 1=#B01341
-palette = 2=#3C7861
-palette = 3=#8A5B70
+palette = 2=#39735D
+palette = 3=#87596E
 palette = 4=#294C7B
 palette = 5=#8A4A7E
-palette = 6=#1C7882
+palette = 6=#1B707A
 palette = 7=#221E2E
 palette = 8=#67626F
 palette = 9=#B01341

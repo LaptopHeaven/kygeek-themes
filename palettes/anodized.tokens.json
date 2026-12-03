@@ -62,27 +62,27 @@
       "surface": "#EAE7E1",
       "surface-raised": "#DEDBD5",
       "foreground": "#1B2026",
-      "muted": "#6B6862",
+      "muted": "#696660",
       "primary": "#33499A",
       "on-primary": "#FFFFFF",
       "primary-hover": "#2A3C7E",
-      "accent": "#1A7680",
+      "accent": "#19717B",
       "selection": "#CACCD8",
       "on-selection": "#1B2026",
       "border": "#C9C7C3",
       "control-border": "#8C8D8C",
-      "focus": "#1A7680",
-      "success": "#3D785C",
-      "warning": "#876809",
+      "focus": "#19717B",
+      "success": "#397056",
+      "warning": "#7F6208",
       "error": "#A0403C",
       "info": "#2E6C8C",
       "syntax-keyword": "#33499A",
-      "syntax-string": "#3D785C",
-      "syntax-function": "#1A7680",
+      "syntax-string": "#397056",
+      "syntax-function": "#19717B",
       "syntax-variable": "#5C5B55",
-      "syntax-number": "#876809",
+      "syntax-number": "#7F6208",
       "syntax-constant": "#2E6C8C",
-      "syntax-comment": "#6B6862",
+      "syntax-comment": "#696660",
       "syntax-operator": "#1B2026"
     },
     "dark": {
@@ -102,7 +102,7 @@
       "focus": "#82CCCF",
       "success": "#6BAC8C",
       "warning": "#BA9111",
-      "error": "#C86269",
+      "error": "#CD7379",
       "info": "#5098B1",
       "syntax-keyword": "#8898DA",
       "syntax-string": "#6BAC8C",
@@ -121,11 +121,11 @@
       "background": "#F4F1EA",
       "foreground": "#1B2026",
       "bold": "#121519",
-      "cursor": "#1A7680",
+      "cursor": "#19717B",
       "cursor_text": "#F4F1EA",
       "selection": "#CACCD8",
       "selected_text": "#1B2026",
-      "link": "#1A7680",
+      "link": "#19717B",
       "badge": [
         "#33499A",
         0.5
@@ -144,11 +144,11 @@
           "brick"
         ],
         "2": [
-          "#3D785C",
+          "#397056",
           "celtic glow"
         ],
         "3": [
-          "#876809",
+          "#7F6208",
           "gold flake"
         ],
         "4": [
@@ -160,7 +160,7 @@
           "polished violet"
         ],
         "6": [
-          "#1A7680",
+          "#19717B",
           "aqua splash"
         ],
         "7": [
@@ -168,7 +168,7 @@
           "feather gray"
         ],
         "8": [
-          "#6B6862",
+          "#696660",
           "amphibious"
         ],
         "9": [
@@ -226,7 +226,7 @@
           "surface"
         ],
         "1": [
-          "#C86269",
+          "#CD7379",
           "brick"
         ],
         "2": [

@@ -66,21 +66,21 @@
       "primary": "#8A4A7E",
       "on-primary": "#FFFFFF",
       "primary-hover": "#713D67",
-      "accent": "#1C7882",
+      "accent": "#1B707A",
       "selection": "#DDCEDF",
       "on-selection": "#221E2E",
       "border": "#CBC8D1",
       "control-border": "#908D98",
-      "focus": "#1C7882",
-      "success": "#3C7861",
-      "warning": "#8A5B70",
+      "focus": "#1B707A",
+      "success": "#39735D",
+      "warning": "#87596E",
       "error": "#B01341",
       "info": "#294C7B",
       "syntax-keyword": "#8A4A7E",
-      "syntax-string": "#3C7861",
-      "syntax-function": "#1C7882",
+      "syntax-string": "#39735D",
+      "syntax-function": "#1B707A",
       "syntax-variable": "#7A3C6C",
-      "syntax-number": "#8A5B70",
+      "syntax-number": "#87596E",
       "syntax-constant": "#294C7B",
       "syntax-comment": "#67626F",
       "syntax-operator": "#221E2E"
@@ -90,10 +90,10 @@
       "surface": "#232938",
       "surface-raised": "#2E3443",
       "foreground": "#DEDCEB",
-      "muted": "#7C89A1",
-      "primary": "#C66CB5",
+      "muted": "#8692A9",
+      "primary": "#C975B9",
       "on-primary": "#000000",
-      "primary-hover": "#D086C2",
+      "primary-hover": "#D38EC6",
       "accent": "#88CED2",
       "selection": "#3E2F4C",
       "on-selection": "#DEDCEB",
@@ -102,15 +102,15 @@
       "focus": "#88CED2",
       "success": "#8ACBB6",
       "warning": "#D28FAF",
-      "error": "#FF2C6D",
-      "info": "#548ED9",
-      "syntax-keyword": "#C66CB5",
+      "error": "#FF4F85",
+      "info": "#5E95DB",
+      "syntax-keyword": "#C975B9",
       "syntax-string": "#8ACBB6",
       "syntax-function": "#88CED2",
       "syntax-variable": "#E7B6CB",
       "syntax-number": "#D28FAF",
-      "syntax-constant": "#548ED9",
-      "syntax-comment": "#7C89A1",
+      "syntax-constant": "#5E95DB",
+      "syntax-comment": "#8692A9",
       "syntax-operator": "#DEDCEB"
     }
   },
@@ -121,11 +121,11 @@
       "background": "#F5F3FA",
       "foreground": "#221E2E",
       "bold": "#16141E",
-      "cursor": "#1C7882",
+      "cursor": "#1B707A",
       "cursor_text": "#F5F3FA",
       "selection": "#DDCEDF",
       "selected_text": "#221E2E",
-      "link": "#1C7882",
+      "link": "#1B707A",
       "badge": [
         "#8A4A7E",
         0.5
@@ -144,11 +144,11 @@
           "virtual pink"
         ],
         "2": [
-          "#3C7861",
+          "#39735D",
           "sea glass"
         ],
         "3": [
-          "#8A5B70",
+          "#87596E",
           "moonlite mauve"
         ],
         "4": [
@@ -160,7 +160,7 @@
           "striking purple"
         ],
         "6": [
-          "#1C7882",
+          "#1B707A",
           "aqua splash"
         ],
         "7": [
@@ -213,7 +213,7 @@
       "selected_text": "#DEDCEB",
       "link": "#88CED2",
       "badge": [
-        "#C66CB5",
+        "#C975B9",
         0.5
       ],
       "cursor_guide": [
@@ -226,7 +226,7 @@
           "surface"
         ],
         "1": [
-          "#FF2C6D",
+          "#FF4F85",
           "virtual pink"
         ],
         "2": [
@@ -238,11 +238,11 @@
           "moonlite mauve"
         ],
         "4": [
-          "#548ED9",
+          "#5E95DB",
           "galaxy blue"
         ],
         "5": [
-          "#C66CB5",
+          "#C975B9",
           "striking purple"
         ],
         "6": [
@@ -254,7 +254,7 @@
           "cosmic sky"
         ],
         "8": [
-          "#7C89A1",
+          "#8692A9",
           "troposphere"
         ],
         "9": [

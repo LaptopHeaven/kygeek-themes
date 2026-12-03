@@ -111,13 +111,13 @@
 		<key>Alpha Component</key>
 		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.1411764705882353</real>
+		<real>0.13333333333333333</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.49411764705882355</real>
+		<real>0.4666666666666667</real>
 		<key>Red Component</key>
-		<real>0.28627450980392155</real>
+		<real>0.26666666666666666</real>
 	</dict>
 	<key>Ansi 3 Color</key>
 	<dict>
@@ -128,9 +128,9 @@
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.4470588235294118</real>
+		<real>0.4196078431372549</real>
 		<key>Red Component</key>
-		<real>0.4980392156862745</real>
+		<real>0.4666666666666667</real>
 	</dict>
 	<key>Ansi 4 Color</key>
 	<dict>
@@ -163,13 +163,13 @@
 		<key>Alpha Component</key>
 		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.058823529411764705</real>
+		<real>0.054901960784313725</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.3254901960784314</real>
+		<real>0.3137254901960784</real>
 		<key>Red Component</key>
-		<real>0.7058823529411765</real>
+		<real>0.6784313725490196</real>
 	</dict>
 	<key>Ansi 7 Color</key>
 	<dict>
@@ -254,13 +254,13 @@
 		<key>Alpha Component</key>
 		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.058823529411764705</real>
+		<real>0.054901960784313725</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.3254901960784314</real>
+		<real>0.3137254901960784</real>
 		<key>Red Component</key>
-		<real>0.7058823529411765</real>
+		<real>0.6784313725490196</real>
 	</dict>
 	<key>Cursor Guide Color</key>
 	<dict>
@@ -306,13 +306,13 @@
 		<key>Alpha Component</key>
 		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.058823529411764705</real>
+		<real>0.054901960784313725</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.3254901960784314</real>
+		<real>0.3137254901960784</real>
 		<key>Red Component</key>
-		<real>0.7058823529411765</real>
+		<real>0.6784313725490196</real>
 	</dict>
 	<key>Selected Text Color</key>
 	<dict>

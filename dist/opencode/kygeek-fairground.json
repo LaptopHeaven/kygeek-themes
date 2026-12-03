@@ -13,8 +13,8 @@
           "$disabled": "#5E5F6E"
         },
         "secondary": {
-          "base": "#B4530F",
-          "$hovered": "#8E4718"
+          "base": "#AD500E",
+          "$hovered": "#894417"
         },
         "destructive": {
           "base": "#A8161F",
@@ -49,7 +49,7 @@
     },
     "border": {
       "base": "#5E5F6E",
-      "active": "#B4530F",
+      "active": "#AD500E",
       "subtle": "#9E9CA1"
     },
     "scrollbar": {
@@ -57,34 +57,34 @@
     },
     "diff": {
       "text": {
-        "added": "#497E24",
+        "added": "#447722",
         "removed": "#A8161F",
         "context": "#5E5F6E"
       },
       "background": {
-        "added": "#DDE2CA",
+        "added": "#DCE1C9",
         "removed": "#EECFC9",
         "context": "#F0EBE3"
       },
       "highlight": {
-        "added": "#B9CAA1",
+        "added": "#B7C7A0",
         "removed": "#DDA29F"
       },
       "lineNumber": {
         "text": "#5E5F6E",
         "background": {
-          "added": "#EBECDA",
+          "added": "#EAEBDA",
           "removed": "#F4E1D9"
         }
       },
-      "hunkHeader": "#B4530F"
+      "hunkHeader": "#AD500E"
     },
     "syntax": {
       "comment": "#5E5F6E",
       "keyword": "#B01D2C",
-      "function": "#497E24",
-      "variable": "#B4530F",
-      "string": "#7F7200",
+      "function": "#447722",
+      "variable": "#AD500E",
+      "string": "#776B00",
       "number": "#564D00",
       "type": "#3A4FA0",
       "operator": "#3A4FA0",
@@ -94,15 +94,15 @@
       "text": "#1E2233",
       "heading": "#3A4FA0",
       "link": "#3A4FA0",
-      "linkText": "#B4530F",
-      "code": "#B4530F",
+      "linkText": "#AD500E",
+      "code": "#AD500E",
       "blockQuote": "#5E5F6E",
-      "emphasis": "#B4530F",
+      "emphasis": "#AD500E",
       "strong": "#3A4FA0",
       "horizontalRule": "#5E5F6E",
       "listItem": "#3A4FA0",
-      "listEnumeration": "#B4530F",
-      "image": "#B4530F",
+      "listEnumeration": "#AD500E",
+      "image": "#AD500E",
       "imageText": "#1E2233",
       "codeBlock": "#EDE9E1"
     },

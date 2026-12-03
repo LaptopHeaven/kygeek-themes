@@ -6,14 +6,14 @@ selection-background = #3E2F4C
 selection-foreground = #DEDCEB
 
 palette = 0=#232938
-palette = 1=#FF2C6D
+palette = 1=#FF4F85
 palette = 2=#8ACBB6
 palette = 3=#D28FAF
-palette = 4=#548ED9
-palette = 5=#C66CB5
+palette = 4=#5E95DB
+palette = 5=#C975B9
 palette = 6=#88CED2
 palette = 7=#DEDCEB
-palette = 8=#7C89A1
+palette = 8=#8692A9
 palette = 9=#FF6897
 palette = 10=#8ACBB6
 palette = 11=#DBA5BF

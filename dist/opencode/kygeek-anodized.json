@@ -3,18 +3,18 @@
   "light": {
     "text": {
       "base": "#1B2026",
-      "muted": "#6B6862",
+      "muted": "#696660",
       "faint": "#7D7E7E",
       "selection": "#F4F1EA",
       "action": {
         "primary": {
           "base": "#2E6C8C",
           "$hovered": "#295972",
-          "$disabled": "#6B6862"
+          "$disabled": "#696660"
         },
         "secondary": {
-          "base": "#1A7680",
-          "$hovered": "#1A606A"
+          "base": "#19717B",
+          "$hovered": "#1A5D66"
         },
         "destructive": {
           "base": "#A0403C",
@@ -23,7 +23,7 @@
       },
       "formfield": {
         "base": "#1B2026",
-        "placeholder": "#6B6862"
+        "placeholder": "#696660"
       }
     },
     "background": {
@@ -48,61 +48,61 @@
       }
     },
     "border": {
-      "base": "#6B6862",
-      "active": "#1A7680",
-      "subtle": "#A29F98"
+      "base": "#696660",
+      "active": "#19717B",
+      "subtle": "#A19E97"
     },
     "scrollbar": {
-      "base": "#6B6862"
+      "base": "#696660"
     },
     "diff": {
       "text": {
-        "added": "#3D785C",
+        "added": "#397056",
         "removed": "#A0403C",
-        "context": "#6B6862"
+        "context": "#696660"
       },
       "background": {
-        "added": "#D3DBD0",
+        "added": "#D2DACF",
         "removed": "#E5D1CB",
         "context": "#E7E4DE"
       },
       "highlight": {
-        "added": "#AEC3B4",
+        "added": "#ADC0B2",
         "removed": "#D4AEA8"
       },
       "lineNumber": {
-        "text": "#6B6862",
+        "text": "#696660",
         "background": {
-          "added": "#E2E5DC",
+          "added": "#E1E4DB",
           "removed": "#ECDFD9"
         }
       },
-      "hunkHeader": "#1A7680"
+      "hunkHeader": "#19717B"
     },
     "syntax": {
-      "comment": "#6B6862",
+      "comment": "#696660",
       "keyword": "#33499A",
-      "function": "#3D785C",
-      "variable": "#1A7680",
-      "string": "#876809",
+      "function": "#397056",
+      "variable": "#19717B",
+      "string": "#7F6208",
       "number": "#5B4606",
       "type": "#2E6C8C",
       "operator": "#2E6C8C",
-      "punctuation": "#6B6862"
+      "punctuation": "#696660"
     },
     "markdown": {
       "text": "#1B2026",
       "heading": "#2E6C8C",
       "link": "#2E6C8C",
-      "linkText": "#1A7680",
-      "code": "#1A7680",
-      "blockQuote": "#6B6862",
-      "emphasis": "#1A7680",
+      "linkText": "#19717B",
+      "code": "#19717B",
+      "blockQuote": "#696660",
+      "emphasis": "#19717B",
       "strong": "#2E6C8C",
-      "horizontalRule": "#6B6862",
+      "horizontalRule": "#696660",
       "listItem": "#2E6C8C",
-      "listEnumeration": "#1A7680",
-      "image": "#1A7680",
+      "listEnumeration": "#19717B",
+      "image": "#19717B",
       "imageText": "#1B2026",
       "codeBlock": "#E5E2DC"
     },
@@ -134,8 +134,8 @@
           "$hovered": "#98CECD"
         },
         "destructive": {
-          "base": "#C86269",
-          "$hovered": "#CC7E80"
+          "base": "#CD7379",
+          "$hovered": "#D08B8C"
         }
       },
       "formfield": {
@@ -157,7 +157,7 @@
           "$hovered": "#72A7B6"
         },
         "destructive": {
-          "base": "#C86269"
+          "base": "#CD7379"
         }
       },
       "formfield": {
@@ -175,23 +175,23 @@
     "diff": {
       "text": {
         "added": "#6BAC8C",
-        "removed": "#C86269",
+        "removed": "#CD7379",
         "context": "#73988B"
       },
       "background": {
         "added": "#243230",
-        "removed": "#34242A",
+        "removed": "#35282D",
         "context": "#202226"
       },
       "highlight": {
         "added": "#355047",
-        "removed": "#583439"
+        "removed": "#5A3A3F"
       },
       "lineNumber": {
         "text": "#73988B",
         "background": {
           "added": "#1D2627",
-          "removed": "#261E24"
+          "removed": "#262025"
         }
       },
       "hunkHeader": "#82CCCF"

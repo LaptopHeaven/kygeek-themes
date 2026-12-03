@@ -63,25 +63,25 @@
       "surface-raised": "#E4E2D9",
       "foreground": "#23291F",
       "muted": "#6B6A4E",
-      "primary": "#537C1F",
+      "primary": "#4D741D",
       "on-primary": "#FFFFFF",
-      "primary-hover": "#446619",
-      "accent": "#B3541F",
+      "primary-hover": "#3F5F18",
+      "accent": "#A84F1D",
       "selection": "#D8E0C1",
       "on-selection": "#23291F",
       "border": "#D0CFC5",
       "control-border": "#93958B",
-      "focus": "#B3541F",
-      "success": "#4F7A2A",
-      "warning": "#7F7000",
-      "error": "#B34A2E",
-      "info": "#2F6FA8",
-      "syntax-keyword": "#537C1F",
-      "syntax-string": "#4F7A2A",
-      "syntax-function": "#B3541F",
-      "syntax-variable": "#896C32",
-      "syntax-number": "#7F7000",
-      "syntax-constant": "#2F6FA8",
+      "focus": "#A84F1D",
+      "success": "#4C7528",
+      "warning": "#796B00",
+      "error": "#AF492D",
+      "info": "#2E6DA5",
+      "syntax-keyword": "#4D741D",
+      "syntax-string": "#4C7528",
+      "syntax-function": "#A84F1D",
+      "syntax-variable": "#81652F",
+      "syntax-number": "#796B00",
+      "syntax-constant": "#2E6DA5",
       "syntax-comment": "#6B6A4E",
       "syntax-operator": "#23291F"
     },
@@ -121,13 +121,13 @@
       "background": "#FBF8EE",
       "foreground": "#23291F",
       "bold": "#171B14",
-      "cursor": "#B3541F",
+      "cursor": "#A84F1D",
       "cursor_text": "#FBF8EE",
       "selection": "#D8E0C1",
       "selected_text": "#23291F",
-      "link": "#B3541F",
+      "link": "#A84F1D",
       "badge": [
-        "#537C1F",
+        "#4D741D",
         0.5
       ],
       "cursor_guide": [
@@ -140,27 +140,27 @@
           "ink"
         ],
         "1": [
-          "#B34A2E",
+          "#AF492D",
           "coral reef"
         ],
         "2": [
-          "#4F7A2A",
+          "#4C7528",
           "macaw green"
         ],
         "3": [
-          "#7F7000",
+          "#796B00",
           "mineral yellow"
         ],
         "4": [
-          "#2F6FA8",
+          "#2E6DA5",
           "baja blue"
         ],
         "5": [
-          "#537C1F",
+          "#4D741D",
           "rhapsody"
         ],
         "6": [
-          "#B3541F",
+          "#A84F1D",
           "aqua splash"
         ],
         "7": [
